@@ -1,0 +1,285 @@
+---
+title: "Pre-Match vs Post-Match"
+subtitle: "Tracking Francophone sentiment shifts at the 2026 World Cup"
+author: "Summer Session project team"
+date: "2026-07-15"
+jupyter: python3
+format:
+  html:
+    toc-title: "Dans ce rapport"
+    code-fold: true
+    code-summary: "Voir le code"
+---
+
+::: {.hero}
+::: {.hero-copy}
+<div class="hero-kicker">Coupe du monde 2026 · Demi-finale · Dallas</div>
+
+# Entre l'attente et le choc
+
+<p class="hero-deck">Ce que la conversation francophone promettait avant France–Espagne, puis ce qu'elle est devenue après une élimination nette.</p>
+:::
+
+::: {.scoreline}
+<div class="team">France</div>
+<div><div class="score">0–2</div><span class="score-label">14 juillet 2026</span></div>
+<div class="team">Espagne</div>
+:::
+:::
+
+<div class="demo-ribbon">Prototype analytique · résultats calculés sur des données de démonstration synthétiques</div>
+
+```{python}
+#| label: setup
+#| include: false
+from collections import Counter
+from pathlib import Path
+import re
+
+import matplotlib.pyplot as plt
+from matplotlib.ticker import PercentFormatter
+import pandas as pd
+
+from analysis.report_helpers import (
+    load_comments,
+    negative_shift_points,
+    sentiment_distribution,
+    topic_distribution,
+)
+
+DATA_PATH = "data/comments.csv"
+comments = load_comments(DATA_PATH)
+sentiment = sentiment_distribution(comments)
+topics = topic_distribution(comments)
+shift_pp = negative_shift_points(sentiment)
+is_demo = comments["is_demo"].astype(str).str.lower().eq("true").all()
+
+INK = "#26313f"
+PAPER = "#faf6eb"
+BLUE = "#2466bd"
+RED = "#c83c32"
+AMBER = "#e8ae35"
+MUTED = "#697382"
+
+plt.rcParams.update({
+    "figure.facecolor": PAPER,
+    "axes.facecolor": PAPER,
+    "axes.edgecolor": INK,
+    "axes.labelcolor": INK,
+    "text.color": INK,
+    "font.family": "DejaVu Sans",
+    "axes.titleweight": "bold",
+})
+```
+
+## Le problème
+
+<p class="lead">Une demi-finale ne se joue pas seulement sur le terrain. Elle se joue aussi dans les pronostics, les compositions rêvées et la confiance accumulée. Puis le résultat arrive et réorganise la conversation en quelques minutes.</p>
+
+Le 14 juillet 2026, l'Espagne a battu la France 2–0 à Dallas. La presse a décrit une équipe française étouffée et une Espagne maîtresse du match; le résultat et la qualification espagnole sont confirmés par [L'Équipe](https://www.lequipe.fr/Football/Actualites/L-equipe-de-france-surclassee-par-l-espagne-et-eliminee-en-demi-finales-de-la-coupe-du-monde/1704394), [AP](https://apnews.com/article/87fb7740fa552edf4bfd28d0e8727c23) et le [calendrier officiel de la FIFA](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums).
+
+Avant le coup d'envoi, la France arrivait avec un groupe offensif très attendu et un récit de cohésion autour de l'équipe, relevé notamment par [Le Monde](https://www.lemonde.fr/en/sports/article/2026/07/14/2026-world-cup-ahead-of-semifinal-against-spain-france-s-unity-is-its-superpower_6755466_9.html). Cette tension entre confiance et élimination en fait un cas utile pour observer la vitesse à laquelle une opinion sportive se recompose.
+
+::: {.question}
+La confiance exprimée avant le match correspond-elle à la réaction émotionnelle après le 0–2, ou observe-t-on un écart mesurable entre l'attente et la réalité?
+:::
+
+Le prototype ci-dessous ne répond pas encore empiriquement à cette question. Il montre la forme finale de l'enquête avec un corpus synthétique équilibré. Cette séparation est essentielle: **le résultat du match est vérifié, les résultats d'opinion sont des démonstrations**.
+
+## Données et méthode
+
+L'unité d'analyse prévue est le commentaire YouTube en français. La collecte réelle visera deux à trois vidéos avant le match et deux à trois après, pour environ 1 000 à 1 500 commentaires au total. Chaque source est assignée à une période explicite, `pre` ou `post`, afin d'éviter de déduire la période à partir du seul horodatage.
+
+::: {.method-strip}
+<div><strong>01</strong><span>Collecter les commentaires et documenter chaque vidéo source.</span></div>
+<div><strong>02</strong><span>Nettoyer, dédupliquer et conserver la variable de période.</span></div>
+<div><strong>03</strong><span>Classer le sentiment avec CamemBERT.</span></div>
+<div><strong>04</strong><span>Comparer les thèmes séparément avant et après.</span></div>
+:::
+
+Le pipeline adapte le projet antérieur de l'équipe sur le transfert de Kylian Mbappé, disponible dans le dépôt [mbappe-nlp-sentiment-analysis](https://github.com/Mathilda-aller/mbappe-nlp-sentiment-analysis). La logique reste la même: collecte, nettoyage, classification du sentiment, modélisation thématique et visualisation. Le changement principal est la variable `period`, qui remplace la séparation temporelle liée au transfert.
+
+::: {.callout-note title="Ce qui est réellement calculé ici"}
+Le fichier fourni contient 720 commentaires synthétiques, 360 par période. Les textes, sentiments et thèmes ont été générés pour tester la chaîne de rendu. Ils permettent de vérifier le code, le design et la narration, pas de tirer une conclusion sur le public francophone.
+:::
+
+```{python}
+#| label: data-audit
+#| tbl-cap: "Contrôle du corpus utilisé pour ce rendu"
+audit = (
+    comments.groupby("period", observed=True)
+    .agg(
+        comments=("comment_id", "count"),
+        sources=("source_video", "nunique"),
+        first_comment=("published_at", "min"),
+        last_comment=("published_at", "max"),
+    )
+    .reset_index()
+)
+audit
+```
+
+## Résultats de démonstration
+
+### 1. Le basculement émotionnel
+
+```{python}
+#| label: metric-band
+#| output: asis
+pre_neg = float(sentiment.query("period == 'pre' and sentiment == 'negative'")["share"].iloc[0])
+post_neg = float(sentiment.query("period == 'post' and sentiment == 'negative'")["share"].iloc[0])
+print(f'''<div class="metric-band">
+  <div class="metric-main"><span class="metric-label">Hausse de la part négative</span><span class="metric-number">+{shift_pp:.1f}</span><span class="metric-label">points de pourcentage</span></div>
+  <div class="metric-context"><span class="metric-label">Dans le prototype</span><strong>{pre_neg:.0%} avant<br>{post_neg:.0%} après</strong></div>
+</div>''')
+```
+
+```{python}
+#| label: fig-sentiment
+#| fig-cap: "Répartition du sentiment avant et après le match. Données synthétiques; les pourcentages illustrent le rendu attendu et non une mesure de l'opinion publique."
+#| fig-width: 11
+#| fig-height: 4.8
+labels = {"pre": "Avant le match", "post": "Après le match"}
+colors = {"positive": BLUE, "neutral": AMBER, "negative": RED}
+display_names = {"positive": "Positif", "neutral": "Neutre", "negative": "Négatif"}
+
+fig, ax = plt.subplots(figsize=(11, 4.8))
+left = {"pre": 0.0, "post": 0.0}
+for category in ["positive", "neutral", "negative"]:
+    for y, period in enumerate(["pre", "post"]):
+        value = float(sentiment.query("period == @period and sentiment == @category")["share"].iloc[0])
+        ax.barh(y, value, left=left[period], height=0.56, color=colors[category], label=display_names[category] if y == 0 else None)
+        if value > 0.085:
+            ax.text(left[period] + value / 2, y, f"{value:.0%}", ha="center", va="center", color=PAPER if category != "neutral" else INK, fontsize=12, fontweight="bold")
+        left[period] += value
+
+ax.set_yticks([0, 1], [labels["pre"], labels["post"]])
+ax.invert_yaxis()
+ax.set_xlim(0, 1)
+ax.xaxis.set_major_formatter(PercentFormatter(1))
+ax.set_xlabel("Part des commentaires")
+ax.set_title("La conversation simulée change de signe", loc="left", fontsize=20, pad=18)
+ax.legend(ncol=3, frameon=False, bbox_to_anchor=(0, -0.28), loc="upper left")
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.tick_params(axis="y", length=0, labelsize=12)
+ax.grid(axis="x", color="#d3cfc4", linewidth=0.7, alpha=0.8)
+ax.set_axisbelow(True)
+plt.tight_layout()
+plt.show()
+```
+
+Dans ce scénario de démonstration, la part négative passe de 15 % à 62 %, soit **+47,2 points**. Le message narratif est immédiat: l'avant-match est dominé par l'anticipation positive, tandis que l'après-match est dominé par la déception et le blâme. Avec les vraies données, ce même calcul constituera le test principal de la question de recherche.
+
+### 2. Les mots changent de fonction
+
+Le changement n'est pas seulement une question de polarité. Avant le match, le vocabulaire sert à se projeter: pronostics, composition et confiance. Après, il sert à expliquer: joueurs, tactique, défense espagnole et conséquences.
+
+```{python}
+#| label: fig-topics
+#| fig-cap: "Thèmes dominants par période dans le corpus synthétique. Les modèles réels seront entraînés séparément sur les deux périodes."
+#| fig-width: 11
+#| fig-height: 6.5
+fig, axes = plt.subplots(1, 2, figsize=(11, 6.5), sharex=True)
+for ax, period, title, color in zip(
+    axes,
+    ["pre", "post"],
+    ["Avant: se projeter", "Après: expliquer"],
+    [BLUE, RED],
+):
+    subset = topics.query("period == @period").sort_values("share")
+    ax.barh(subset["topic"], subset["share"], color=color, height=0.58)
+    for index, value in enumerate(subset["share"]):
+        ax.text(value + 0.008, index, f"{value:.0%}", va="center", fontweight="bold")
+    ax.set_title(title, loc="left", fontsize=17, pad=14)
+    ax.xaxis.set_major_formatter(PercentFormatter(1))
+    ax.set_xlim(0, 0.38)
+    ax.grid(axis="x", color="#d3cfc4", linewidth=0.7)
+    ax.set_axisbelow(True)
+    ax.spines[["top", "right", "left"]].set_visible(False)
+    ax.tick_params(axis="y", length=0)
+axes[0].set_xlabel("Part des commentaires")
+axes[1].set_xlabel("Part des commentaires")
+fig.suptitle("Deux moments, deux rôles pour la conversation", x=0.07, ha="left", fontsize=21, fontweight="bold")
+plt.tight_layout(rect=[0, 0, 1, 0.92])
+plt.show()
+```
+
+### 3. Empreintes lexicales
+
+Les nuages de mots sont conservés comme vue exploratoire, mais ils ne portent pas seuls l'interprétation. Leur fonction est d'aider à repérer rapidement les mots à relire dans le contexte des commentaires.
+
+```{python}
+#| label: fig-wordclouds
+#| fig-cap: "Empreintes lexicales du corpus synthétique. La taille indique la fréquence après suppression d'une courte liste de mots-outils français."
+#| fig-width: 11
+#| fig-height: 5.6
+from wordcloud import WordCloud
+
+stopwords = {
+    "de", "la", "le", "les", "un", "une", "des", "du", "et", "est", "ce",
+    "cette", "il", "elle", "on", "pour", "dans", "très", "plus", "après",
+    "tout", "au", "aux", "a", "à", "d", "l", "en", "avec", "sur", "sont",
+}
+
+fig, axes = plt.subplots(1, 2, figsize=(11, 5.6))
+for ax, period, title, color in zip(
+    axes,
+    ["pre", "post"],
+    ["Avant le match", "Après le match"],
+    [BLUE, RED],
+):
+    text = " ".join(comments.loc[comments["period"] == period, "text"])
+    cloud = WordCloud(
+        width=900,
+        height=520,
+        background_color=PAPER,
+        colormap="Blues" if period == "pre" else "Reds",
+        stopwords=stopwords,
+        collocations=False,
+        random_state=2026,
+        max_words=60,
+    ).generate(text)
+    ax.imshow(cloud, interpolation="bilinear")
+    ax.set_title(title, loc="left", fontsize=17, color=color, pad=12)
+    ax.axis("off")
+plt.tight_layout()
+plt.show()
+```
+
+## L'histoire que les vraies données devront tester
+
+<p class="lead">Le résultat sportif est instantané; son explication collective ne l'est pas. L'intérêt du projet est de mesurer ce passage de la projection au diagnostic sans confondre volume de réactions et représentativité.</p>
+
+Dans la maquette, l'écart est volontairement lisible. La confiance d'avant-match cède la place à trois mouvements: critique des joueurs, remise en cause tactique et reconnaissance de la défense espagnole. Cette structure donne au rapport une histoire testable plutôt qu'une simple collection de graphiques.
+
+<ol class="evidence-list">
+<li><span><strong>Mesurer le basculement.</strong> Comparer les proportions positives, neutres et négatives sur des volumes équilibrés.</span></li>
+<li><span><strong>Nommer le déplacement.</strong> Entraîner cinq thèmes séparés avant et après, puis relire des commentaires proches du centre de chaque thème.</span></li>
+<li><span><strong>Vérifier la temporalité.</strong> Si les horodatages le permettent, observer si la négativité culmine immédiatement ou se stabilise dans les heures suivantes.</span></li>
+</ol>
+
+Le verdict final pourra être moins spectaculaire que la démonstration. Ce n'est pas un problème: la valeur journalistique vient de la clarté du test, de la transparence des limites et de la capacité du lecteur à suivre le raisonnement.
+
+## Limites
+
+Les commentaires YouTube ne représentent pas « l'opinion francophone ». Ils reflètent les publics de quelques chaînes, les mécanismes de recommandation de la plateforme et la propension particulière de certains spectateurs à commenter. Une comparaison équilibrée améliore la lisibilité, pas la représentativité.
+
+CamemBERT peut mal classer l'ironie, le sarcasme, les références footballistiques et les messages très courts. Les résultats devront donc être accompagnés d'une vérification manuelle d'un échantillon stratifié. De même, LDA produit des regroupements lexicaux que les chercheurs nomment après lecture; un thème n'est pas une catégorie naturelle découverte sans jugement humain.
+
+Enfin, le corpus actuel est synthétique. Il sert à démontrer une structure reproductible et une expérience de lecture. **Aucune valeur chiffrée de ce rendu ne doit être citée comme résultat de recherche.**
+
+## Reproductibilité
+
+Le rapport lit un seul contrat de données, `data/comments.csv`. Pour passer à l'enquête réelle, il suffit de produire les mêmes colonnes, de mettre `is_demo` à `false`, puis de relancer la validation et le rendu.
+
+```{python}
+#| label: reproducibility-check
+required = {"comment_id", "period", "published_at", "source_video", "text", "sentiment", "topic", "is_demo"}
+missing = required.difference(comments.columns)
+assert not missing, f"Colonnes manquantes: {sorted(missing)}"
+assert set(comments["period"].astype(str)) == {"pre", "post"}
+assert comments["comment_id"].is_unique
+print(f"✓ {len(comments):,} lignes validées · {comments['source_video'].nunique()} sources · démonstration: {is_demo}")
+```
+
+Les décisions d'équipe, responsabilités, contrôles et étapes de remplacement sont documentés dans le dépôt afin que l'historique du travail fasse partie du livrable, et pas seulement son résultat final.

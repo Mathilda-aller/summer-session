@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "L'écart"
+  navbar: false
+  page-footer:
+    left: "Projet de journalisme de données · Été 2026"
+    right: "Méthode et code reproductibles"
+
+format:
+  html:
+    theme: none
+    css: assets/styles.css
+    include-after-body: assets/report.js
+    toc: true
+    toc-location: right
+    code-fold: true
+    code-summary: "Voir le code"
+    smooth-scroll: true
+    anchor-sections: true
+
+execute:
+  echo: true
+  warning: false
+  message: false
+  cache: false
+
