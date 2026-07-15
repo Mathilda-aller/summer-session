@@ -1,0 +1,7 @@
+.quarto/
+_freeze/
+_site/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
