@@ -6,28 +6,28 @@ date: "2026-07-15"
 jupyter: python3
 format:
   html:
-    toc-title: "Dans ce rapport"
+    toc-title: "In this report"
     code-fold: true
-    code-summary: "Voir le code"
+    code-summary: "Show the code"
 ---
 
 ::: {.hero}
 ::: {.hero-copy}
-<div class="hero-kicker">Coupe du monde 2026 · Demi-finale · Dallas</div>
+<div class="hero-kicker">2026 World Cup · Semifinal · Dallas</div>
 
-# Entre l'attente et le choc
+# Between expectation and shock
 
-<p class="hero-deck">Ce que la conversation francophone promettait avant France–Espagne, puis ce qu'elle est devenue après une élimination nette.</p>
+<p class="hero-deck">What Francophone conversation promised before France–Spain, and what it became after a decisive elimination.</p>
 :::
 
 ::: {.scoreline}
 <div class="team">France</div>
-<div><div class="score">0–2</div><span class="score-label">14 juillet 2026</span></div>
-<div class="team">Espagne</div>
+<div><div class="score">0–2</div><span class="score-label">14 July 2026</span></div>
+<div class="team">Spain</div>
 :::
 :::
 
-<div class="demo-ribbon">Prototype analytique · résultats calculés sur des données de démonstration synthétiques</div>
+<div class="demo-ribbon">Analytical prototype · results calculated from synthetic demonstration data</div>
 
 ```{python}
 #| label: setup
@@ -72,40 +72,40 @@ plt.rcParams.update({
 })
 ```
 
-## Le problème
+## The problem
 
-<p class="lead">Une demi-finale ne se joue pas seulement sur le terrain. Elle se joue aussi dans les pronostics, les compositions rêvées et la confiance accumulée. Puis le résultat arrive et réorganise la conversation en quelques minutes.</p>
+<p class="lead">A semifinal is not played only on the pitch. It also unfolds through predictions, imagined line-ups, and accumulated confidence. Then the result arrives and reorganizes the conversation within minutes.</p>
 
-Le 14 juillet 2026, l'Espagne a battu la France 2–0 à Dallas. La presse a décrit une équipe française étouffée et une Espagne maîtresse du match; le résultat et la qualification espagnole sont confirmés par [L'Équipe](https://www.lequipe.fr/Football/Actualites/L-equipe-de-france-surclassee-par-l-espagne-et-eliminee-en-demi-finales-de-la-coupe-du-monde/1704394), [AP](https://apnews.com/article/87fb7740fa552edf4bfd28d0e8727c23) et le [calendrier officiel de la FIFA](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums).
+On 14 July 2026, Spain beat France 2–0 in Dallas. Match coverage described France as smothered and Spain as firmly in control; the result and Spain's qualification are confirmed by [L'Équipe](https://www.lequipe.fr/Football/Actualites/L-equipe-de-france-surclassee-par-l-espagne-et-eliminee-en-demi-finales-de-la-coupe-du-monde/1704394), [AP](https://apnews.com/article/87fb7740fa552edf4bfd28d0e8727c23), and the [official FIFA schedule](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums).
 
-Avant le coup d'envoi, la France arrivait avec un groupe offensif très attendu et un récit de cohésion autour de l'équipe, relevé notamment par [Le Monde](https://www.lemonde.fr/en/sports/article/2026/07/14/2026-world-cup-ahead-of-semifinal-against-spain-france-s-unity-is-its-superpower_6755466_9.html). Cette tension entre confiance et élimination en fait un cas utile pour observer la vitesse à laquelle une opinion sportive se recompose.
+Before kick-off, France arrived with a highly anticipated attacking group and a story of togetherness around the team, noted by [Le Monde](https://www.lemonde.fr/en/sports/article/2026/07/14/2026-world-cup-ahead-of-semifinal-against-spain-france-s-unity-is-its-superpower_6755466_9.html). The tension between confidence and elimination makes this a useful case for observing how quickly sports opinion is reorganized.
 
 ::: {.question}
-La confiance exprimée avant le match correspond-elle à la réaction émotionnelle après le 0–2, ou observe-t-on un écart mesurable entre l'attente et la réalité?
+Does the confidence expressed before the match match the emotional reaction after the 0–2, or is there a measurable gap between expectation and reality?
 :::
 
-Le prototype ci-dessous ne répond pas encore empiriquement à cette question. Il montre la forme finale de l'enquête avec un corpus synthétique équilibré. Cette séparation est essentielle: **le résultat du match est vérifié, les résultats d'opinion sont des démonstrations**.
+The prototype below does not yet answer this question empirically. It shows the final form of the investigation with a balanced synthetic corpus. This distinction is essential: **the match result is verified, while the opinion findings are demonstrations**.
 
-## Données et méthode
+## Data and method
 
-L'unité d'analyse prévue est le commentaire YouTube en français. La collecte réelle visera deux à trois vidéos avant le match et deux à trois après, pour environ 1 000 à 1 500 commentaires au total. Chaque source est assignée à une période explicite, `pre` ou `post`, afin d'éviter de déduire la période à partir du seul horodatage.
+The intended unit of analysis is the French-language YouTube comment. Real collection will target two to three videos before the match and two to three after it, producing roughly 1,000 to 1,500 comments in total. Each source is assigned an explicit `pre` or `post` period so that period membership is not inferred from timestamps alone.
 
 ::: {.method-strip}
-<div><strong>01</strong><span>Collecter les commentaires et documenter chaque vidéo source.</span></div>
-<div><strong>02</strong><span>Nettoyer, dédupliquer et conserver la variable de période.</span></div>
-<div><strong>03</strong><span>Classer le sentiment avec CamemBERT.</span></div>
-<div><strong>04</strong><span>Comparer les thèmes séparément avant et après.</span></div>
+<div><strong>01</strong><span>Collect comments and document every source video.</span></div>
+<div><strong>02</strong><span>Clean, deduplicate, and preserve the period field.</span></div>
+<div><strong>03</strong><span>Classify sentiment with CamemBERT.</span></div>
+<div><strong>04</strong><span>Compare topics separately before and after.</span></div>
 :::
 
-Le pipeline adapte le projet antérieur de l'équipe sur le transfert de Kylian Mbappé, disponible dans le dépôt [mbappe-nlp-sentiment-analysis](https://github.com/Mathilda-aller/mbappe-nlp-sentiment-analysis). La logique reste la même: collecte, nettoyage, classification du sentiment, modélisation thématique et visualisation. Le changement principal est la variable `period`, qui remplace la séparation temporelle liée au transfert.
+The pipeline adapts the team's earlier project on Kylian Mbappé's transfer, available in the [mbappe-nlp-sentiment-analysis](https://github.com/Mathilda-aller/mbappe-nlp-sentiment-analysis) repository. The logic remains the same: collection, cleaning, sentiment classification, topic modelling, and visualization. The main change is the `period` field, which replaces the transfer-based time split.
 
-::: {.callout-note title="Ce qui est réellement calculé ici"}
-Le fichier fourni contient 720 commentaires synthétiques, 360 par période. Les textes, sentiments et thèmes ont été générés pour tester la chaîne de rendu. Ils permettent de vérifier le code, le design et la narration, pas de tirer une conclusion sur le public francophone.
+::: {.callout-note title="What is actually calculated here"}
+The supplied file contains 720 synthetic comments, 360 per period. The texts, sentiments, and topics were generated to test the rendering pipeline. They verify the code, design, and narrative, but cannot support a conclusion about Francophone audiences.
 :::
 
 ```{python}
 #| label: data-audit
-#| tbl-cap: "Contrôle du corpus utilisé pour ce rendu"
+#| tbl-cap: "Audit of the corpus used for this render"
 audit = (
     comments.groupby("period", observed=True)
     .agg(
@@ -119,9 +119,9 @@ audit = (
 audit
 ```
 
-## Résultats de démonstration
+## Demonstration findings
 
-### 1. Le basculement émotionnel
+### 1. The emotional reversal
 
 ```{python}
 #| label: metric-band
@@ -129,19 +129,19 @@ audit
 pre_neg = float(sentiment.query("period == 'pre' and sentiment == 'negative'")["share"].iloc[0])
 post_neg = float(sentiment.query("period == 'post' and sentiment == 'negative'")["share"].iloc[0])
 print(f'''<div class="metric-band">
-  <div class="metric-main"><span class="metric-label">Hausse de la part négative</span><span class="metric-number">+{shift_pp:.1f}</span><span class="metric-label">points de pourcentage</span></div>
-  <div class="metric-context"><span class="metric-label">Dans le prototype</span><strong>{pre_neg:.0%} avant<br>{post_neg:.0%} après</strong></div>
+  <div class="metric-main"><span class="metric-label">Increase in negative share</span><span class="metric-number">+{shift_pp:.1f}</span><span class="metric-label">percentage points</span></div>
+  <div class="metric-context"><span class="metric-label">In the prototype</span><strong>{pre_neg:.0%} before<br>{post_neg:.0%} after</strong></div>
 </div>''')
 ```
 
 ```{python}
 #| label: fig-sentiment
-#| fig-cap: "Répartition du sentiment avant et après le match. Données synthétiques; les pourcentages illustrent le rendu attendu et non une mesure de l'opinion publique."
+#| fig-cap: "Sentiment distribution before and after the match. Synthetic data; percentages demonstrate the intended output and do not measure public opinion."
 #| fig-width: 11
 #| fig-height: 4.8
-labels = {"pre": "Avant le match", "post": "Après le match"}
+labels = {"pre": "Before the match", "post": "After the match"}
 colors = {"positive": BLUE, "neutral": AMBER, "negative": RED}
-display_names = {"positive": "Positif", "neutral": "Neutre", "negative": "Négatif"}
+display_names = {"positive": "Positive", "neutral": "Neutral", "negative": "Negative"}
 
 fig, ax = plt.subplots(figsize=(11, 4.8))
 left = {"pre": 0.0, "post": 0.0}
@@ -157,8 +157,8 @@ ax.set_yticks([0, 1], [labels["pre"], labels["post"]])
 ax.invert_yaxis()
 ax.set_xlim(0, 1)
 ax.xaxis.set_major_formatter(PercentFormatter(1))
-ax.set_xlabel("Part des commentaires")
-ax.set_title("La conversation simulée change de signe", loc="left", fontsize=20, pad=18)
+ax.set_xlabel("Share of comments")
+ax.set_title("The simulated conversation changes sign", loc="left", fontsize=20, pad=18)
 ax.legend(ncol=3, frameon=False, bbox_to_anchor=(0, -0.28), loc="upper left")
 ax.spines[["top", "right", "left"]].set_visible(False)
 ax.tick_params(axis="y", length=0, labelsize=12)
@@ -168,22 +168,22 @@ plt.tight_layout()
 plt.show()
 ```
 
-Dans ce scénario de démonstration, la part négative passe de 15 % à 62 %, soit **+47,2 points**. Le message narratif est immédiat: l'avant-match est dominé par l'anticipation positive, tandis que l'après-match est dominé par la déception et le blâme. Avec les vraies données, ce même calcul constituera le test principal de la question de recherche.
+In this demonstration scenario, the negative share rises from 15% to 62%, a **47.2 percentage-point increase**. The narrative is immediate: positive anticipation dominates before the match, while disappointment and blame dominate afterward. With real data, the same calculation will provide the main test of the research question.
 
-### 2. Les mots changent de fonction
+### 2. Words change function
 
-Le changement n'est pas seulement une question de polarité. Avant le match, le vocabulaire sert à se projeter: pronostics, composition et confiance. Après, il sert à expliquer: joueurs, tactique, défense espagnole et conséquences.
+The shift is not only about polarity. Before the match, language projects forward through predictions, line-ups, and confidence. Afterward, it tries to explain through players, tactics, Spain's defence, and consequences.
 
 ```{python}
 #| label: fig-topics
-#| fig-cap: "Thèmes dominants par période dans le corpus synthétique. Les modèles réels seront entraînés séparément sur les deux périodes."
+#| fig-cap: "Dominant topics by period in the synthetic corpus. The real models will be trained separately on the two periods."
 #| fig-width: 11
 #| fig-height: 6.5
 fig, axes = plt.subplots(1, 2, figsize=(11, 6.5), sharex=True)
 for ax, period, title, color in zip(
     axes,
     ["pre", "post"],
-    ["Avant: se projeter", "Après: expliquer"],
+    ["Before: projecting", "After: explaining"],
     [BLUE, RED],
 ):
     subset = topics.query("period == @period").sort_values("share")
@@ -197,20 +197,20 @@ for ax, period, title, color in zip(
     ax.set_axisbelow(True)
     ax.spines[["top", "right", "left"]].set_visible(False)
     ax.tick_params(axis="y", length=0)
-axes[0].set_xlabel("Part des commentaires")
-axes[1].set_xlabel("Part des commentaires")
-fig.suptitle("Deux moments, deux rôles pour la conversation", x=0.07, ha="left", fontsize=21, fontweight="bold")
+axes[0].set_xlabel("Share of comments")
+axes[1].set_xlabel("Share of comments")
+fig.suptitle("Two moments, two roles for conversation", x=0.07, ha="left", fontsize=21, fontweight="bold")
 plt.tight_layout(rect=[0, 0, 1, 0.92])
 plt.show()
 ```
 
-### 3. Empreintes lexicales
+### 3. Lexical fingerprints
 
-Les nuages de mots sont conservés comme vue exploratoire, mais ils ne portent pas seuls l'interprétation. Leur fonction est d'aider à repérer rapidement les mots à relire dans le contexte des commentaires.
+Word clouds are retained as an exploratory view, but they do not carry the interpretation on their own. Their role is to highlight words that should be reread in the context of full comments.
 
 ```{python}
 #| label: fig-wordclouds
-#| fig-cap: "Empreintes lexicales du corpus synthétique. La taille indique la fréquence après suppression d'une courte liste de mots-outils français."
+#| fig-cap: "Lexical fingerprints of the synthetic corpus. Size indicates frequency after a short list of French stopwords is removed."
 #| fig-width: 11
 #| fig-height: 5.6
 from wordcloud import WordCloud
@@ -225,7 +225,7 @@ fig, axes = plt.subplots(1, 2, figsize=(11, 5.6))
 for ax, period, title, color in zip(
     axes,
     ["pre", "post"],
-    ["Avant le match", "Après le match"],
+    ["Before the match", "After the match"],
     [BLUE, RED],
 ):
     text = " ".join(comments.loc[comments["period"] == period, "text"])
@@ -246,40 +246,40 @@ plt.tight_layout()
 plt.show()
 ```
 
-## L'histoire que les vraies données devront tester
+## The story the real data must test
 
-<p class="lead">Le résultat sportif est instantané; son explication collective ne l'est pas. L'intérêt du projet est de mesurer ce passage de la projection au diagnostic sans confondre volume de réactions et représentativité.</p>
+<p class="lead">The sporting result is instant; its collective explanation is not. The project measures the passage from projection to diagnosis without confusing reaction volume with representativeness.</p>
 
-Dans la maquette, l'écart est volontairement lisible. La confiance d'avant-match cède la place à trois mouvements: critique des joueurs, remise en cause tactique et reconnaissance de la défense espagnole. Cette structure donne au rapport une histoire testable plutôt qu'une simple collection de graphiques.
+In the prototype, the gap is deliberately legible. Pre-match confidence gives way to three movements: player criticism, tactical blame, and recognition of Spain's defence. This structure gives the report a testable story rather than a loose collection of charts.
 
 <ol class="evidence-list">
-<li><span><strong>Mesurer le basculement.</strong> Comparer les proportions positives, neutres et négatives sur des volumes équilibrés.</span></li>
-<li><span><strong>Nommer le déplacement.</strong> Entraîner cinq thèmes séparés avant et après, puis relire des commentaires proches du centre de chaque thème.</span></li>
-<li><span><strong>Vérifier la temporalité.</strong> Si les horodatages le permettent, observer si la négativité culmine immédiatement ou se stabilise dans les heures suivantes.</span></li>
+<li><span><strong>Measure the reversal.</strong> Compare positive, neutral, and negative proportions using balanced volumes.</span></li>
+<li><span><strong>Name the movement.</strong> Train five topics separately before and after, then reread comments located near the centre of each topic.</span></li>
+<li><span><strong>Check the timing.</strong> If timestamps allow, observe whether negativity peaks immediately or stabilizes over the following hours.</span></li>
 </ol>
 
-Le verdict final pourra être moins spectaculaire que la démonstration. Ce n'est pas un problème: la valeur journalistique vient de la clarté du test, de la transparence des limites et de la capacité du lecteur à suivre le raisonnement.
+The final verdict may be less dramatic than the demonstration. That is not a problem: the journalistic value comes from a clear test, transparent limitations, and the reader's ability to follow the reasoning.
 
-## Limites
+## Limitations
 
-Les commentaires YouTube ne représentent pas « l'opinion francophone ». Ils reflètent les publics de quelques chaînes, les mécanismes de recommandation de la plateforme et la propension particulière de certains spectateurs à commenter. Une comparaison équilibrée améliore la lisibilité, pas la représentativité.
+YouTube comments do not represent “Francophone opinion.” They reflect the audiences of a few channels, the platform's recommendation systems, and the particular tendency of some viewers to comment. A balanced comparison improves legibility, not representativeness.
 
-CamemBERT peut mal classer l'ironie, le sarcasme, les références footballistiques et les messages très courts. Les résultats devront donc être accompagnés d'une vérification manuelle d'un échantillon stratifié. De même, LDA produit des regroupements lexicaux que les chercheurs nomment après lecture; un thème n'est pas une catégorie naturelle découverte sans jugement humain.
+CamemBERT can misclassify irony, sarcasm, football references, and very short messages. The results therefore require manual checking with a stratified sample. Similarly, LDA produces lexical groupings that researchers name after reading; a topic is not a natural category discovered without human judgement.
 
-Enfin, le corpus actuel est synthétique. Il sert à démontrer une structure reproductible et une expérience de lecture. **Aucune valeur chiffrée de ce rendu ne doit être citée comme résultat de recherche.**
+Finally, the current corpus is synthetic. It demonstrates a reproducible structure and reading experience. **No numerical value in this render should be cited as a research finding.**
 
-## Reproductibilité
+## Reproducibility
 
-Le rapport lit un seul contrat de données, `data/comments.csv`. Pour passer à l'enquête réelle, il suffit de produire les mêmes colonnes, de mettre `is_demo` à `false`, puis de relancer la validation et le rendu.
+The report reads one data contract, `data/comments.csv`. To move to the real investigation, produce the same columns, set `is_demo` to `false`, then rerun validation and rendering.
 
 ```{python}
 #| label: reproducibility-check
 required = {"comment_id", "period", "published_at", "source_video", "text", "sentiment", "topic", "is_demo"}
 missing = required.difference(comments.columns)
-assert not missing, f"Colonnes manquantes: {sorted(missing)}"
+assert not missing, f"Missing columns: {sorted(missing)}"
 assert set(comments["period"].astype(str)) == {"pre", "post"}
 assert comments["comment_id"].is_unique
-print(f"✓ {len(comments):,} lignes validées · {comments['source_video'].nunique()} sources · démonstration: {is_demo}")
+print(f"✓ {len(comments):,} validated rows · {comments['source_video'].nunique()} sources · demonstration: {is_demo}")
 ```
 
-Les décisions d'équipe, responsabilités, contrôles et étapes de remplacement sont documentés dans le dépôt afin que l'historique du travail fasse partie du livrable, et pas seulement son résultat final.
+Team decisions, responsibilities, checks, and replacement steps are documented in the repository so that the history of the work is part of the deliverable, not only its final output.

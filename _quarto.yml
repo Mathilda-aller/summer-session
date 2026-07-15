@@ -3,11 +3,11 @@ project:
   output-dir: _site
 
 website:
-  title: "L'écart"
+  title: "The Gap"
   navbar: false
   page-footer:
-    left: "Projet de journalisme de données · Été 2026"
-    right: "Méthode et code reproductibles"
+    left: "Data journalism project · Summer 2026"
+    right: "Reproducible method and code"
 
 format:
   html:
@@ -17,7 +17,7 @@ format:
     toc: true
     toc-location: right
     code-fold: true
-    code-summary: "Voir le code"
+    code-summary: "Show the code"
     smooth-scroll: true
     anchor-sections: true
 
@@ -26,4 +26,3 @@ execute:
   warning: false
   message: false
   cache: false
-
