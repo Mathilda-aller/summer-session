@@ -1,0 +1,721 @@
+﻿comment_id,period,published_at,source_video,text,sentiment,topic,is_demo
+demo_pre_0001,pre,2026-07-13T08:00:00+00:00,pre_preview_01,Le pressing et les transitions seront la clé du match.,negative,Tactics,true
+demo_pre_0002,pre,2026-07-13T08:06:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",negative,Predictions,true
+demo_pre_0003,pre,2026-07-13T08:11:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0004,pre,2026-07-13T08:17:00+00:00,pre_preview_01,Il ne faut surtout pas laisser l'Espagne installer son jeu.,neutral,Tactics,true
+demo_pre_0005,pre,2026-07-13T08:23:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0006,pre,2026-07-13T08:28:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0007,pre,2026-07-13T08:34:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0008,pre,2026-07-13T08:40:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",neutral,Confidence,true
+demo_pre_0009,pre,2026-07-13T08:45:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0010,pre,2026-07-13T08:51:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0011,pre,2026-07-13T08:57:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0012,pre,2026-07-13T09:03:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0013,pre,2026-07-13T09:08:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0014,pre,2026-07-13T09:14:00+00:00,pre_lineup_02,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0015,pre,2026-07-13T09:20:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0016,pre,2026-07-13T09:25:00+00:00,pre_preview_01,Le pressing et les transitions seront la clé du match.,neutral,Tactics,true
+demo_pre_0017,pre,2026-07-13T09:31:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0018,pre,2026-07-13T09:37:00+00:00,pre_prediction_03,"La Roja est solide, ce sera loin d'être facile.",negative,Respect for Spain,true
+demo_pre_0019,pre,2026-07-13T09:42:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0020,pre,2026-07-13T09:48:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0021,pre,2026-07-13T09:54:00+00:00,pre_prediction_03,Le duel au milieu décidera de la rencontre.,positive,Tactics,true
+demo_pre_0022,pre,2026-07-13T09:59:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0023,pre,2026-07-13T10:05:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0024,pre,2026-07-13T10:11:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0025,pre,2026-07-13T10:16:00+00:00,pre_preview_01,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0026,pre,2026-07-13T10:22:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0027,pre,2026-07-13T10:28:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0028,pre,2026-07-13T10:33:00+00:00,pre_preview_01,Le pressing et les transitions seront la clé du match.,negative,Tactics,true
+demo_pre_0029,pre,2026-07-13T10:39:00+00:00,pre_lineup_02,"Respect à cette équipe espagnole, elle concède très peu.",neutral,Respect for Spain,true
+demo_pre_0030,pre,2026-07-13T10:45:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0031,pre,2026-07-13T10:50:00+00:00,pre_preview_01,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0032,pre,2026-07-13T10:56:00+00:00,pre_lineup_02,Il ne faut surtout pas laisser l'Espagne installer son jeu.,negative,Tactics,true
+demo_pre_0033,pre,2026-07-13T11:02:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0034,pre,2026-07-13T11:08:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0035,pre,2026-07-13T11:13:00+00:00,pre_lineup_02,"Respect à cette équipe espagnole, elle concède très peu.",negative,Respect for Spain,true
+demo_pre_0036,pre,2026-07-13T11:19:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0037,pre,2026-07-13T11:25:00+00:00,pre_preview_01,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0038,pre,2026-07-13T11:30:00+00:00,pre_lineup_02,Il ne faut surtout pas laisser l'Espagne installer son jeu.,positive,Tactics,true
+demo_pre_0039,pre,2026-07-13T11:36:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0040,pre,2026-07-13T11:42:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,negative,Predictions,true
+demo_pre_0041,pre,2026-07-13T11:47:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0042,pre,2026-07-13T11:53:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",neutral,Confidence,true
+demo_pre_0043,pre,2026-07-13T11:59:00+00:00,pre_preview_01,Une génération pareille doit saisir sa chance.,negative,Confidence,true
+demo_pre_0044,pre,2026-07-13T12:04:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,neutral,Line-up,true
+demo_pre_0045,pre,2026-07-13T12:10:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0046,pre,2026-07-13T12:16:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,neutral,Predictions,true
+demo_pre_0047,pre,2026-07-13T12:21:00+00:00,pre_lineup_02,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0048,pre,2026-07-13T12:27:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0049,pre,2026-07-13T12:33:00+00:00,pre_preview_01,Le duel au milieu décidera de la rencontre.,negative,Tactics,true
+demo_pre_0050,pre,2026-07-13T12:38:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",negative,Predictions,true
+demo_pre_0051,pre,2026-07-13T12:44:00+00:00,pre_prediction_03,Les Bleus ont les armes pour aller en finale.,neutral,Confidence,true
+demo_pre_0052,pre,2026-07-13T12:50:00+00:00,pre_preview_01,"Attention, l'Espagne défend très bien depuis le début.",neutral,Respect for Spain,true
+demo_pre_0053,pre,2026-07-13T12:55:00+00:00,pre_lineup_02,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0054,pre,2026-07-13T13:01:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0055,pre,2026-07-13T13:07:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",negative,Predictions,true
+demo_pre_0056,pre,2026-07-13T13:13:00+00:00,pre_lineup_02,"Attention, l'Espagne défend très bien depuis le début.",positive,Respect for Spain,true
+demo_pre_0057,pre,2026-07-13T13:18:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,neutral,Line-up,true
+demo_pre_0058,pre,2026-07-13T13:24:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0059,pre,2026-07-13T13:30:00+00:00,pre_lineup_02,Les Bleus ont les armes pour aller en finale.,negative,Confidence,true
+demo_pre_0060,pre,2026-07-13T13:35:00+00:00,pre_prediction_03,Il ne faut surtout pas laisser l'Espagne installer son jeu.,positive,Tactics,true
+demo_pre_0061,pre,2026-07-13T13:41:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0062,pre,2026-07-13T13:47:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0063,pre,2026-07-13T13:52:00+00:00,pre_prediction_03,"La Roja est solide, ce sera loin d'être facile.",positive,Respect for Spain,true
+demo_pre_0064,pre,2026-07-13T13:58:00+00:00,pre_preview_01,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0065,pre,2026-07-13T14:04:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,negative,Predictions,true
+demo_pre_0066,pre,2026-07-13T14:09:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",negative,Predictions,true
+demo_pre_0067,pre,2026-07-13T14:15:00+00:00,pre_preview_01,Le pressing et les transitions seront la clé du match.,neutral,Tactics,true
+demo_pre_0068,pre,2026-07-13T14:21:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0069,pre,2026-07-13T14:26:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0070,pre,2026-07-13T14:32:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0071,pre,2026-07-13T14:38:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",neutral,Confidence,true
+demo_pre_0072,pre,2026-07-13T14:43:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",negative,Line-up,true
+demo_pre_0073,pre,2026-07-13T14:49:00+00:00,pre_preview_01,Olise et Dembélé doivent trouver Mbappé rapidement.,neutral,Line-up,true
+demo_pre_0074,pre,2026-07-13T14:55:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0075,pre,2026-07-13T15:01:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0076,pre,2026-07-13T15:06:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0077,pre,2026-07-13T15:12:00+00:00,pre_lineup_02,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0078,pre,2026-07-13T15:18:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0079,pre,2026-07-13T15:23:00+00:00,pre_preview_01,"Attention, l'Espagne défend très bien depuis le début.",negative,Respect for Spain,true
+demo_pre_0080,pre,2026-07-13T15:29:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,negative,Line-up,true
+demo_pre_0081,pre,2026-07-13T15:35:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0082,pre,2026-07-13T15:40:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,negative,Confidence,true
+demo_pre_0083,pre,2026-07-13T15:46:00+00:00,pre_lineup_02,Le duel au milieu décidera de la rencontre.,positive,Tactics,true
+demo_pre_0084,pre,2026-07-13T15:52:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",negative,Predictions,true
+demo_pre_0085,pre,2026-07-13T15:57:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0086,pre,2026-07-13T16:03:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0087,pre,2026-07-13T16:09:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0088,pre,2026-07-13T16:14:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0089,pre,2026-07-13T16:20:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0090,pre,2026-07-13T16:26:00+00:00,pre_prediction_03,"Attention, l'Espagne défend très bien depuis le début.",positive,Respect for Spain,true
+demo_pre_0091,pre,2026-07-13T16:31:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0092,pre,2026-07-13T16:37:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0093,pre,2026-07-13T16:43:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0094,pre,2026-07-13T16:48:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,negative,Predictions,true
+demo_pre_0095,pre,2026-07-13T16:54:00+00:00,pre_lineup_02,Il ne faut surtout pas laisser l'Espagne installer son jeu.,neutral,Tactics,true
+demo_pre_0096,pre,2026-07-13T17:00:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0097,pre,2026-07-13T17:06:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,neutral,Confidence,true
+demo_pre_0098,pre,2026-07-13T17:11:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,negative,Predictions,true
+demo_pre_0099,pre,2026-07-13T17:17:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,negative,Line-up,true
+demo_pre_0100,pre,2026-07-13T17:23:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0101,pre,2026-07-13T17:28:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0102,pre,2026-07-13T17:34:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0103,pre,2026-07-13T17:40:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0104,pre,2026-07-13T17:45:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0105,pre,2026-07-13T17:51:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0106,pre,2026-07-13T17:57:00+00:00,pre_preview_01,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0107,pre,2026-07-13T18:02:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",negative,Predictions,true
+demo_pre_0108,pre,2026-07-13T18:08:00+00:00,pre_prediction_03,"La Roja est solide, ce sera loin d'être facile.",negative,Respect for Spain,true
+demo_pre_0109,pre,2026-07-13T18:14:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0110,pre,2026-07-13T18:19:00+00:00,pre_lineup_02,Les Bleus ont les armes pour aller en finale.,negative,Confidence,true
+demo_pre_0111,pre,2026-07-13T18:25:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0112,pre,2026-07-13T18:31:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0113,pre,2026-07-13T18:36:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0114,pre,2026-07-13T18:42:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0115,pre,2026-07-13T18:48:00+00:00,pre_preview_01,Le duel au milieu décidera de la rencontre.,neutral,Tactics,true
+demo_pre_0116,pre,2026-07-13T18:53:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0117,pre,2026-07-13T18:59:00+00:00,pre_prediction_03,Le duel au milieu décidera de la rencontre.,positive,Tactics,true
+demo_pre_0118,pre,2026-07-13T19:05:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0119,pre,2026-07-13T19:11:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0120,pre,2026-07-13T19:16:00+00:00,pre_prediction_03,"Respect à cette équipe espagnole, elle concède très peu.",positive,Respect for Spain,true
+demo_pre_0121,pre,2026-07-13T19:22:00+00:00,pre_preview_01,"On y croit, cette équipe a montré beaucoup de caractère.",neutral,Confidence,true
+demo_pre_0122,pre,2026-07-13T19:28:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0123,pre,2026-07-13T19:33:00+00:00,pre_prediction_03,Il ne faut surtout pas laisser l'Espagne installer son jeu.,positive,Tactics,true
+demo_pre_0124,pre,2026-07-13T19:39:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0125,pre,2026-07-13T19:45:00+00:00,pre_lineup_02,"Le onze est ambitieux, il faudra gagner le milieu.",negative,Line-up,true
+demo_pre_0126,pre,2026-07-13T19:50:00+00:00,pre_prediction_03,Le pressing et les transitions seront la clé du match.,positive,Tactics,true
+demo_pre_0127,pre,2026-07-13T19:56:00+00:00,pre_preview_01,Olise et Dembélé doivent trouver Mbappé rapidement.,neutral,Line-up,true
+demo_pre_0128,pre,2026-07-13T20:02:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0129,pre,2026-07-13T20:07:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0130,pre,2026-07-13T20:13:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,neutral,Confidence,true
+demo_pre_0131,pre,2026-07-13T20:19:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0132,pre,2026-07-13T20:24:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,neutral,Line-up,true
+demo_pre_0133,pre,2026-07-13T20:30:00+00:00,pre_preview_01,Il ne faut surtout pas laisser l'Espagne installer son jeu.,positive,Tactics,true
+demo_pre_0134,pre,2026-07-13T20:36:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0135,pre,2026-07-13T20:41:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0136,pre,2026-07-13T20:47:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0137,pre,2026-07-13T20:53:00+00:00,pre_lineup_02,"Attention, l'Espagne défend très bien depuis le début.",neutral,Respect for Spain,true
+demo_pre_0138,pre,2026-07-13T20:58:00+00:00,pre_prediction_03,Le duel au milieu décidera de la rencontre.,neutral,Tactics,true
+demo_pre_0139,pre,2026-07-13T21:04:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0140,pre,2026-07-13T21:10:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0141,pre,2026-07-13T21:16:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",negative,Confidence,true
+demo_pre_0142,pre,2026-07-13T21:21:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0143,pre,2026-07-13T21:27:00+00:00,pre_lineup_02,"Respect à cette équipe espagnole, elle concède très peu.",positive,Respect for Spain,true
+demo_pre_0144,pre,2026-07-13T21:33:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0145,pre,2026-07-13T21:38:00+00:00,pre_preview_01,Il ne faut surtout pas laisser l'Espagne installer son jeu.,neutral,Tactics,true
+demo_pre_0146,pre,2026-07-13T21:44:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",negative,Predictions,true
+demo_pre_0147,pre,2026-07-13T21:50:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0148,pre,2026-07-13T21:55:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0149,pre,2026-07-13T22:01:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0150,pre,2026-07-13T22:07:00+00:00,pre_prediction_03,Le pressing et les transitions seront la clé du match.,neutral,Tactics,true
+demo_pre_0151,pre,2026-07-13T22:12:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0152,pre,2026-07-13T22:18:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0153,pre,2026-07-13T22:24:00+00:00,pre_prediction_03,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0154,pre,2026-07-13T22:29:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0155,pre,2026-07-13T22:35:00+00:00,pre_lineup_02,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0156,pre,2026-07-13T22:41:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0157,pre,2026-07-13T22:46:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0158,pre,2026-07-13T22:52:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0159,pre,2026-07-13T22:58:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,neutral,Line-up,true
+demo_pre_0160,pre,2026-07-13T23:04:00+00:00,pre_preview_01,"Attention, l'Espagne défend très bien depuis le début.",negative,Respect for Spain,true
+demo_pre_0161,pre,2026-07-13T23:09:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0162,pre,2026-07-13T23:15:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,neutral,Line-up,true
+demo_pre_0163,pre,2026-07-13T23:21:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,neutral,Line-up,true
+demo_pre_0164,pre,2026-07-13T23:26:00+00:00,pre_lineup_02,Les Bleus ont les armes pour aller en finale.,neutral,Confidence,true
+demo_pre_0165,pre,2026-07-13T23:32:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0166,pre,2026-07-13T23:38:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0167,pre,2026-07-13T23:43:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,negative,Predictions,true
+demo_pre_0168,pre,2026-07-13T23:49:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0169,pre,2026-07-13T23:55:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0170,pre,2026-07-14T00:00:00+00:00,pre_lineup_02,Le pressing et les transitions seront la clé du match.,neutral,Tactics,true
+demo_pre_0171,pre,2026-07-14T00:06:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0172,pre,2026-07-14T00:12:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0173,pre,2026-07-14T00:17:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0174,pre,2026-07-14T00:23:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0175,pre,2026-07-14T00:29:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0176,pre,2026-07-14T00:34:00+00:00,pre_lineup_02,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0177,pre,2026-07-14T00:40:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0178,pre,2026-07-14T00:46:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,neutral,Line-up,true
+demo_pre_0179,pre,2026-07-14T00:51:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0180,pre,2026-07-14T00:57:00+00:00,pre_prediction_03,Il ne faut surtout pas laisser l'Espagne installer son jeu.,negative,Tactics,true
+demo_pre_0181,pre,2026-07-14T01:03:00+00:00,pre_preview_01,Il ne faut surtout pas laisser l'Espagne installer son jeu.,positive,Tactics,true
+demo_pre_0182,pre,2026-07-14T01:09:00+00:00,pre_lineup_02,Le duel au milieu décidera de la rencontre.,positive,Tactics,true
+demo_pre_0183,pre,2026-07-14T01:14:00+00:00,pre_prediction_03,Il ne faut surtout pas laisser l'Espagne installer son jeu.,neutral,Tactics,true
+demo_pre_0184,pre,2026-07-14T01:20:00+00:00,pre_preview_01,Il ne faut surtout pas laisser l'Espagne installer son jeu.,neutral,Tactics,true
+demo_pre_0185,pre,2026-07-14T01:26:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0186,pre,2026-07-14T01:31:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0187,pre,2026-07-14T01:37:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0188,pre,2026-07-14T01:43:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,neutral,Predictions,true
+demo_pre_0189,pre,2026-07-14T01:48:00+00:00,pre_prediction_03,Le duel au milieu décidera de la rencontre.,positive,Tactics,true
+demo_pre_0190,pre,2026-07-14T01:54:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0191,pre,2026-07-14T02:00:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0192,pre,2026-07-14T02:05:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0193,pre,2026-07-14T02:11:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0194,pre,2026-07-14T02:17:00+00:00,pre_lineup_02,"Attention, l'Espagne défend très bien depuis le début.",neutral,Respect for Spain,true
+demo_pre_0195,pre,2026-07-14T02:22:00+00:00,pre_prediction_03,"Respect à cette équipe espagnole, elle concède très peu.",neutral,Respect for Spain,true
+demo_pre_0196,pre,2026-07-14T02:28:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0197,pre,2026-07-14T02:34:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",negative,Confidence,true
+demo_pre_0198,pre,2026-07-14T02:39:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,neutral,Predictions,true
+demo_pre_0199,pre,2026-07-14T02:45:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0200,pre,2026-07-14T02:51:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0201,pre,2026-07-14T02:56:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0202,pre,2026-07-14T03:02:00+00:00,pre_preview_01,Le pressing et les transitions seront la clé du match.,negative,Tactics,true
+demo_pre_0203,pre,2026-07-14T03:08:00+00:00,pre_lineup_02,Il ne faut surtout pas laisser l'Espagne installer son jeu.,negative,Tactics,true
+demo_pre_0204,pre,2026-07-14T03:14:00+00:00,pre_prediction_03,Le pressing et les transitions seront la clé du match.,positive,Tactics,true
+demo_pre_0205,pre,2026-07-14T03:19:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0206,pre,2026-07-14T03:25:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0207,pre,2026-07-14T03:31:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0208,pre,2026-07-14T03:36:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0209,pre,2026-07-14T03:42:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0210,pre,2026-07-14T03:48:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,negative,Line-up,true
+demo_pre_0211,pre,2026-07-14T03:53:00+00:00,pre_preview_01,"On y croit, cette équipe a montré beaucoup de caractère.",neutral,Confidence,true
+demo_pre_0212,pre,2026-07-14T03:59:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0213,pre,2026-07-14T04:05:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,neutral,Predictions,true
+demo_pre_0214,pre,2026-07-14T04:10:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0215,pre,2026-07-14T04:16:00+00:00,pre_lineup_02,Le pressing et les transitions seront la clé du match.,positive,Tactics,true
+demo_pre_0216,pre,2026-07-14T04:22:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0217,pre,2026-07-14T04:27:00+00:00,pre_preview_01,Le duel au milieu décidera de la rencontre.,positive,Tactics,true
+demo_pre_0218,pre,2026-07-14T04:33:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0219,pre,2026-07-14T04:39:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,negative,Confidence,true
+demo_pre_0220,pre,2026-07-14T04:44:00+00:00,pre_preview_01,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0221,pre,2026-07-14T04:50:00+00:00,pre_lineup_02,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0222,pre,2026-07-14T04:56:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0223,pre,2026-07-14T05:02:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0224,pre,2026-07-14T05:07:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",negative,Confidence,true
+demo_pre_0225,pre,2026-07-14T05:13:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0226,pre,2026-07-14T05:19:00+00:00,pre_preview_01,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0227,pre,2026-07-14T05:24:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0228,pre,2026-07-14T05:30:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0229,pre,2026-07-14T05:36:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0230,pre,2026-07-14T05:41:00+00:00,pre_lineup_02,"La Roja est solide, ce sera loin d'être facile.",neutral,Respect for Spain,true
+demo_pre_0231,pre,2026-07-14T05:47:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0232,pre,2026-07-14T05:53:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0233,pre,2026-07-14T05:58:00+00:00,pre_lineup_02,Le duel au milieu décidera de la rencontre.,positive,Tactics,true
+demo_pre_0234,pre,2026-07-14T06:04:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0235,pre,2026-07-14T06:10:00+00:00,pre_preview_01,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0236,pre,2026-07-14T06:15:00+00:00,pre_lineup_02,"Respect à cette équipe espagnole, elle concède très peu.",positive,Respect for Spain,true
+demo_pre_0237,pre,2026-07-14T06:21:00+00:00,pre_prediction_03,Le pressing et les transitions seront la clé du match.,positive,Tactics,true
+demo_pre_0238,pre,2026-07-14T06:27:00+00:00,pre_preview_01,"On y croit, cette équipe a montré beaucoup de caractère.",negative,Confidence,true
+demo_pre_0239,pre,2026-07-14T06:32:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0240,pre,2026-07-14T06:38:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0241,pre,2026-07-14T06:44:00+00:00,pre_preview_01,Il ne faut surtout pas laisser l'Espagne installer son jeu.,positive,Tactics,true
+demo_pre_0242,pre,2026-07-14T06:49:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,negative,Predictions,true
+demo_pre_0243,pre,2026-07-14T06:55:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0244,pre,2026-07-14T07:01:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0245,pre,2026-07-14T07:07:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0246,pre,2026-07-14T07:12:00+00:00,pre_prediction_03,"Respect à cette équipe espagnole, elle concède très peu.",positive,Respect for Spain,true
+demo_pre_0247,pre,2026-07-14T07:18:00+00:00,pre_preview_01,"On y croit, cette équipe a montré beaucoup de caractère.",neutral,Confidence,true
+demo_pre_0248,pre,2026-07-14T07:24:00+00:00,pre_lineup_02,Il ne faut surtout pas laisser l'Espagne installer son jeu.,positive,Tactics,true
+demo_pre_0249,pre,2026-07-14T07:29:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0250,pre,2026-07-14T07:35:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0251,pre,2026-07-14T07:41:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,negative,Predictions,true
+demo_pre_0252,pre,2026-07-14T07:46:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0253,pre,2026-07-14T07:52:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0254,pre,2026-07-14T07:58:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0255,pre,2026-07-14T08:03:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0256,pre,2026-07-14T08:09:00+00:00,pre_preview_01,Il ne faut surtout pas laisser l'Espagne installer son jeu.,positive,Tactics,true
+demo_pre_0257,pre,2026-07-14T08:15:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0258,pre,2026-07-14T08:20:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",negative,Line-up,true
+demo_pre_0259,pre,2026-07-14T08:26:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0260,pre,2026-07-14T08:32:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0261,pre,2026-07-14T08:37:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0262,pre,2026-07-14T08:43:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0263,pre,2026-07-14T08:49:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0264,pre,2026-07-14T08:54:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,negative,Predictions,true
+demo_pre_0265,pre,2026-07-14T09:00:00+00:00,pre_preview_01,Le duel au milieu décidera de la rencontre.,neutral,Tactics,true
+demo_pre_0266,pre,2026-07-14T09:06:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0267,pre,2026-07-14T09:12:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0268,pre,2026-07-14T09:17:00+00:00,pre_preview_01,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0269,pre,2026-07-14T09:23:00+00:00,pre_lineup_02,"La Roja est solide, ce sera loin d'être facile.",positive,Respect for Spain,true
+demo_pre_0270,pre,2026-07-14T09:29:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0271,pre,2026-07-14T09:34:00+00:00,pre_preview_01,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0272,pre,2026-07-14T09:40:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,neutral,Line-up,true
+demo_pre_0273,pre,2026-07-14T09:46:00+00:00,pre_prediction_03,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0274,pre,2026-07-14T09:51:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,negative,Predictions,true
+demo_pre_0275,pre,2026-07-14T09:57:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0276,pre,2026-07-14T10:03:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0277,pre,2026-07-14T10:08:00+00:00,pre_preview_01,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0278,pre,2026-07-14T10:14:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0279,pre,2026-07-14T10:20:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0280,pre,2026-07-14T10:25:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0281,pre,2026-07-14T10:31:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",neutral,Confidence,true
+demo_pre_0282,pre,2026-07-14T10:37:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0283,pre,2026-07-14T10:42:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0284,pre,2026-07-14T10:48:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0285,pre,2026-07-14T10:54:00+00:00,pre_prediction_03,Le pressing et les transitions seront la clé du match.,positive,Tactics,true
+demo_pre_0286,pre,2026-07-14T10:59:00+00:00,pre_preview_01,"La Roja est solide, ce sera loin d'être facile.",neutral,Respect for Spain,true
+demo_pre_0287,pre,2026-07-14T11:05:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0288,pre,2026-07-14T11:11:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0289,pre,2026-07-14T11:17:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0290,pre,2026-07-14T11:22:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0291,pre,2026-07-14T11:28:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",negative,Predictions,true
+demo_pre_0292,pre,2026-07-14T11:34:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,negative,Line-up,true
+demo_pre_0293,pre,2026-07-14T11:39:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0294,pre,2026-07-14T11:45:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0295,pre,2026-07-14T11:51:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,neutral,Line-up,true
+demo_pre_0296,pre,2026-07-14T11:56:00+00:00,pre_lineup_02,"La Roja est solide, ce sera loin d'être facile.",positive,Respect for Spain,true
+demo_pre_0297,pre,2026-07-14T12:02:00+00:00,pre_prediction_03,Le pressing et les transitions seront la clé du match.,neutral,Tactics,true
+demo_pre_0298,pre,2026-07-14T12:08:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0299,pre,2026-07-14T12:13:00+00:00,pre_lineup_02,"La Roja est solide, ce sera loin d'être facile.",positive,Respect for Spain,true
+demo_pre_0300,pre,2026-07-14T12:19:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,neutral,Line-up,true
+demo_pre_0301,pre,2026-07-14T12:25:00+00:00,pre_preview_01,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0302,pre,2026-07-14T12:30:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0303,pre,2026-07-14T12:36:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0304,pre,2026-07-14T12:42:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,negative,Line-up,true
+demo_pre_0305,pre,2026-07-14T12:47:00+00:00,pre_lineup_02,Mon prono: victoire de la France avec un but d'écart.,neutral,Predictions,true
+demo_pre_0306,pre,2026-07-14T12:53:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",positive,Confidence,true
+demo_pre_0307,pre,2026-07-14T12:59:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0308,pre,2026-07-14T13:05:00+00:00,pre_lineup_02,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0309,pre,2026-07-14T13:10:00+00:00,pre_prediction_03,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0310,pre,2026-07-14T13:16:00+00:00,pre_preview_01,Le pressing et les transitions seront la clé du match.,positive,Tactics,true
+demo_pre_0311,pre,2026-07-14T13:22:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0312,pre,2026-07-14T13:27:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0313,pre,2026-07-14T13:33:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0314,pre,2026-07-14T13:39:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0315,pre,2026-07-14T13:44:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0316,pre,2026-07-14T13:50:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0317,pre,2026-07-14T13:56:00+00:00,pre_lineup_02,Olise et Dembélé doivent trouver Mbappé rapidement.,negative,Line-up,true
+demo_pre_0318,pre,2026-07-14T14:01:00+00:00,pre_prediction_03,"Attention, l'Espagne défend très bien depuis le début.",neutral,Respect for Spain,true
+demo_pre_0319,pre,2026-07-14T14:07:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0320,pre,2026-07-14T14:13:00+00:00,pre_lineup_02,Le pressing et les transitions seront la clé du match.,positive,Tactics,true
+demo_pre_0321,pre,2026-07-14T14:18:00+00:00,pre_prediction_03,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0322,pre,2026-07-14T14:24:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0323,pre,2026-07-14T14:30:00+00:00,pre_lineup_02,Le duel au milieu décidera de la rencontre.,positive,Tactics,true
+demo_pre_0324,pre,2026-07-14T14:35:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,negative,Line-up,true
+demo_pre_0325,pre,2026-07-14T14:41:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0326,pre,2026-07-14T14:47:00+00:00,pre_lineup_02,"On y croit, cette équipe a montré beaucoup de caractère.",negative,Confidence,true
+demo_pre_0327,pre,2026-07-14T14:52:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0328,pre,2026-07-14T14:58:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0329,pre,2026-07-14T15:04:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0330,pre,2026-07-14T15:10:00+00:00,pre_prediction_03,"On y croit, cette équipe a montré beaucoup de caractère.",negative,Confidence,true
+demo_pre_0331,pre,2026-07-14T15:15:00+00:00,pre_preview_01,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0332,pre,2026-07-14T15:21:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,negative,Predictions,true
+demo_pre_0333,pre,2026-07-14T15:27:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,neutral,Confidence,true
+demo_pre_0334,pre,2026-07-14T15:32:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,neutral,Predictions,true
+demo_pre_0335,pre,2026-07-14T15:38:00+00:00,pre_lineup_02,"Respect à cette équipe espagnole, elle concède très peu.",neutral,Respect for Spain,true
+demo_pre_0336,pre,2026-07-14T15:44:00+00:00,pre_prediction_03,"La Roja est solide, ce sera loin d'être facile.",positive,Respect for Spain,true
+demo_pre_0337,pre,2026-07-14T15:49:00+00:00,pre_preview_01,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0338,pre,2026-07-14T15:55:00+00:00,pre_lineup_02,"La Roja est solide, ce sera loin d'être facile.",negative,Respect for Spain,true
+demo_pre_0339,pre,2026-07-14T16:01:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",neutral,Predictions,true
+demo_pre_0340,pre,2026-07-14T16:06:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,positive,Predictions,true
+demo_pre_0341,pre,2026-07-14T16:12:00+00:00,pre_lineup_02,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0342,pre,2026-07-14T16:18:00+00:00,pre_prediction_03,Les Bleus ont les armes pour aller en finale.,neutral,Confidence,true
+demo_pre_0343,pre,2026-07-14T16:23:00+00:00,pre_preview_01,"Respect à cette équipe espagnole, elle concède très peu.",positive,Respect for Spain,true
+demo_pre_0344,pre,2026-07-14T16:29:00+00:00,pre_lineup_02,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0345,pre,2026-07-14T16:35:00+00:00,pre_prediction_03,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0346,pre,2026-07-14T16:40:00+00:00,pre_preview_01,Je vois un match serré mais les Bleus vont passer.,negative,Predictions,true
+demo_pre_0347,pre,2026-07-14T16:46:00+00:00,pre_lineup_02,"Le onze est ambitieux, il faudra gagner le milieu.",neutral,Line-up,true
+demo_pre_0348,pre,2026-07-14T16:52:00+00:00,pre_prediction_03,Une génération pareille doit saisir sa chance.,positive,Confidence,true
+demo_pre_0349,pre,2026-07-14T16:57:00+00:00,pre_preview_01,Mon prono: victoire de la France avec un but d'écart.,negative,Predictions,true
+demo_pre_0350,pre,2026-07-14T17:03:00+00:00,pre_lineup_02,"Le onze est ambitieux, il faudra gagner le milieu.",positive,Line-up,true
+demo_pre_0351,pre,2026-07-14T17:09:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_pre_0352,pre,2026-07-14T17:15:00+00:00,pre_preview_01,Olise et Dembélé doivent trouver Mbappé rapidement.,positive,Line-up,true
+demo_pre_0353,pre,2026-07-14T17:20:00+00:00,pre_lineup_02,"Respect à cette équipe espagnole, elle concède très peu.",positive,Respect for Spain,true
+demo_pre_0354,pre,2026-07-14T17:26:00+00:00,pre_prediction_03,Il ne faut surtout pas laisser l'Espagne installer son jeu.,neutral,Tactics,true
+demo_pre_0355,pre,2026-07-14T17:32:00+00:00,pre_preview_01,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0356,pre,2026-07-14T17:37:00+00:00,pre_lineup_02,Je vois un match serré mais les Bleus vont passer.,positive,Predictions,true
+demo_pre_0357,pre,2026-07-14T17:43:00+00:00,pre_prediction_03,Cette composition peut faire très mal devant.,positive,Line-up,true
+demo_pre_0358,pre,2026-07-14T17:49:00+00:00,pre_preview_01,Les Bleus ont les armes pour aller en finale.,positive,Confidence,true
+demo_pre_0359,pre,2026-07-14T17:54:00+00:00,pre_lineup_02,"Respect à cette équipe espagnole, elle concède très peu.",positive,Respect for Spain,true
+demo_pre_0360,pre,2026-07-14T18:00:00+00:00,pre_prediction_03,"Ça va se jouer sur un détail, confiance aux Bleus.",positive,Predictions,true
+demo_post_0001,post,2026-07-14T21:00:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,neutral,Player criticism,true
+demo_post_0002,post,2026-07-14T21:05:00+00:00,post_reaction_02,Le plan de jeu n'a jamais permis de créer du danger.,positive,Tactical blame,true
+demo_post_0003,post,2026-07-14T21:09:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,positive,Tactical blame,true
+demo_post_0004,post,2026-07-14T21:14:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",neutral,Disappointment,true
+demo_post_0005,post,2026-07-14T21:18:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0006,post,2026-07-14T21:23:00+00:00,post_analysis_03,Impossible de contourner ce bloc espagnol si bien organisé.,neutral,Spain's defence,true
+demo_post_0007,post,2026-07-14T21:27:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0008,post,2026-07-14T21:32:00+00:00,post_reaction_02,Le plan de jeu n'a jamais permis de créer du danger.,neutral,Tactical blame,true
+demo_post_0009,post,2026-07-14T21:36:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0010,post,2026-07-14T21:41:00+00:00,post_highlights_01,"Merci pour le parcours, maintenant place au prochain cycle.",neutral,What comes next,true
+demo_post_0011,post,2026-07-14T21:45:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",positive,Spain's defence,true
+demo_post_0012,post,2026-07-14T21:50:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,positive,Tactical blame,true
+demo_post_0013,post,2026-07-14T21:54:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0014,post,2026-07-14T21:59:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0015,post,2026-07-14T22:03:00+00:00,post_analysis_03,Le plan de jeu n'a jamais permis de créer du danger.,positive,Tactical blame,true
+demo_post_0016,post,2026-07-14T22:08:00+00:00,post_highlights_01,Quelle déception après tout l'espoir autour de cette équipe.,neutral,Disappointment,true
+demo_post_0017,post,2026-07-14T22:12:00+00:00,post_reaction_02,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0018,post,2026-07-14T22:17:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,positive,Player criticism,true
+demo_post_0019,post,2026-07-14T22:21:00+00:00,post_highlights_01,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0020,post,2026-07-14T22:26:00+00:00,post_reaction_02,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0021,post,2026-07-14T22:30:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0022,post,2026-07-14T22:35:00+00:00,post_highlights_01,Impossible de contourner ce bloc espagnol si bien organisé.,positive,Spain's defence,true
+demo_post_0023,post,2026-07-14T22:39:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",neutral,Spain's defence,true
+demo_post_0024,post,2026-07-14T22:44:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,neutral,Player criticism,true
+demo_post_0025,post,2026-07-14T22:48:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0026,post,2026-07-14T22:53:00+00:00,post_reaction_02,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0027,post,2026-07-14T22:57:00+00:00,post_analysis_03,Impossible de contourner ce bloc espagnol si bien organisé.,neutral,Spain's defence,true
+demo_post_0028,post,2026-07-14T23:02:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0029,post,2026-07-14T23:06:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",positive,Spain's defence,true
+demo_post_0030,post,2026-07-14T23:11:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,neutral,Disappointment,true
+demo_post_0031,post,2026-07-14T23:15:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0032,post,2026-07-14T23:20:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0033,post,2026-07-14T23:24:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0034,post,2026-07-14T23:29:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",positive,Tactical blame,true
+demo_post_0035,post,2026-07-14T23:33:00+00:00,post_reaction_02,Le milieu a été étouffé et les changements sont arrivés tard.,neutral,Tactical blame,true
+demo_post_0036,post,2026-07-14T23:38:00+00:00,post_analysis_03,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0037,post,2026-07-14T23:42:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0038,post,2026-07-14T23:47:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,positive,Player criticism,true
+demo_post_0039,post,2026-07-14T23:51:00+00:00,post_analysis_03,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0040,post,2026-07-14T23:56:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0041,post,2026-07-15T00:01:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0042,post,2026-07-15T00:05:00+00:00,post_analysis_03,Le plan de jeu n'a jamais permis de créer du danger.,neutral,Tactical blame,true
+demo_post_0043,post,2026-07-15T00:10:00+00:00,post_highlights_01,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0044,post,2026-07-15T00:14:00+00:00,post_reaction_02,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0045,post,2026-07-15T00:19:00+00:00,post_analysis_03,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0046,post,2026-07-15T00:23:00+00:00,post_highlights_01,Quelle maîtrise défensive de la Roja pendant tout le match.,neutral,Spain's defence,true
+demo_post_0047,post,2026-07-15T00:28:00+00:00,post_reaction_02,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0048,post,2026-07-15T00:32:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0049,post,2026-07-15T00:37:00+00:00,post_highlights_01,Quelle déception après tout l'espoir autour de cette équipe.,positive,Disappointment,true
+demo_post_0050,post,2026-07-15T00:41:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0051,post,2026-07-15T00:46:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0052,post,2026-07-15T00:50:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0053,post,2026-07-15T00:55:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",positive,Tactical blame,true
+demo_post_0054,post,2026-07-15T00:59:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,positive,Spain's defence,true
+demo_post_0055,post,2026-07-15T01:04:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0056,post,2026-07-15T01:08:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0057,post,2026-07-15T01:13:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0058,post,2026-07-15T01:17:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0059,post,2026-07-15T01:22:00+00:00,post_reaction_02,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0060,post,2026-07-15T01:26:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0061,post,2026-07-15T01:31:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0062,post,2026-07-15T01:35:00+00:00,post_reaction_02,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0063,post,2026-07-15T01:40:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0064,post,2026-07-15T01:44:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0065,post,2026-07-15T01:49:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0066,post,2026-07-15T01:53:00+00:00,post_analysis_03,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0067,post,2026-07-15T01:58:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0068,post,2026-07-15T02:02:00+00:00,post_reaction_02,Sortir sans vraiment inquiéter l'adversaire fait très mal.,positive,Disappointment,true
+demo_post_0069,post,2026-07-15T02:07:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0070,post,2026-07-15T02:11:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0071,post,2026-07-15T02:16:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0072,post,2026-07-15T02:20:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",neutral,Spain's defence,true
+demo_post_0073,post,2026-07-15T02:25:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0074,post,2026-07-15T02:29:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0075,post,2026-07-15T02:34:00+00:00,post_analysis_03,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0076,post,2026-07-15T02:38:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0077,post,2026-07-15T02:43:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0078,post,2026-07-15T02:47:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0079,post,2026-07-15T02:52:00+00:00,post_highlights_01,Quelle maîtrise défensive de la Roja pendant tout le match.,positive,Spain's defence,true
+demo_post_0080,post,2026-07-15T02:56:00+00:00,post_reaction_02,Trop de joueurs sont passés à côté de leur demi-finale.,positive,Player criticism,true
+demo_post_0081,post,2026-07-15T03:01:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,neutral,Spain's defence,true
+demo_post_0082,post,2026-07-15T03:06:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0083,post,2026-07-15T03:10:00+00:00,post_reaction_02,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0084,post,2026-07-15T03:15:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,positive,Spain's defence,true
+demo_post_0085,post,2026-07-15T03:19:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0086,post,2026-07-15T03:24:00+00:00,post_reaction_02,Impossible de contourner ce bloc espagnol si bien organisé.,positive,Spain's defence,true
+demo_post_0087,post,2026-07-15T03:28:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,neutral,Disappointment,true
+demo_post_0088,post,2026-07-15T03:33:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0089,post,2026-07-15T03:37:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0090,post,2026-07-15T03:42:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0091,post,2026-07-15T03:46:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0092,post,2026-07-15T03:51:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0093,post,2026-07-15T03:55:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0094,post,2026-07-15T04:00:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",neutral,Disappointment,true
+demo_post_0095,post,2026-07-15T04:04:00+00:00,post_reaction_02,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0096,post,2026-07-15T04:09:00+00:00,post_analysis_03,"Aucune solution face au bloc espagnol, c'était trop prévisible.",positive,Tactical blame,true
+demo_post_0097,post,2026-07-15T04:13:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0098,post,2026-07-15T04:18:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0099,post,2026-07-15T04:22:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,neutral,Spain's defence,true
+demo_post_0100,post,2026-07-15T04:27:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0101,post,2026-07-15T04:31:00+00:00,post_reaction_02,Cette génération peut revenir plus forte après cet échec.,positive,What comes next,true
+demo_post_0102,post,2026-07-15T04:36:00+00:00,post_analysis_03,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0103,post,2026-07-15T04:40:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0104,post,2026-07-15T04:45:00+00:00,post_reaction_02,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0105,post,2026-07-15T04:49:00+00:00,post_analysis_03,Quelle déception après tout l'espoir autour de cette équipe.,neutral,Disappointment,true
+demo_post_0106,post,2026-07-15T04:54:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,neutral,Tactical blame,true
+demo_post_0107,post,2026-07-15T04:58:00+00:00,post_reaction_02,Il faudra tirer les leçons et reconstruire pour la suite.,neutral,What comes next,true
+demo_post_0108,post,2026-07-15T05:03:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0109,post,2026-07-15T05:07:00+00:00,post_highlights_01,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0110,post,2026-07-15T05:12:00+00:00,post_reaction_02,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0111,post,2026-07-15T05:16:00+00:00,post_analysis_03,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0112,post,2026-07-15T05:21:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0113,post,2026-07-15T05:25:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,positive,Player criticism,true
+demo_post_0114,post,2026-07-15T05:30:00+00:00,post_analysis_03,Quelle déception après tout l'espoir autour de cette équipe.,neutral,Disappointment,true
+demo_post_0115,post,2026-07-15T05:34:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,neutral,Tactical blame,true
+demo_post_0116,post,2026-07-15T05:39:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0117,post,2026-07-15T05:43:00+00:00,post_analysis_03,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0118,post,2026-07-15T05:48:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0119,post,2026-07-15T05:52:00+00:00,post_reaction_02,Quelle maîtrise défensive de la Roja pendant tout le match.,neutral,Spain's defence,true
+demo_post_0120,post,2026-07-15T05:57:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0121,post,2026-07-15T06:02:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,neutral,Tactical blame,true
+demo_post_0122,post,2026-07-15T06:06:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0123,post,2026-07-15T06:11:00+00:00,post_analysis_03,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0124,post,2026-07-15T06:15:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0125,post,2026-07-15T06:20:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0126,post,2026-07-15T06:24:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0127,post,2026-07-15T06:29:00+00:00,post_highlights_01,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0128,post,2026-07-15T06:33:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0129,post,2026-07-15T06:38:00+00:00,post_analysis_03,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0130,post,2026-07-15T06:42:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0131,post,2026-07-15T06:47:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0132,post,2026-07-15T06:51:00+00:00,post_analysis_03,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0133,post,2026-07-15T06:56:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0134,post,2026-07-15T07:00:00+00:00,post_reaction_02,"Une demi-finale frustrante, le score raconte bien le match.",neutral,Disappointment,true
+demo_post_0135,post,2026-07-15T07:05:00+00:00,post_analysis_03,Il faudra tirer les leçons et reconstruire pour la suite.,negative,What comes next,true
+demo_post_0136,post,2026-07-15T07:09:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",neutral,Spain's defence,true
+demo_post_0137,post,2026-07-15T07:14:00+00:00,post_reaction_02,Trop de joueurs sont passés à côté de leur demi-finale.,neutral,Player criticism,true
+demo_post_0138,post,2026-07-15T07:18:00+00:00,post_analysis_03,"Une demi-finale frustrante, le score raconte bien le match.",neutral,Disappointment,true
+demo_post_0139,post,2026-07-15T07:23:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0140,post,2026-07-15T07:27:00+00:00,post_reaction_02,Il faudra tirer les leçons et reconstruire pour la suite.,negative,What comes next,true
+demo_post_0141,post,2026-07-15T07:32:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0142,post,2026-07-15T07:36:00+00:00,post_highlights_01,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0143,post,2026-07-15T07:41:00+00:00,post_reaction_02,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0144,post,2026-07-15T07:45:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0145,post,2026-07-15T07:50:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0146,post,2026-07-15T07:54:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,positive,Player criticism,true
+demo_post_0147,post,2026-07-15T07:59:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0148,post,2026-07-15T08:03:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0149,post,2026-07-15T08:08:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0150,post,2026-07-15T08:12:00+00:00,post_analysis_03,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0151,post,2026-07-15T08:17:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0152,post,2026-07-15T08:21:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0153,post,2026-07-15T08:26:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0154,post,2026-07-15T08:30:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0155,post,2026-07-15T08:35:00+00:00,post_reaction_02,Sortir sans vraiment inquiéter l'adversaire fait très mal.,neutral,Disappointment,true
+demo_post_0156,post,2026-07-15T08:39:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0157,post,2026-07-15T08:44:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0158,post,2026-07-15T08:48:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0159,post,2026-07-15T08:53:00+00:00,post_analysis_03,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0160,post,2026-07-15T08:57:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0161,post,2026-07-15T09:02:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0162,post,2026-07-15T09:07:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0163,post,2026-07-15T09:11:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0164,post,2026-07-15T09:16:00+00:00,post_reaction_02,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0165,post,2026-07-15T09:20:00+00:00,post_analysis_03,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0166,post,2026-07-15T09:25:00+00:00,post_highlights_01,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0167,post,2026-07-15T09:29:00+00:00,post_reaction_02,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0168,post,2026-07-15T09:34:00+00:00,post_analysis_03,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0169,post,2026-07-15T09:38:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0170,post,2026-07-15T09:43:00+00:00,post_reaction_02,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0171,post,2026-07-15T09:47:00+00:00,post_analysis_03,Le plan de jeu n'a jamais permis de créer du danger.,neutral,Tactical blame,true
+demo_post_0172,post,2026-07-15T09:52:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,positive,Player criticism,true
+demo_post_0173,post,2026-07-15T09:56:00+00:00,post_reaction_02,Cette génération peut revenir plus forte après cet échec.,positive,What comes next,true
+demo_post_0174,post,2026-07-15T10:01:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0175,post,2026-07-15T10:05:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,positive,Tactical blame,true
+demo_post_0176,post,2026-07-15T10:10:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0177,post,2026-07-15T10:14:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0178,post,2026-07-15T10:19:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0179,post,2026-07-15T10:23:00+00:00,post_reaction_02,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0180,post,2026-07-15T10:28:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0181,post,2026-07-15T10:32:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0182,post,2026-07-15T10:37:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0183,post,2026-07-15T10:41:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0184,post,2026-07-15T10:46:00+00:00,post_highlights_01,"Merci pour le parcours, maintenant place au prochain cycle.",negative,What comes next,true
+demo_post_0185,post,2026-07-15T10:50:00+00:00,post_reaction_02,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0186,post,2026-07-15T10:55:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,positive,Player criticism,true
+demo_post_0187,post,2026-07-15T10:59:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,positive,Player criticism,true
+demo_post_0188,post,2026-07-15T11:04:00+00:00,post_reaction_02,Sortir sans vraiment inquiéter l'adversaire fait très mal.,neutral,Disappointment,true
+demo_post_0189,post,2026-07-15T11:08:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0190,post,2026-07-15T11:13:00+00:00,post_highlights_01,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0191,post,2026-07-15T11:17:00+00:00,post_reaction_02,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0192,post,2026-07-15T11:22:00+00:00,post_analysis_03,Cette génération peut revenir plus forte après cet échec.,neutral,What comes next,true
+demo_post_0193,post,2026-07-15T11:26:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0194,post,2026-07-15T11:31:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0195,post,2026-07-15T11:35:00+00:00,post_analysis_03,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0196,post,2026-07-15T11:40:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0197,post,2026-07-15T11:44:00+00:00,post_reaction_02,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0198,post,2026-07-15T11:49:00+00:00,post_analysis_03,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0199,post,2026-07-15T11:53:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0200,post,2026-07-15T11:58:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,positive,Player criticism,true
+demo_post_0201,post,2026-07-15T12:03:00+00:00,post_analysis_03,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0202,post,2026-07-15T12:07:00+00:00,post_highlights_01,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0203,post,2026-07-15T12:12:00+00:00,post_reaction_02,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0204,post,2026-07-15T12:16:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0205,post,2026-07-15T12:21:00+00:00,post_highlights_01,Quelle maîtrise défensive de la Roja pendant tout le match.,positive,Spain's defence,true
+demo_post_0206,post,2026-07-15T12:25:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0207,post,2026-07-15T12:30:00+00:00,post_analysis_03,Cette génération peut revenir plus forte après cet échec.,neutral,What comes next,true
+demo_post_0208,post,2026-07-15T12:34:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",neutral,Spain's defence,true
+demo_post_0209,post,2026-07-15T12:39:00+00:00,post_reaction_02,Le milieu a été étouffé et les changements sont arrivés tard.,positive,Tactical blame,true
+demo_post_0210,post,2026-07-15T12:43:00+00:00,post_analysis_03,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0211,post,2026-07-15T12:48:00+00:00,post_highlights_01,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0212,post,2026-07-15T12:52:00+00:00,post_reaction_02,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0213,post,2026-07-15T12:57:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0214,post,2026-07-15T13:01:00+00:00,post_highlights_01,Cette génération peut revenir plus forte après cet échec.,positive,What comes next,true
+demo_post_0215,post,2026-07-15T13:06:00+00:00,post_reaction_02,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0216,post,2026-07-15T13:10:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0217,post,2026-07-15T13:15:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0218,post,2026-07-15T13:19:00+00:00,post_reaction_02,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0219,post,2026-07-15T13:24:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0220,post,2026-07-15T13:28:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0221,post,2026-07-15T13:33:00+00:00,post_reaction_02,"Une demi-finale frustrante, le score raconte bien le match.",neutral,Disappointment,true
+demo_post_0222,post,2026-07-15T13:37:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,positive,Disappointment,true
+demo_post_0223,post,2026-07-15T13:42:00+00:00,post_highlights_01,Quelle maîtrise défensive de la Roja pendant tout le match.,neutral,Spain's defence,true
+demo_post_0224,post,2026-07-15T13:46:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0225,post,2026-07-15T13:51:00+00:00,post_analysis_03,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0226,post,2026-07-15T13:55:00+00:00,post_highlights_01,Il faudra tirer les leçons et reconstruire pour la suite.,neutral,What comes next,true
+demo_post_0227,post,2026-07-15T14:00:00+00:00,post_reaction_02,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0228,post,2026-07-15T14:04:00+00:00,post_analysis_03,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0229,post,2026-07-15T14:09:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0230,post,2026-07-15T14:13:00+00:00,post_reaction_02,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0231,post,2026-07-15T14:18:00+00:00,post_analysis_03,Il faudra tirer les leçons et reconstruire pour la suite.,negative,What comes next,true
+demo_post_0232,post,2026-07-15T14:22:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0233,post,2026-07-15T14:27:00+00:00,post_reaction_02,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0234,post,2026-07-15T14:31:00+00:00,post_analysis_03,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0235,post,2026-07-15T14:36:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0236,post,2026-07-15T14:40:00+00:00,post_reaction_02,"Merci pour le parcours, maintenant place au prochain cycle.",neutral,What comes next,true
+demo_post_0237,post,2026-07-15T14:45:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0238,post,2026-07-15T14:49:00+00:00,post_highlights_01,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0239,post,2026-07-15T14:54:00+00:00,post_reaction_02,Quelle maîtrise défensive de la Roja pendant tout le match.,positive,Spain's defence,true
+demo_post_0240,post,2026-07-15T14:58:00+00:00,post_analysis_03,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0241,post,2026-07-15T15:03:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0242,post,2026-07-15T15:08:00+00:00,post_reaction_02,Quelle déception après tout l'espoir autour de cette équipe.,neutral,Disappointment,true
+demo_post_0243,post,2026-07-15T15:12:00+00:00,post_analysis_03,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0244,post,2026-07-15T15:17:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0245,post,2026-07-15T15:21:00+00:00,post_reaction_02,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0246,post,2026-07-15T15:26:00+00:00,post_analysis_03,Il faudra tirer les leçons et reconstruire pour la suite.,negative,What comes next,true
+demo_post_0247,post,2026-07-15T15:30:00+00:00,post_highlights_01,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0248,post,2026-07-15T15:35:00+00:00,post_reaction_02,Le milieu a été étouffé et les changements sont arrivés tard.,neutral,Tactical blame,true
+demo_post_0249,post,2026-07-15T15:39:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0250,post,2026-07-15T15:44:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0251,post,2026-07-15T15:48:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0252,post,2026-07-15T15:53:00+00:00,post_analysis_03,"Merci pour le parcours, maintenant place au prochain cycle.",positive,What comes next,true
+demo_post_0253,post,2026-07-15T15:57:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0254,post,2026-07-15T16:02:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0255,post,2026-07-15T16:06:00+00:00,post_analysis_03,"Une demi-finale frustrante, le score raconte bien le match.",neutral,Disappointment,true
+demo_post_0256,post,2026-07-15T16:11:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,positive,Player criticism,true
+demo_post_0257,post,2026-07-15T16:15:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0258,post,2026-07-15T16:20:00+00:00,post_analysis_03,"Aucune solution face au bloc espagnol, c'était trop prévisible.",positive,Tactical blame,true
+demo_post_0259,post,2026-07-15T16:24:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0260,post,2026-07-15T16:29:00+00:00,post_reaction_02,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0261,post,2026-07-15T16:33:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0262,post,2026-07-15T16:38:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0263,post,2026-07-15T16:42:00+00:00,post_reaction_02,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0264,post,2026-07-15T16:47:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,positive,Disappointment,true
+demo_post_0265,post,2026-07-15T16:51:00+00:00,post_highlights_01,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0266,post,2026-07-15T16:56:00+00:00,post_reaction_02,Quelle maîtrise défensive de la Roja pendant tout le match.,positive,Spain's defence,true
+demo_post_0267,post,2026-07-15T17:00:00+00:00,post_analysis_03,"Merci pour le parcours, maintenant place au prochain cycle.",neutral,What comes next,true
+demo_post_0268,post,2026-07-15T17:05:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0269,post,2026-07-15T17:09:00+00:00,post_reaction_02,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0270,post,2026-07-15T17:14:00+00:00,post_analysis_03,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0271,post,2026-07-15T17:18:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0272,post,2026-07-15T17:23:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0273,post,2026-07-15T17:27:00+00:00,post_analysis_03,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0274,post,2026-07-15T17:32:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,positive,Player criticism,true
+demo_post_0275,post,2026-07-15T17:36:00+00:00,post_reaction_02,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0276,post,2026-07-15T17:41:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,positive,Player criticism,true
+demo_post_0277,post,2026-07-15T17:45:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0278,post,2026-07-15T17:50:00+00:00,post_reaction_02,Le milieu a été étouffé et les changements sont arrivés tard.,positive,Tactical blame,true
+demo_post_0279,post,2026-07-15T17:54:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",positive,Spain's defence,true
+demo_post_0280,post,2026-07-15T17:59:00+00:00,post_highlights_01,"Une demi-finale frustrante, le score raconte bien le match.",neutral,Disappointment,true
+demo_post_0281,post,2026-07-15T18:04:00+00:00,post_reaction_02,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0282,post,2026-07-15T18:08:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0283,post,2026-07-15T18:13:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0284,post,2026-07-15T18:17:00+00:00,post_reaction_02,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0285,post,2026-07-15T18:22:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,neutral,Player criticism,true
+demo_post_0286,post,2026-07-15T18:26:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,positive,Player criticism,true
+demo_post_0287,post,2026-07-15T18:31:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,neutral,Player criticism,true
+demo_post_0288,post,2026-07-15T18:35:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0289,post,2026-07-15T18:40:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,neutral,Tactical blame,true
+demo_post_0290,post,2026-07-15T18:44:00+00:00,post_reaction_02,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0291,post,2026-07-15T18:49:00+00:00,post_analysis_03,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0292,post,2026-07-15T18:53:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0293,post,2026-07-15T18:58:00+00:00,post_reaction_02,"Une demi-finale frustrante, le score raconte bien le match.",neutral,Disappointment,true
+demo_post_0294,post,2026-07-15T19:02:00+00:00,post_analysis_03,"Merci pour le parcours, maintenant place au prochain cycle.",negative,What comes next,true
+demo_post_0295,post,2026-07-15T19:07:00+00:00,post_highlights_01,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0296,post,2026-07-15T19:11:00+00:00,post_reaction_02,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0297,post,2026-07-15T19:16:00+00:00,post_analysis_03,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0298,post,2026-07-15T19:20:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0299,post,2026-07-15T19:25:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",neutral,Spain's defence,true
+demo_post_0300,post,2026-07-15T19:29:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0301,post,2026-07-15T19:34:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0302,post,2026-07-15T19:38:00+00:00,post_reaction_02,Il faudra tirer les leçons et reconstruire pour la suite.,negative,What comes next,true
+demo_post_0303,post,2026-07-15T19:43:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0304,post,2026-07-15T19:47:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0305,post,2026-07-15T19:52:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0306,post,2026-07-15T19:56:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0307,post,2026-07-15T20:01:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",neutral,Spain's defence,true
+demo_post_0308,post,2026-07-15T20:05:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0309,post,2026-07-15T20:10:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,neutral,Spain's defence,true
+demo_post_0310,post,2026-07-15T20:14:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,positive,Tactical blame,true
+demo_post_0311,post,2026-07-15T20:19:00+00:00,post_reaction_02,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0312,post,2026-07-15T20:23:00+00:00,post_analysis_03,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0313,post,2026-07-15T20:28:00+00:00,post_highlights_01,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0314,post,2026-07-15T20:32:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0315,post,2026-07-15T20:37:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0316,post,2026-07-15T20:41:00+00:00,post_highlights_01,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0317,post,2026-07-15T20:46:00+00:00,post_reaction_02,Le plan de jeu n'a jamais permis de créer du danger.,positive,Tactical blame,true
+demo_post_0318,post,2026-07-15T20:50:00+00:00,post_analysis_03,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0319,post,2026-07-15T20:55:00+00:00,post_highlights_01,Il faudra tirer les leçons et reconstruire pour la suite.,negative,What comes next,true
+demo_post_0320,post,2026-07-15T20:59:00+00:00,post_reaction_02,Impossible de contourner ce bloc espagnol si bien organisé.,neutral,Spain's defence,true
+demo_post_0321,post,2026-07-15T21:04:00+00:00,post_analysis_03,"Une demi-finale frustrante, le score raconte bien le match.",negative,Disappointment,true
+demo_post_0322,post,2026-07-15T21:09:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0323,post,2026-07-15T21:13:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",positive,Spain's defence,true
+demo_post_0324,post,2026-07-15T21:18:00+00:00,post_analysis_03,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0325,post,2026-07-15T21:22:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0326,post,2026-07-15T21:27:00+00:00,post_reaction_02,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0327,post,2026-07-15T21:31:00+00:00,post_analysis_03,Impossible de contourner ce bloc espagnol si bien organisé.,positive,Spain's defence,true
+demo_post_0328,post,2026-07-15T21:36:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0329,post,2026-07-15T21:40:00+00:00,post_reaction_02,Quelle déception après tout l'espoir autour de cette équipe.,negative,Disappointment,true
+demo_post_0330,post,2026-07-15T21:45:00+00:00,post_analysis_03,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0331,post,2026-07-15T21:49:00+00:00,post_highlights_01,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0332,post,2026-07-15T21:54:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0333,post,2026-07-15T21:58:00+00:00,post_analysis_03,Impossible de contourner ce bloc espagnol si bien organisé.,positive,Spain's defence,true
+demo_post_0334,post,2026-07-15T22:03:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0335,post,2026-07-15T22:07:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0336,post,2026-07-15T22:12:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0337,post,2026-07-15T22:16:00+00:00,post_highlights_01,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0338,post,2026-07-15T22:21:00+00:00,post_reaction_02,Les choix et les gestes techniques ont manqué de justesse.,neutral,Player criticism,true
+demo_post_0339,post,2026-07-15T22:25:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
+demo_post_0340,post,2026-07-15T22:30:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,positive,Tactical blame,true
+demo_post_0341,post,2026-07-15T22:34:00+00:00,post_reaction_02,"L'Espagne a fermé tous les espaces, victoire méritée.",negative,Spain's defence,true
+demo_post_0342,post,2026-07-15T22:39:00+00:00,post_analysis_03,Les choix et les gestes techniques ont manqué de justesse.,negative,Player criticism,true
+demo_post_0343,post,2026-07-15T22:43:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,negative,Player criticism,true
+demo_post_0344,post,2026-07-15T22:48:00+00:00,post_reaction_02,Trop de joueurs sont passés à côté de leur demi-finale.,neutral,Player criticism,true
+demo_post_0345,post,2026-07-15T22:52:00+00:00,post_analysis_03,Sortir sans vraiment inquiéter l'adversaire fait très mal.,negative,Disappointment,true
+demo_post_0346,post,2026-07-15T22:57:00+00:00,post_highlights_01,Le plan de jeu n'a jamais permis de créer du danger.,negative,Tactical blame,true
+demo_post_0347,post,2026-07-15T23:01:00+00:00,post_reaction_02,"Merci pour le parcours, maintenant place au prochain cycle.",neutral,What comes next,true
+demo_post_0348,post,2026-07-15T23:06:00+00:00,post_analysis_03,Le milieu a été étouffé et les changements sont arrivés tard.,neutral,Tactical blame,true
+demo_post_0349,post,2026-07-15T23:10:00+00:00,post_highlights_01,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0350,post,2026-07-15T23:15:00+00:00,post_reaction_02,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0351,post,2026-07-15T23:19:00+00:00,post_analysis_03,Cette génération peut revenir plus forte après cet échec.,negative,What comes next,true
+demo_post_0352,post,2026-07-15T23:24:00+00:00,post_highlights_01,"Aucune solution face au bloc espagnol, c'était trop prévisible.",neutral,Tactical blame,true
+demo_post_0353,post,2026-07-15T23:28:00+00:00,post_reaction_02,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0354,post,2026-07-15T23:33:00+00:00,post_analysis_03,Trop de joueurs sont passés à côté de leur demi-finale.,positive,Player criticism,true
+demo_post_0355,post,2026-07-15T23:37:00+00:00,post_highlights_01,Le milieu a été étouffé et les changements sont arrivés tard.,negative,Tactical blame,true
+demo_post_0356,post,2026-07-15T23:42:00+00:00,post_reaction_02,"Aucune solution face au bloc espagnol, c'était trop prévisible.",negative,Tactical blame,true
+demo_post_0357,post,2026-07-15T23:46:00+00:00,post_analysis_03,Quelle maîtrise défensive de la Roja pendant tout le match.,negative,Spain's defence,true
+demo_post_0358,post,2026-07-15T23:51:00+00:00,post_highlights_01,Trop de joueurs sont passés à côté de leur demi-finale.,neutral,Player criticism,true
+demo_post_0359,post,2026-07-15T23:55:00+00:00,post_reaction_02,Impossible de contourner ce bloc espagnol si bien organisé.,negative,Spain's defence,true
+demo_post_0360,post,2026-07-16T00:00:00+00:00,post_analysis_03,On attendait beaucoup plus des cadres dans un tel match.,negative,Player criticism,true
