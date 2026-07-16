@@ -213,13 +213,24 @@ Word clouds are retained as an exploratory view, but they do not carry the inter
 #| fig-cap: "Lexical fingerprints of the synthetic corpus. Size indicates frequency after a short list of French stopwords is removed."
 #| fig-width: 11
 #| fig-height: 5.6
-from wordcloud import WordCloud
+import unicodedata
 
 stopwords = {
     "de", "la", "le", "les", "un", "une", "des", "du", "et", "est", "ce",
-    "cette", "il", "elle", "on", "pour", "dans", "très", "plus", "après",
-    "tout", "au", "aux", "a", "à", "d", "l", "en", "avec", "sur", "sont",
+    "cette", "il", "elle", "on", "pour", "dans", "tres", "plus", "apres",
+    "tout", "au", "aux", "a", "d", "l", "en", "avec", "sur", "sont",
 }
+
+def lexical_counts(text):
+    ascii_text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    tokens = re.findall(r"[a-zA-Z]{3,}", ascii_text.lower())
+    return Counter(token for token in tokens if token not in stopwords)
+
+positions = [
+    (0.05, 0.78), (0.48, 0.72), (0.12, 0.48), (0.58, 0.44),
+    (0.34, 0.23), (0.72, 0.18), (0.02, 0.12), (0.68, 0.84),
+    (0.28, 0.88), (0.82, 0.58), (0.02, 0.62), (0.46, 0.06),
+]
 
 fig, axes = plt.subplots(1, 2, figsize=(11, 5.6))
 for ax, period, title, color in zip(
@@ -229,18 +240,15 @@ for ax, period, title, color in zip(
     [BLUE, RED],
 ):
     text = " ".join(comments.loc[comments["period"] == period, "text"])
-    cloud = WordCloud(
-        width=900,
-        height=520,
-        background_color=PAPER,
-        colormap="Blues" if period == "pre" else "Reds",
-        stopwords=stopwords,
-        collocations=False,
-        random_state=2026,
-        max_words=60,
-    ).generate(text)
-    ax.imshow(cloud, interpolation="bilinear")
+    common = lexical_counts(text).most_common(len(positions))
+    maximum = common[0][1]
+    for (word, count), (x, y) in zip(common, positions):
+        size = 12 + 28 * count / maximum
+        ax.text(x, y, word, transform=ax.transAxes, fontsize=size, color=color,
+                alpha=0.55 + 0.45 * count / maximum, fontweight="bold")
     ax.set_title(title, loc="left", fontsize=17, color=color, pad=12)
+    ax.set_xlim(0, 1)
+    ax.set_ylim(0, 1)
     ax.axis("off")
 plt.tight_layout()
 plt.show()

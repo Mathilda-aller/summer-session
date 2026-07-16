@@ -5,3 +5,7 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .DS_Store
+.venv/
+
+/.quarto/
+**/*.quarto_ipynb

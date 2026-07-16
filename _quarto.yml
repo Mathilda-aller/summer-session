@@ -11,7 +11,7 @@ website:
 
 format:
   html:
-    theme: none
+    theme: default
     css: assets/styles.css
     include-after-body: assets/report.js
     toc: true
