@@ -4,7 +4,7 @@
 
 The project compares French-language YouTube comments published around the France–Spain World Cup semifinal on 14 July 2026. The comparison is source-based: videos are assigned to a `pre` or `post` bucket before their comments are collected. This avoids misclassifying a late comment on a preview video as post-match reaction.
 
-The intended corpus contains 1,000 to 1,500 comments, split as evenly as practical across the two periods. Two to three videos should be selected in each period from established French-language sports or news channels. Selection decisions must be recorded in `data/source_manifest.csv` before collection.
+The collection retrieved 1,397 comments and replies from four selected videos, two per period. After cleaning and balancing, the analytical corpus contains 902 comments, 451 per period. Selection decisions are recorded in `data/source_manifest.csv`.
 
 ## Data contract
 
@@ -43,7 +43,9 @@ API keys must be supplied through environment variables and never committed.
 
 ## Sentiment analysis
 
-The planned classifier is `ac0hik/Sentiment_Analysis_French`, a CamemBERT model producing positive, neutral, and negative labels. Inference should be batched, versioned, and run on the cleaned French text. Record the model name and revision in the notebook output.
+The checked-in analysis uses `french_lexicon_baseline_v1`, a transparent rule baseline implemented in `scripts/analyze_comments.py`. It counts curated French polarity terms, handles nearby negation, and includes a small set of unambiguous emoji. This is auditable but limited in its treatment of irony and context.
+
+The optional `scripts/analyze_with_camembert.py` runs `ac0hik/Sentiment_Analysis_French` and replaces the baseline labels only after genuine inference succeeds. It also replaces `sentiment_method` with the model identifier. The report reads that field dynamically, so an unrun model is never represented as completed.
 
 Before interpreting aggregate results, manually review a stratified sample from all six period-sentiment combinations. Pay particular attention to sarcasm, football idioms, single-token comments, and comments that quote someone else.
 
@@ -59,12 +61,10 @@ Train topic models separately on `pre` and `post` subsets. Start with five topic
 - Separate verified match facts from model-derived claims.
 - Keep the demonstration disclosure visible until every record has `is_demo = false`.
 
-## Replacing the demonstration corpus
+## Rendering
 
-1. Back up `data/comments.csv` if the demo snapshot is still useful.
-2. Export the processed real corpus to the same path and schema.
-3. Set `is_demo` to `false` on every observed record.
-4. Run `python scripts/validate_data.py`.
-5. Render with `quarto render report.qmd`.
-6. Read every paragraph around a number and update any interpretation that was written for the demonstration output.
-
+1. Run `python scripts/validate_data.py`.
+2. Set `QUARTO_PYTHON` to the analysis environment if Quarto cannot discover it.
+3. Render HTML with `quarto render report.qmd --to html`.
+4. Render the required PDF with `quarto render report.qmd --to typst`. Quarto 1.9 bundles Typst, so this does not require TinyTeX.
+5. Render PDF pages to images and visually inspect the complete document before submission.

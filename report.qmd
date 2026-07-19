@@ -2,8 +2,12 @@
 title: "Pre-Match vs Post-Match"
 subtitle: "Tracking Francophone sentiment shifts at the 2026 World Cup"
 author: "Summer Session project team"
-date: "2026-07-15"
+date: "2026-07-19"
 jupyter: python3
+execute:
+  echo: false
+  warning: false
+  message: false
 format:
   html:
     toc-title: "In this report"
@@ -27,7 +31,7 @@ format:
 :::
 :::
 
-<div class="demo-ribbon">Analytical prototype · results calculated from synthetic demonstration data</div>
+<div class="demo-ribbon">Observed sample · 902 public French-language YouTube comments</div>
 
 ```{python}
 #| label: setup
@@ -53,6 +57,12 @@ sentiment = sentiment_distribution(comments)
 topics = topic_distribution(comments)
 shift_pp = negative_shift_points(sentiment)
 is_demo = comments["is_demo"].astype(str).str.lower().eq("true").all()
+sentiment_method = comments["sentiment_method"].astype(str).mode().iloc[0]
+method_name = (
+    "CamemBERT (ac0hik/Sentiment_Analysis_French)"
+    if sentiment_method == "ac0hik/Sentiment_Analysis_French"
+    else "transparent French lexicon baseline"
+)
 
 INK = "#26313f"
 PAPER = "#faf6eb"
@@ -84,24 +94,37 @@ Before kick-off, France arrived with a highly anticipated attacking group and a 
 Does the confidence expressed before the match match the emotional reaction after the 0–2, or is there a measurable gap between expectation and reality?
 :::
 
-The prototype below does not yet answer this question empirically. It shows the final form of the investigation with a balanced synthetic corpus. This distinction is essential: **the match result is verified, while the opinion findings are demonstrations**.
+This report answers the question with a balanced observed sample. It describes the selected YouTube conversation, not all French-speaking supporters.
 
 ## Data and method
 
-The intended unit of analysis is the French-language YouTube comment. Real collection will target two to three videos before the match and two to three after it, producing roughly 1,000 to 1,500 comments in total. Each source is assigned an explicit `pre` or `post` period so that period membership is not inferred from timestamps alone.
+The unit of analysis is the French-language YouTube comment. We collected up to 400 comments and replies from each of four selected videos through the official YouTube Data API: two preview videos and two post-match reaction videos. Source membership defines the comparison group, while a 19:00 UTC kick-off cut-off prevents late comments on preview videos from leaking into the pre-match corpus.
 
+:::: {.content-visible when-format="html"}
 ::: {.method-strip}
 <div><strong>01</strong><span>Collect comments and document every source video.</span></div>
 <div><strong>02</strong><span>Clean, deduplicate, and preserve the period field.</span></div>
-<div><strong>03</strong><span>Classify sentiment with CamemBERT.</span></div>
-<div><strong>04</strong><span>Compare topics separately before and after.</span></div>
+<div><strong>03</strong><span>Classify sentiment with a recorded, replaceable method.</span></div>
+<div><strong>04</strong><span>Fit five LDA topics separately before and after.</span></div>
+:::
+::::
+
+::: {.content-visible unless-format="html"}
+1. Collect comments and document every source video.
+2. Clean, deduplicate, and preserve the period field.
+3. Classify sentiment with a recorded, replaceable method.
+4. Fit five LDA topics separately before and after.
 :::
 
-The pipeline adapts the team's earlier project on Kylian Mbappé's transfer, available in the [mbappe-nlp-sentiment-analysis](https://github.com/Mathilda-aller/mbappe-nlp-sentiment-analysis) repository. The logic remains the same: collection, cleaning, sentiment classification, topic modelling, and visualization. The main change is the `period` field, which replaces the transfer-based time split.
+The pipeline adapts the team's earlier project on Kylian Mbappé's transfer, available in the [mbappe-nlp-sentiment-analysis](https://github.com/Mathilda-aller/mbappe-nlp-sentiment-analysis) repository. The logic remains collection, cleaning, sentiment classification, topic modelling, and visualization. The main design change is an explicit `period` field plus a kick-off cut-off.
 
-::: {.callout-note title="What is actually calculated here"}
-The supplied file contains 720 synthetic comments, 360 per period. The texts, sentiments, and topics were generated to test the rendering pipeline. They verify the code, design, and narrative, but cannot support a conclusion about Francophone audiences.
-:::
+```{python}
+#| label: method-disclosure
+#| output: asis
+print(f'''::: {{.callout-note title="What is calculated here"}}
+The report contains **{len(comments):,} observed comments**, balanced at {comments.groupby("period", observed=True).size().min()} per period. Sentiment uses the **{method_name}** recorded in the dataset; topics use separate five-topic LDA models. The method field changes automatically if the optional CamemBERT script is run.
+:::''')
+```
 
 ```{python}
 #| label: data-audit
@@ -119,7 +142,7 @@ audit = (
 audit
 ```
 
-## Demonstration findings
+## Findings
 
 ### 1. The emotional reversal
 
@@ -128,15 +151,21 @@ audit
 #| output: asis
 pre_neg = float(sentiment.query("period == 'pre' and sentiment == 'negative'")["share"].iloc[0])
 post_neg = float(sentiment.query("period == 'post' and sentiment == 'negative'")["share"].iloc[0])
-print(f'''<div class="metric-band">
+print(f'''::: {{.content-visible when-format="html"}}
+<div class="metric-band">
   <div class="metric-main"><span class="metric-label">Increase in negative share</span><span class="metric-number">+{shift_pp:.1f}</span><span class="metric-label">percentage points</span></div>
-  <div class="metric-context"><span class="metric-label">In the prototype</span><strong>{pre_neg:.0%} before<br>{post_neg:.0%} after</strong></div>
-</div>''')
+  <div class="metric-context"><span class="metric-label">In the selected sample</span><strong>{pre_neg:.0%} before<br>{post_neg:.0%} after</strong></div>
+</div>
+:::
+
+::: {{.content-visible unless-format="html"}}
+**Negative share:** {pre_neg:.1%} before → {post_neg:.1%} after (**{shift_pp:+.1f} percentage points**).
+:::''')
 ```
 
 ```{python}
 #| label: fig-sentiment
-#| fig-cap: "Sentiment distribution before and after the match. Synthetic data; percentages demonstrate the intended output and do not measure public opinion."
+#| fig-cap: "Sentiment distribution in the balanced YouTube sample. Labels use the method recorded in the processed dataset."
 #| fig-width: 11
 #| fig-height: 4.8
 labels = {"pre": "Before the match", "post": "After the match"}
@@ -158,7 +187,7 @@ ax.invert_yaxis()
 ax.set_xlim(0, 1)
 ax.xaxis.set_major_formatter(PercentFormatter(1))
 ax.set_xlabel("Share of comments")
-ax.set_title("The simulated conversation changes sign", loc="left", fontsize=20, pad=18)
+ax.set_title("Negative language rises after elimination", loc="left", fontsize=20, pad=18)
 ax.legend(ncol=3, frameon=False, bbox_to_anchor=(0, -0.28), loc="upper left")
 ax.spines[["top", "right", "left"]].set_visible(False)
 ax.tick_params(axis="y", length=0, labelsize=12)
@@ -168,7 +197,19 @@ plt.tight_layout()
 plt.show()
 ```
 
-In this demonstration scenario, the negative share rises from 15% to 62%, a **47.2 percentage-point increase**. The narrative is immediate: positive anticipation dominates before the match, while disappointment and blame dominate afterward. With real data, the same calculation will provide the main test of the research question.
+```{python}
+#| label: sentiment-reading
+#| output: asis
+pre_pos = float(sentiment.query("period == 'pre' and sentiment == 'positive'")["share"].iloc[0])
+post_pos = float(sentiment.query("period == 'post' and sentiment == 'positive'")["share"].iloc[0])
+direction = "rises" if shift_pp >= 0 else "falls"
+print(
+    f"In this sample, the negative share {direction} from **{pre_neg:.1%}** to "
+    f"**{post_neg:.1%}**, a **{shift_pp:+.1f} percentage-point** change. "
+    f"Positive language moves from **{pre_pos:.1%}** to **{post_pos:.1%}**. "
+    "The pattern is a change in emphasis rather than a unanimous emotional reversal."
+)
+```
 
 ### 2. Words change function
 
@@ -176,7 +217,7 @@ The shift is not only about polarity. Before the match, language projects forwar
 
 ```{python}
 #| label: fig-topics
-#| fig-cap: "Dominant topics by period in the synthetic corpus. The real models will be trained separately on the two periods."
+#| fig-cap: "Dominant LDA topic assignments by period. Models were fitted separately to the two balanced subsets."
 #| fig-width: 11
 #| fig-height: 6.5
 fig, axes = plt.subplots(1, 2, figsize=(11, 6.5), sharex=True)
@@ -210,7 +251,7 @@ Word clouds are retained as an exploratory view, but they do not carry the inter
 
 ```{python}
 #| label: fig-wordclouds
-#| fig-cap: "Lexical fingerprints of the synthetic corpus. Size indicates frequency after a short list of French stopwords is removed."
+#| fig-cap: "Lexical fingerprints of the observed sample. Size indicates frequency after a French stopword list is removed."
 #| fig-width: 11
 #| fig-height: 5.6
 import unicodedata
@@ -219,6 +260,8 @@ stopwords = {
     "de", "la", "le", "les", "un", "une", "des", "du", "et", "est", "ce",
     "cette", "il", "elle", "on", "pour", "dans", "tres", "plus", "apres",
     "tout", "au", "aux", "a", "d", "l", "en", "avec", "sur", "sont",
+    "france", "espagne", "equipe", "match", "pas", "que", "qui", "ils",
+    "vous", "mais", "ont", "meme", "etait", "cest", "nous", "leur",
 }
 
 def lexical_counts(text):
@@ -254,11 +297,11 @@ plt.tight_layout()
 plt.show()
 ```
 
-## The story the real data must test
+## What the sample suggests
 
 <p class="lead">The sporting result is instant; its collective explanation is not. The project measures the passage from projection to diagnosis without confusing reaction volume with representativeness.</p>
 
-In the prototype, the gap is deliberately legible. Pre-match confidence gives way to three movements: player criticism, tactical blame, and recognition of Spain's defence. This structure gives the report a testable story rather than a loose collection of charts.
+The comparison suggests movement from prediction toward explanation. Preview comments discuss winning chances, opponents, selection, and the tournament path. Reaction comments concentrate more on players, Didier Deschamps, refereeing, midfield control, and missed alternatives. The LDA labels are researcher interpretations of lexical clusters, not naturally occurring categories.
 
 <ol class="evidence-list">
 <li><span><strong>Measure the reversal.</strong> Compare positive, neutral, and negative proportions using balanced volumes.</span></li>
@@ -266,19 +309,27 @@ In the prototype, the gap is deliberately legible. Pre-match confidence gives wa
 <li><span><strong>Check the timing.</strong> If timestamps allow, observe whether negativity peaks immediately or stabilizes over the following hours.</span></li>
 </ol>
 
-The final verdict may be less dramatic than the demonstration. That is not a problem: the journalistic value comes from a clear test, transparent limitations, and the reader's ability to follow the reasoning.
+The central finding is deliberately modest: elimination increased negative language in this selected sample, while positive comments did not disappear. Support, praise for Spain, and criticism can coexist in the same long comment, which is why aggregate polarity should be read alongside topics and full texts.
+
+## Bottlenecks and decisions
+
+The core challenge was constructing a defensible “before” group. YouTube preview pages continue receiving comments after the match, so a source-only split would contaminate the comparison. We first assigned videos through a manifest, then removed preview-source comments posted at or after kick-off. This eliminated 44 temporally misplaced records.
+
+The second bottleneck was reproducible sentiment inference on a lightweight local environment. The intended CamemBERT model requires a large PyTorch runtime and model download. Rather than invent model outputs, the repository now provides two explicit paths: a dependency-free, auditable French lexicon baseline for the current render and `scripts/analyze_with_camembert.py` for genuine transformer inference. The processed file records which path produced every displayed result.
+
+Finally, raw collection contained duplicate text, very short messages, and non-French comments. The cleaning audit records each exclusion; 1,397 collected records became 902 balanced French comments. This makes the comparison readable while preserving the raw API export locally for audit.
 
 ## Limitations
 
 YouTube comments do not represent “Francophone opinion.” They reflect the audiences of a few channels, the platform's recommendation systems, and the particular tendency of some viewers to comment. A balanced comparison improves legibility, not representativeness.
 
-CamemBERT can misclassify irony, sarcasm, football references, and very short messages. The results therefore require manual checking with a stratified sample. Similarly, LDA produces lexical groupings that researchers name after reading; a topic is not a natural category discovered without human judgement.
+The current lexicon baseline can miss irony, sarcasm, football references, and sentiment expressed without an included word. CamemBERT, if run, also remains a model rather than ground truth and requires a stratified manual check. Similarly, LDA produces lexical groupings that researchers name after reading; a topic is not a natural category discovered without human judgement.
 
-Finally, the current corpus is synthetic. It demonstrates a reproducible structure and reading experience. **No numerical value in this render should be cited as a research finding.**
+Comments were sampled from four videos and capped per source. They are not a random sample, reply structure can amplify disputes, and later-deleted comments cannot be recovered. Results should be cited only as findings about this selected YouTube sample.
 
 ## Reproducibility
 
-The report reads one data contract, `data/comments.csv`. To move to the real investigation, produce the same columns, set `is_demo` to `false`, then rerun validation and rendering.
+The report reads one data contract, `data/comments.csv`. Collection credentials and raw API responses are ignored by Git; the cleaned analytical data, audits, scripts, and source manifest provide the reproducible trail.
 
 ```{python}
 #| label: reproducibility-check
@@ -287,7 +338,7 @@ missing = required.difference(comments.columns)
 assert not missing, f"Missing columns: {sorted(missing)}"
 assert set(comments["period"].astype(str)) == {"pre", "post"}
 assert comments["comment_id"].is_unique
-print(f"✓ {len(comments):,} validated rows · {comments['source_video'].nunique()} sources · demonstration: {is_demo}")
+print(f"✓ {len(comments):,} validated rows · {comments['source_video'].nunique()} sources · method: {sentiment_method} · demonstration: {is_demo}")
 ```
 
 Team decisions, responsibilities, checks, and replacement steps are documented in the repository so that the history of the work is part of the deliverable, not only its final output.

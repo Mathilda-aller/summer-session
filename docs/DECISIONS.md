@@ -22,6 +22,31 @@ This file is intentionally lightweight. Add one entry after each working session
 - Collect comments, run the classifier, review topic coherence, and replace the demonstration corpus.
 - Assign each real contribution to the correct team member before final submission.
 
+## 19 July 2026 · Real collection and final-report pipeline
+
+**Present:** report integration role.
+
+**Decisions**
+
+- Use the four videos recorded in `data/source_manifest.csv`: two previews and two post-match reactions.
+- Keep `.env` and raw API responses out of version control; commit only the selected-source manifest, cleaned analytical data, and audits.
+- Remove preview-source comments posted at or after the 19:00 UTC kick-off to prevent period leakage.
+- Balance the cleaned French corpus at 451 comments per period.
+- Fit LDA separately by period and name topics after reviewing their top terms.
+- Keep the checked-in sentiment result as a disclosed French lexicon baseline. Provide CamemBERT as an optional real inference step rather than claiming an unrun model.
+- Generate the required PDF from the same Quarto source with the Typst engine bundled in Quarto 1.9.
+
+**Evidence produced**
+
+- `data/processed/cleaning_audit.json`
+- `data/processed/analysis_audit.json`
+- `data/comments.csv`
+- `report.pdf`
+
+**Open item**
+
+- Add all member names, student IDs, and confirmed contribution descriptions before submission.
+
 ## Entry template
 
 ### YYYY-MM-DD · Short session title
@@ -39,4 +64,3 @@ This file is intentionally lightweight. Add one entry after each working session
 **Next owner and action**
 
 - Person or role: concrete action.
-
