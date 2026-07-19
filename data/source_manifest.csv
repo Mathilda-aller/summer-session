@@ -1,7 +1,5 @@
-﻿source_video,period,content_type,status
-pre_preview_01,pre,Match preview,demonstration
-pre_lineup_02,pre,Line-up discussion,demonstration
-pre_prediction_03,pre,Predictions,demonstration
-post_highlights_01,post,Match highlights,demonstration
-post_reaction_02,post,Immediate reaction,demonstration
-post_analysis_03,post,Tactical analysis,demonstration
+source_video,url,period,content_type,status
+iovwEUluayc,https://www.youtube.com/watch?v=iovwEUluayc,post,Post-match video,selected
+SupbA_Wj_hI,https://www.youtube.com/watch?v=SupbA_Wj_hI,post,Post-match video,selected
+0LD3rJ2-x5A,https://www.youtube.com/watch?v=0LD3rJ2-x5A,pre,Pre-match video,selected
+PT6S5G_Fj9E,https://www.youtube.com/watch?v=PT6S5G_Fj9E,pre,Pre-match video,selected

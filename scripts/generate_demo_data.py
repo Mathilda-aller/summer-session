@@ -150,7 +150,7 @@ def write_manifest() -> None:
         ("post_reaction_02", "post", "Immediate reaction", "demonstration"),
         ("post_analysis_03", "post", "Tactical analysis", "demonstration"),
     ]
-    path = DATA_DIR / "source_manifest.csv"
+    path = DATA_DIR / "demo_source_manifest.csv"
     with path.open("w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["source_video", "period", "content_type", "status"])
@@ -170,4 +170,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
