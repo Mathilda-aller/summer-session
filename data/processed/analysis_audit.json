@@ -1,0 +1,172 @@
+{
+  "records": 902,
+  "sentiment_method": "french_lexicon_baseline_v1",
+  "sentiment_counts": {
+    "pre": {
+      "neutral": 302,
+      "negative": 33,
+      "positive": 116
+    },
+    "post": {
+      "neutral": 229,
+      "positive": 130,
+      "negative": 92
+    }
+  },
+  "topic_model": "scikit-learn LatentDirichletAllocation",
+  "topic_count_per_period": 5,
+  "topic_details": {
+    "pre": {
+      "documents": 451,
+      "vocabulary_size": 278,
+      "topics": [
+        {
+          "topic": 1,
+          "label": "Opposition and defensive match-ups",
+          "top_terms": [
+            "contre",
+            "rien",
+            "jouer",
+            "maroc",
+            "equipes",
+            "paraguay",
+            "argentine",
+            "avant"
+          ]
+        },
+        {
+          "topic": 2,
+          "label": "Confidence and win predictions",
+          "top_terms": [
+            "coupe",
+            "monde",
+            "coupe monde",
+            "yamal",
+            "gagne",
+            "toujours",
+            "kone",
+            "favori"
+          ]
+        },
+        {
+          "topic": 3,
+          "label": "World Cup trajectory",
+          "top_terms": [
+            "gagner",
+            "lespagne",
+            "suis",
+            "technique",
+            "etc",
+            "non",
+            "allez",
+            "eu"
+          ]
+        },
+        {
+          "topic": 4,
+          "label": "Selection and tactical choices",
+          "top_terms": [
+            "monde",
+            "joueurs",
+            "mal",
+            "contre",
+            "espagnols",
+            "niveau",
+            "bien",
+            "yamal"
+          ]
+        },
+        {
+          "topic": 5,
+          "label": "Expected level of performance",
+          "top_terms": [
+            "bien",
+            "dit",
+            "dire",
+            "contre",
+            "fois",
+            "favorite",
+            "fort",
+            "eux"
+          ]
+        }
+      ]
+    },
+    "post": {
+      "documents": 451,
+      "vocabulary_size": 473,
+      "topics": [
+        {
+          "topic": 1,
+          "label": "Tournament outcome and final",
+          "top_terms": [
+            "joueurs",
+            "jouer",
+            "ballon",
+            "mettre",
+            "place",
+            "digne",
+            "fallait",
+            "fois"
+          ]
+        },
+        {
+          "topic": 2,
+          "label": "Players, Deschamps and refereeing",
+          "top_terms": [
+            "bien",
+            "bravo",
+            "voir",
+            "rien",
+            "bon",
+            "merci",
+            "comment",
+            "mal"
+          ]
+        },
+        {
+          "topic": 3,
+          "label": "Performance appraisal",
+          "top_terms": [
+            "olise",
+            "milieu",
+            "dembele",
+            "tchouameni",
+            "rabiot",
+            "cherki",
+            "terrain",
+            "bien"
+          ]
+        },
+        {
+          "topic": 4,
+          "label": "Midfield and tactical control",
+          "top_terms": [
+            "faut",
+            "joueurs",
+            "jeu",
+            "equipes",
+            "monde",
+            "joue",
+            "faute",
+            "contre"
+          ]
+        },
+        {
+          "topic": 5,
+          "label": "Counterfactuals and missed chances",
+          "top_terms": [
+            "niveau",
+            "arbitre",
+            "monde",
+            "finale",
+            "deschamps",
+            "coupe",
+            "contre",
+            "etaient"
+          ]
+        }
+      ]
+    }
+  }
+}

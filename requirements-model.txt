@@ -1,0 +1,3 @@
+# Optional: only needed for genuine CamemBERT sentiment inference.
+torch>=2.6
+transformers>=4.40
