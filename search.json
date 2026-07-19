@@ -1,5 +1,82 @@
 [
   {
+    "objectID": "docs/METHODOLOGY.html",
+    "href": "docs/METHODOLOGY.html",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "The project compares French-language YouTube comments published around the France–Spain World Cup semifinal on 14 July 2026. The comparison is source-based: videos are assigned to a pre or post bucket before their comments are collected. This avoids misclassifying a late comment on a preview video as post-match reaction.\nThe collection retrieved 1,397 comments and replies from four selected videos, two per period. After cleaning and balancing, the analytical corpus contains 902 comments, 451 per period. Selection decisions are recorded in data/source_manifest.csv.\n\n\n\nreport.qmd expects data/comments.csv with these columns:\n\n\n\nColumn\nMeaning\nRule\n\n\n\n\ncomment_id\nStable comment identifier\nUnique and non-empty\n\n\nperiod\nComparison group\nExactly pre or post\n\n\npublished_at\nComment timestamp\nISO 8601 preferred\n\n\nsource_video\nKey into the source manifest\nNon-empty\n\n\ntext\nOriginal or cleaned French text\nNon-empty\n\n\nsentiment\nModel output\npositive, neutral, or negative\n\n\ntopic\nHuman-readable topic label\nAssigned after topic review\n\n\nis_demo\nDisclosure flag\nfalse for collected comments\n\n\n\nRun python scripts/validate_data.py before every render. The validation deliberately rejects missing periods, duplicate IDs, invalid labels, empty text, and a period imbalance above 1.25:1.\n\n\n\n\nRecord candidate video URL, channel, upload time, content type, and intended period in the source manifest.\nConfirm that the video is primarily about the selected match and that discussion is mainly in French.\nCollect comments through the YouTube Data API or the previously validated project scraper.\nPreserve raw exports outside the processed file. Do not overwrite the only copy of collected text.\nAdd period from the manifest, not from sentiment or comment content.\n\nAPI keys must be supplied through environment variables and never committed.\n\n\n\n\nNormalize whitespace and remove exact duplicate comment IDs.\nKeep the original text for audit, even if a separate normalized field is introduced.\nPreserve period, published_at, and source_video through every transformation.\nReport how many rows are removed at each stage.\nDo not remove emoji before confirming whether the sentiment model uses them.\n\n\n\n\nThe checked-in analysis uses french_lexicon_baseline_v1, a transparent rule baseline implemented in scripts/analyze_comments.py. It counts curated French polarity terms, handles nearby negation, and includes a small set of unambiguous emoji. This is auditable but limited in its treatment of irony and context.\nThe optional scripts/analyze_with_camembert.py runs ac0hik/Sentiment_Analysis_French and replaces the baseline labels only after genuine inference succeeds. It also replaces sentiment_method with the model identifier. The report reads that field dynamically, so an unrun model is never represented as completed.\nBefore interpreting aggregate results, manually review a stratified sample from all six period-sentiment combinations. Pay particular attention to sarcasm, football idioms, single-token comments, and comments that quote someone else.\n\n\n\nTrain topic models separately on pre and post subsets. Start with five topics per period to match the project brief. Inspect top terms and representative comments before assigning human-readable labels. If five topics are incoherent, change the count and record the reason in docs/DECISIONS.md.\n\n\n\n\nDescribe the corpus as “comments in the selected YouTube sample,” not “Francophone public opinion.”\nReport percentage-point changes alongside counts.\nTreat word clouds as exploratory aids, not evidence by themselves.\nSeparate verified match facts from model-derived claims.\nKeep the demonstration disclosure visible until every record has is_demo = false.\n\n\n\n\n\nRun python scripts/validate_data.py.\nSet QUARTO_PYTHON to the analysis environment if Quarto cannot discover it.\nRender HTML with quarto render report.qmd --to html.\nRender the required PDF with quarto render report.qmd --to typst. Quarto 1.9 bundles Typst, so this does not require TinyTeX.\nRender PDF pages to images and visually inspect the complete document before submission."
+  },
+  {
+    "objectID": "docs/METHODOLOGY.html#research-design",
+    "href": "docs/METHODOLOGY.html#research-design",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "The project compares French-language YouTube comments published around the France–Spain World Cup semifinal on 14 July 2026. The comparison is source-based: videos are assigned to a pre or post bucket before their comments are collected. This avoids misclassifying a late comment on a preview video as post-match reaction.\nThe collection retrieved 1,397 comments and replies from four selected videos, two per period. After cleaning and balancing, the analytical corpus contains 902 comments, 451 per period. Selection decisions are recorded in data/source_manifest.csv."
+  },
+  {
+    "objectID": "docs/METHODOLOGY.html#data-contract",
+    "href": "docs/METHODOLOGY.html#data-contract",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "report.qmd expects data/comments.csv with these columns:\n\n\n\nColumn\nMeaning\nRule\n\n\n\n\ncomment_id\nStable comment identifier\nUnique and non-empty\n\n\nperiod\nComparison group\nExactly pre or post\n\n\npublished_at\nComment timestamp\nISO 8601 preferred\n\n\nsource_video\nKey into the source manifest\nNon-empty\n\n\ntext\nOriginal or cleaned French text\nNon-empty\n\n\nsentiment\nModel output\npositive, neutral, or negative\n\n\ntopic\nHuman-readable topic label\nAssigned after topic review\n\n\nis_demo\nDisclosure flag\nfalse for collected comments\n\n\n\nRun python scripts/validate_data.py before every render. The validation deliberately rejects missing periods, duplicate IDs, invalid labels, empty text, and a period imbalance above 1.25:1."
+  },
+  {
+    "objectID": "docs/METHODOLOGY.html#collection-protocol",
+    "href": "docs/METHODOLOGY.html#collection-protocol",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "Record candidate video URL, channel, upload time, content type, and intended period in the source manifest.\nConfirm that the video is primarily about the selected match and that discussion is mainly in French.\nCollect comments through the YouTube Data API or the previously validated project scraper.\nPreserve raw exports outside the processed file. Do not overwrite the only copy of collected text.\nAdd period from the manifest, not from sentiment or comment content.\n\nAPI keys must be supplied through environment variables and never committed."
+  },
+  {
+    "objectID": "docs/METHODOLOGY.html#cleaning-protocol",
+    "href": "docs/METHODOLOGY.html#cleaning-protocol",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "Normalize whitespace and remove exact duplicate comment IDs.\nKeep the original text for audit, even if a separate normalized field is introduced.\nPreserve period, published_at, and source_video through every transformation.\nReport how many rows are removed at each stage.\nDo not remove emoji before confirming whether the sentiment model uses them."
+  },
+  {
+    "objectID": "docs/METHODOLOGY.html#sentiment-analysis",
+    "href": "docs/METHODOLOGY.html#sentiment-analysis",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "The checked-in analysis uses french_lexicon_baseline_v1, a transparent rule baseline implemented in scripts/analyze_comments.py. It counts curated French polarity terms, handles nearby negation, and includes a small set of unambiguous emoji. This is auditable but limited in its treatment of irony and context.\nThe optional scripts/analyze_with_camembert.py runs ac0hik/Sentiment_Analysis_French and replaces the baseline labels only after genuine inference succeeds. It also replaces sentiment_method with the model identifier. The report reads that field dynamically, so an unrun model is never represented as completed.\nBefore interpreting aggregate results, manually review a stratified sample from all six period-sentiment combinations. Pay particular attention to sarcasm, football idioms, single-token comments, and comments that quote someone else."
+  },
+  {
+    "objectID": "docs/METHODOLOGY.html#topic-modelling",
+    "href": "docs/METHODOLOGY.html#topic-modelling",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "Train topic models separately on pre and post subsets. Start with five topics per period to match the project brief. Inspect top terms and representative comments before assigning human-readable labels. If five topics are incoherent, change the count and record the reason in docs/DECISIONS.md."
+  },
+  {
+    "objectID": "docs/METHODOLOGY.html#interpretation-rules",
+    "href": "docs/METHODOLOGY.html#interpretation-rules",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "Describe the corpus as “comments in the selected YouTube sample,” not “Francophone public opinion.”\nReport percentage-point changes alongside counts.\nTreat word clouds as exploratory aids, not evidence by themselves.\nSeparate verified match facts from model-derived claims.\nKeep the demonstration disclosure visible until every record has is_demo = false."
+  },
+  {
+    "objectID": "docs/METHODOLOGY.html#rendering",
+    "href": "docs/METHODOLOGY.html#rendering",
+    "title": "Methodology and real-data handoff",
+    "section": "",
+    "text": "Run python scripts/validate_data.py.\nSet QUARTO_PYTHON to the analysis environment if Quarto cannot discover it.\nRender HTML with quarto render report.qmd --to html.\nRender the required PDF with quarto render report.qmd --to typst. Quarto 1.9 bundles Typst, so this does not require TinyTeX.\nRender PDF pages to images and visually inspect the complete document before submission."
+  },
+  {
+    "objectID": "docs/TEAM.html",
+    "href": "docs/TEAM.html",
+    "title": "Team responsibilities",
+    "section": "",
+    "text": "Replace role labels with names once the group confirms ownership. Commit the name changes from each member’s own Git identity where possible.\n\n\n\n\n\n\n\n\nRole\nPrimary responsibility\nEvidence in the repository\n\n\n\n\nA · Data collection\nSelect sources, collect comments, maintain the manifest\nnotebooks/01_collection.ipynb, data/source_manifest.csv\n\n\nB · Sentiment\nRun and review CamemBERT classification, quantify the shift\nnotebooks/03_sentiment.ipynb, sentiment section in report.qmd\n\n\nC · Topics and visuals\nFit separate topic models, create visual comparisons\nnotebooks/04_topics.ipynb, topic and lexical sections in report.qmd\n\n\nD · Report integration\nWrite the narrative, integrate Quarto, check rendering\nreport.qmd, assets/, documentation\n\n\n\n\n\n\nPull before starting a working session.\nMake one focused change per commit.\nUse a descriptive commit message that names the output, not the activity.\nAdd decisions that affect interpretation to docs/DECISIONS.md.\nDo not commit API keys, tokens, or unreviewed personal data.\nBefore submission, verify that the Git author history reflects actual individual work."
+  },
+  {
+    "objectID": "docs/TEAM.html#collaboration-checklist",
+    "href": "docs/TEAM.html#collaboration-checklist",
+    "title": "Team responsibilities",
+    "section": "",
+    "text": "Pull before starting a working session.\nMake one focused change per commit.\nUse a descriptive commit message that names the output, not the activity.\nAdd decisions that affect interpretation to docs/DECISIONS.md.\nDo not commit API keys, tokens, or unreviewed personal data.\nBefore submission, verify that the Git author history reflects actual individual work."
+  },
+  {
     "objectID": "report.html",
     "href": "report.html",
     "title": "Pre-Match vs Post-Match",
@@ -11,41 +88,237 @@
     "href": "report.html#the-problem",
     "title": "Pre-Match vs Post-Match",
     "section": "The problem",
-    "text": "The problem\n\nA semifinal is not played only on the pitch. It also unfolds through predictions, imagined line-ups, and accumulated confidence. Then the result arrives and reorganizes the conversation within minutes.\n\nOn 14 July 2026, Spain beat France 2–0 in Dallas. Match coverage described France as smothered and Spain as firmly in control; the result and Spain’s qualification are confirmed by L’Équipe, AP, and the official FIFA schedule.\nBefore kick-off, France arrived with a highly anticipated attacking group and a story of togetherness around the team, noted by Le Monde. The tension between confidence and elimination makes this a useful case for observing how quickly sports opinion is reorganized.\n\nDoes the confidence expressed before the match match the emotional reaction after the 0–2, or is there a measurable gap between expectation and reality?\n\nThe prototype below does not yet answer this question empirically. It shows the final form of the investigation with a balanced synthetic corpus. This distinction is essential: the match result is verified, while the opinion findings are demonstrations."
+    "text": "The problem\n\nA semifinal is not played only on the pitch. It also unfolds through predictions, imagined line-ups, and accumulated confidence. Then the result arrives and reorganizes the conversation within minutes.\n\nOn 14 July 2026, Spain beat France 2–0 in Dallas. Match coverage described France as smothered and Spain as firmly in control; the result and Spain’s qualification are confirmed by L’Équipe, AP, and the official FIFA schedule.\nBefore kick-off, France arrived with a highly anticipated attacking group and a story of togetherness around the team, noted by Le Monde. The tension between confidence and elimination makes this a useful case for observing how quickly sports opinion is reorganized.\n\nDoes the confidence expressed before the match match the emotional reaction after the 0–2, or is there a measurable gap between expectation and reality?\n\nThis report answers the question with a balanced observed sample. It describes the selected YouTube conversation, not all French-speaking supporters."
   },
   {
     "objectID": "report.html#data-and-method",
     "href": "report.html#data-and-method",
     "title": "Pre-Match vs Post-Match",
     "section": "Data and method",
-    "text": "Data and method\nThe intended unit of analysis is the French-language YouTube comment. Real collection will target two to three videos before the match and two to three after it, producing roughly 1,000 to 1,500 comments in total. Each source is assigned an explicit pre or post period so that period membership is not inferred from timestamps alone.\n\n\n01Collect comments and document every source video.\n\n\n02Clean, deduplicate, and preserve the period field.\n\n\n03Classify sentiment with CamemBERT.\n\n\n04Compare topics separately before and after.\n\n\nThe pipeline adapts the team’s earlier project on Kylian Mbappé’s transfer, available in the mbappe-nlp-sentiment-analysis repository. The logic remains the same: collection, cleaning, sentiment classification, topic modelling, and visualization. The main change is the period field, which replaces the transfer-based time split.\n\n\n\n\n\n\nNoteWhat is actually calculated here\n\n\n\nThe supplied file contains 720 synthetic comments, 360 per period. The texts, sentiments, and topics were generated to test the rendering pipeline. They verify the code, design, and narrative, but cannot support a conclusion about Francophone audiences.\n\n\n\n\nShow the code\naudit = (\n    comments.groupby(\"period\", observed=True)\n    .agg(\n        comments=(\"comment_id\", \"count\"),\n        sources=(\"source_video\", \"nunique\"),\n        first_comment=(\"published_at\", \"min\"),\n        last_comment=(\"published_at\", \"max\"),\n    )\n    .reset_index()\n)\naudit\n\n\n\n\n\n\nAudit of the corpus used for this render\n\n\n\nperiod\ncomments\nsources\nfirst_comment\nlast_comment\n\n\n\n\n0\npre\n360\n3\n2026-07-13 08:00:00+00:00\n2026-07-14 18:00:00+00:00\n\n\n1\npost\n360\n3\n2026-07-14 21:00:00+00:00\n2026-07-16 00:00:00+00:00"
+    "text": "Data and method\nThe unit of analysis is the French-language YouTube comment. We collected up to 400 comments and replies from each of four selected videos through the official YouTube Data API: two preview videos and two post-match reaction videos. Source membership defines the comparison group, while a 19:00 UTC kick-off cut-off prevents late comments on preview videos from leaking into the pre-match corpus.\n\n\n01Collect comments and document every source video.\n\n\n02Clean, deduplicate, and preserve the period field.\n\n\n03Classify sentiment with a recorded, replaceable method.\n\n\n04Fit five LDA topics separately before and after.\n\n\nThe pipeline adapts the team’s earlier project on Kylian Mbappé’s transfer, available in the mbappe-nlp-sentiment-analysis repository. The logic remains collection, cleaning, sentiment classification, topic modelling, and visualization. The main design change is an explicit period field plus a kick-off cut-off.\n\n\n\n\n\n\n\nNoteWhat is calculated here\n\n\n\nThe report contains 902 observed comments, balanced at 451 per period. Sentiment uses the transparent French lexicon baseline recorded in the dataset; topics use separate five-topic LDA models. The method field changes automatically if the optional CamemBERT script is run.\n\n\n\n\n\n\n\n\n\nAudit of the corpus used for this render\n\n\n\nperiod\ncomments\nsources\nfirst_comment\nlast_comment\n\n\n\n\n0\npre\n451\n2\n2026-07-11 13:20:11+00:00\n2026-07-14 14:44:43+00:00\n\n\n1\npost\n451\n2\n2026-07-15 06:46:42+00:00\n2026-07-18 20:07:35+00:00"
   },
   {
-    "objectID": "report.html#demonstration-findings",
-    "href": "report.html#demonstration-findings",
+    "objectID": "report.html#findings",
+    "href": "report.html#findings",
     "title": "Pre-Match vs Post-Match",
-    "section": "Demonstration findings",
-    "text": "Demonstration findings\n\n1. The emotional reversal\n\n\nShow the code\npre_neg = float(sentiment.query(\"period == 'pre' and sentiment == 'negative'\")[\"share\"].iloc[0])\npost_neg = float(sentiment.query(\"period == 'post' and sentiment == 'negative'\")[\"share\"].iloc[0])\nprint(f'''&lt;div class=\"metric-band\"&gt;\n  &lt;div class=\"metric-main\"&gt;&lt;span class=\"metric-label\"&gt;Increase in negative share&lt;/span&gt;&lt;span class=\"metric-number\"&gt;+{shift_pp:.1f}&lt;/span&gt;&lt;span class=\"metric-label\"&gt;percentage points&lt;/span&gt;&lt;/div&gt;\n  &lt;div class=\"metric-context\"&gt;&lt;span class=\"metric-label\"&gt;In the prototype&lt;/span&gt;&lt;strong&gt;{pre_neg:.0%} before&lt;br&gt;{post_neg:.0%} after&lt;/strong&gt;&lt;/div&gt;\n&lt;/div&gt;''')\n\n\n\nIncrease in negative share+47.2percentage points\n\n\nIn the prototype15% before62% after\n\n\n\n\n\nShow the code\nlabels = {\"pre\": \"Before the match\", \"post\": \"After the match\"}\ncolors = {\"positive\": BLUE, \"neutral\": AMBER, \"negative\": RED}\ndisplay_names = {\"positive\": \"Positive\", \"neutral\": \"Neutral\", \"negative\": \"Negative\"}\n\nfig, ax = plt.subplots(figsize=(11, 4.8))\nleft = {\"pre\": 0.0, \"post\": 0.0}\nfor category in [\"positive\", \"neutral\", \"negative\"]:\n    for y, period in enumerate([\"pre\", \"post\"]):\n        value = float(sentiment.query(\"period == @period and sentiment == @category\")[\"share\"].iloc[0])\n        ax.barh(y, value, left=left[period], height=0.56, color=colors[category], label=display_names[category] if y == 0 else None)\n        if value &gt; 0.085:\n            ax.text(left[period] + value / 2, y, f\"{value:.0%}\", ha=\"center\", va=\"center\", color=PAPER if category != \"neutral\" else INK, fontsize=12, fontweight=\"bold\")\n        left[period] += value\n\nax.set_yticks([0, 1], [labels[\"pre\"], labels[\"post\"]])\nax.invert_yaxis()\nax.set_xlim(0, 1)\nax.xaxis.set_major_formatter(PercentFormatter(1))\nax.set_xlabel(\"Share of comments\")\nax.set_title(\"The simulated conversation changes sign\", loc=\"left\", fontsize=20, pad=18)\nax.legend(ncol=3, frameon=False, bbox_to_anchor=(0, -0.28), loc=\"upper left\")\nax.spines[[\"top\", \"right\", \"left\"]].set_visible(False)\nax.tick_params(axis=\"y\", length=0, labelsize=12)\nax.grid(axis=\"x\", color=\"#d3cfc4\", linewidth=0.7, alpha=0.8)\nax.set_axisbelow(True)\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigure 1: Sentiment distribution before and after the match. Synthetic data; percentages demonstrate the intended output and do not measure public opinion.\n\n\n\n\n\nIn this demonstration scenario, the negative share rises from 15% to 62%, a 47.2 percentage-point increase. The narrative is immediate: positive anticipation dominates before the match, while disappointment and blame dominate afterward. With real data, the same calculation will provide the main test of the research question.\n\n\n2. Words change function\nThe shift is not only about polarity. Before the match, language projects forward through predictions, line-ups, and confidence. Afterward, it tries to explain through players, tactics, Spain’s defence, and consequences.\n\n\nShow the code\nfig, axes = plt.subplots(1, 2, figsize=(11, 6.5), sharex=True)\nfor ax, period, title, color in zip(\n    axes,\n    [\"pre\", \"post\"],\n    [\"Before: projecting\", \"After: explaining\"],\n    [BLUE, RED],\n):\n    subset = topics.query(\"period == @period\").sort_values(\"share\")\n    ax.barh(subset[\"topic\"], subset[\"share\"], color=color, height=0.58)\n    for index, value in enumerate(subset[\"share\"]):\n        ax.text(value + 0.008, index, f\"{value:.0%}\", va=\"center\", fontweight=\"bold\")\n    ax.set_title(title, loc=\"left\", fontsize=17, pad=14)\n    ax.xaxis.set_major_formatter(PercentFormatter(1))\n    ax.set_xlim(0, 0.38)\n    ax.grid(axis=\"x\", color=\"#d3cfc4\", linewidth=0.7)\n    ax.set_axisbelow(True)\n    ax.spines[[\"top\", \"right\", \"left\"]].set_visible(False)\n    ax.tick_params(axis=\"y\", length=0)\naxes[0].set_xlabel(\"Share of comments\")\naxes[1].set_xlabel(\"Share of comments\")\nfig.suptitle(\"Two moments, two roles for conversation\", x=0.07, ha=\"left\", fontsize=21, fontweight=\"bold\")\nplt.tight_layout(rect=[0, 0, 1, 0.92])\nplt.show()\n\n\n\n\n\n\n\n\nFigure 2: Dominant topics by period in the synthetic corpus. The real models will be trained separately on the two periods.\n\n\n\n\n\n\n\n3. Lexical fingerprints\nWord clouds are retained as an exploratory view, but they do not carry the interpretation on their own. Their role is to highlight words that should be reread in the context of full comments.\n\n\nShow the code\nimport unicodedata\n\nstopwords = {\n    \"de\", \"la\", \"le\", \"les\", \"un\", \"une\", \"des\", \"du\", \"et\", \"est\", \"ce\",\n    \"cette\", \"il\", \"elle\", \"on\", \"pour\", \"dans\", \"tres\", \"plus\", \"apres\",\n    \"tout\", \"au\", \"aux\", \"a\", \"d\", \"l\", \"en\", \"avec\", \"sur\", \"sont\",\n}\n\ndef lexical_counts(text):\n    ascii_text = unicodedata.normalize(\"NFKD\", text).encode(\"ascii\", \"ignore\").decode()\n    tokens = re.findall(r\"[a-zA-Z]{3,}\", ascii_text.lower())\n    return Counter(token for token in tokens if token not in stopwords)\n\npositions = [\n    (0.05, 0.78), (0.48, 0.72), (0.12, 0.48), (0.58, 0.44),\n    (0.34, 0.23), (0.72, 0.18), (0.02, 0.12), (0.68, 0.84),\n    (0.28, 0.88), (0.82, 0.58), (0.02, 0.62), (0.46, 0.06),\n]\n\nfig, axes = plt.subplots(1, 2, figsize=(11, 5.6))\nfor ax, period, title, color in zip(\n    axes,\n    [\"pre\", \"post\"],\n    [\"Before the match\", \"After the match\"],\n    [BLUE, RED],\n):\n    text = \" \".join(comments.loc[comments[\"period\"] == period, \"text\"])\n    common = lexical_counts(text).most_common(len(positions))\n    maximum = common[0][1]\n    for (word, count), (x, y) in zip(common, positions):\n        size = 12 + 28 * count / maximum\n        ax.text(x, y, word, transform=ax.transAxes, fontsize=size, color=color,\n                alpha=0.55 + 0.45 * count / maximum, fontweight=\"bold\")\n    ax.set_title(title, loc=\"left\", fontsize=17, color=color, pad=12)\n    ax.set_xlim(0, 1)\n    ax.set_ylim(0, 1)\n    ax.axis(\"off\")\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigure 3: Lexical fingerprints of the synthetic corpus. Size indicates frequency after a short list of French stopwords is removed."
+    "section": "Findings",
+    "text": "Findings\n\n1. The emotional reversal\n\n\n\nIncrease in negative share+13.1percentage points\n\n\nIn the selected sample7% before20% after\n\n\n\n\n\n\n\n\n\n\n\nFigure 1: Sentiment distribution in the balanced YouTube sample. Labels use the method recorded in the processed dataset.\n\n\n\n\n\n\nIn this sample, the negative share rises from 7.3% to 20.4%, a +13.1 percentage-point change. Positive language moves from 25.7% to 28.8%. The pattern is a change in emphasis rather than a unanimous emotional reversal.\n\n\n\n2. Words change function\nThe shift is not only about polarity. Before the match, language projects forward through predictions, line-ups, and confidence. Afterward, it tries to explain through players, tactics, Spain’s defence, and consequences.\n\n\n\n\n\n\n\n\nFigure 2: Dominant LDA topic assignments by period. Models were fitted separately to the two balanced subsets.\n\n\n\n\n\n\n\n3. Lexical fingerprints\nWord clouds are retained as an exploratory view, but they do not carry the interpretation on their own. Their role is to highlight words that should be reread in the context of full comments.\n\n\n\n\n\n\n\n\nFigure 3: Lexical fingerprints of the observed sample. Size indicates frequency after a French stopword list is removed."
   },
   {
-    "objectID": "report.html#the-story-the-real-data-must-test",
-    "href": "report.html#the-story-the-real-data-must-test",
+    "objectID": "report.html#what-the-sample-suggests",
+    "href": "report.html#what-the-sample-suggests",
     "title": "Pre-Match vs Post-Match",
-    "section": "The story the real data must test",
-    "text": "The story the real data must test\n\nThe sporting result is instant; its collective explanation is not. The project measures the passage from projection to diagnosis without confusing reaction volume with representativeness.\n\nIn the prototype, the gap is deliberately legible. Pre-match confidence gives way to three movements: player criticism, tactical blame, and recognition of Spain’s defence. This structure gives the report a testable story rather than a loose collection of charts.\n\n\nMeasure the reversal. Compare positive, neutral, and negative proportions using balanced volumes.\n\n\nName the movement. Train five topics separately before and after, then reread comments located near the centre of each topic.\n\n\nCheck the timing. If timestamps allow, observe whether negativity peaks immediately or stabilizes over the following hours.\n\n\nThe final verdict may be less dramatic than the demonstration. That is not a problem: the journalistic value comes from a clear test, transparent limitations, and the reader’s ability to follow the reasoning."
+    "section": "What the sample suggests",
+    "text": "What the sample suggests\n\nThe sporting result is instant; its collective explanation is not. The project measures the passage from projection to diagnosis without confusing reaction volume with representativeness.\n\nThe comparison suggests movement from prediction toward explanation. Preview comments discuss winning chances, opponents, selection, and the tournament path. Reaction comments concentrate more on players, Didier Deschamps, refereeing, midfield control, and missed alternatives. The LDA labels are researcher interpretations of lexical clusters, not naturally occurring categories.\n\n\nMeasure the reversal. Compare positive, neutral, and negative proportions using balanced volumes.\n\n\nName the movement. Train five topics separately before and after, then reread comments located near the centre of each topic.\n\n\nCheck the timing. If timestamps allow, observe whether negativity peaks immediately or stabilizes over the following hours.\n\n\nThe central finding is deliberately modest: elimination increased negative language in this selected sample, while positive comments did not disappear. Support, praise for Spain, and criticism can coexist in the same long comment, which is why aggregate polarity should be read alongside topics and full texts."
+  },
+  {
+    "objectID": "report.html#bottlenecks-and-decisions",
+    "href": "report.html#bottlenecks-and-decisions",
+    "title": "Pre-Match vs Post-Match",
+    "section": "Bottlenecks and decisions",
+    "text": "Bottlenecks and decisions\nThe core challenge was constructing a defensible “before” group. YouTube preview pages continue receiving comments after the match, so a source-only split would contaminate the comparison. We first assigned videos through a manifest, then removed preview-source comments posted at or after kick-off. This eliminated 44 temporally misplaced records.\nThe second bottleneck was reproducible sentiment inference on a lightweight local environment. The intended CamemBERT model requires a large PyTorch runtime and model download. Rather than invent model outputs, the repository now provides two explicit paths: a dependency-free, auditable French lexicon baseline for the current render and scripts/analyze_with_camembert.py for genuine transformer inference. The processed file records which path produced every displayed result.\nFinally, raw collection contained duplicate text, very short messages, and non-French comments. The cleaning audit records each exclusion; 1,397 collected records became 902 balanced French comments. This makes the comparison readable while preserving the raw API export locally for audit."
   },
   {
     "objectID": "report.html#limitations",
     "href": "report.html#limitations",
     "title": "Pre-Match vs Post-Match",
     "section": "Limitations",
-    "text": "Limitations\nYouTube comments do not represent “Francophone opinion.” They reflect the audiences of a few channels, the platform’s recommendation systems, and the particular tendency of some viewers to comment. A balanced comparison improves legibility, not representativeness.\nCamemBERT can misclassify irony, sarcasm, football references, and very short messages. The results therefore require manual checking with a stratified sample. Similarly, LDA produces lexical groupings that researchers name after reading; a topic is not a natural category discovered without human judgement.\nFinally, the current corpus is synthetic. It demonstrates a reproducible structure and reading experience. No numerical value in this render should be cited as a research finding."
+    "text": "Limitations\nYouTube comments do not represent “Francophone opinion.” They reflect the audiences of a few channels, the platform’s recommendation systems, and the particular tendency of some viewers to comment. A balanced comparison improves legibility, not representativeness.\nThe current lexicon baseline can miss irony, sarcasm, football references, and sentiment expressed without an included word. CamemBERT, if run, also remains a model rather than ground truth and requires a stratified manual check. Similarly, LDA produces lexical groupings that researchers name after reading; a topic is not a natural category discovered without human judgement.\nComments were sampled from four videos and capped per source. They are not a random sample, reply structure can amplify disputes, and later-deleted comments cannot be recovered. Results should be cited only as findings about this selected YouTube sample."
   },
   {
     "objectID": "report.html#reproducibility",
     "href": "report.html#reproducibility",
     "title": "Pre-Match vs Post-Match",
     "section": "Reproducibility",
-    "text": "Reproducibility\nThe report reads one data contract, data/comments.csv. To move to the real investigation, produce the same columns, set is_demo to false, then rerun validation and rendering.\n\n\nShow the code\nrequired = {\"comment_id\", \"period\", \"published_at\", \"source_video\", \"text\", \"sentiment\", \"topic\", \"is_demo\"}\nmissing = required.difference(comments.columns)\nassert not missing, f\"Missing columns: {sorted(missing)}\"\nassert set(comments[\"period\"].astype(str)) == {\"pre\", \"post\"}\nassert comments[\"comment_id\"].is_unique\nprint(f\"✓ {len(comments):,} validated rows · {comments['source_video'].nunique()} sources · demonstration: {is_demo}\")\n\n\n✓ 720 validated rows · 6 sources · demonstration: True\n\n\nTeam decisions, responsibilities, checks, and replacement steps are documented in the repository so that the history of the work is part of the deliverable, not only its final output."
+    "text": "Reproducibility\nThe report reads one data contract, data/comments.csv. Collection credentials and raw API responses are ignored by Git; the cleaned analytical data, audits, scripts, and source manifest provide the reproducible trail.\n\n\n✓ 902 validated rows · 4 sources · method: french_lexicon_baseline_v1 · demonstration: False\n\n\nTeam decisions, responsibilities, checks, and replacement steps are documented in the repository so that the history of the work is part of the deliverable, not only its final output."
+  },
+  {
+    "objectID": "notebooks/02_cleaning.html",
+    "href": "notebooks/02_cleaning.html",
+    "title": "02 · Cleaning and validation",
+    "section": "",
+    "text": "Apply minimal cleaning while preserving source, period, timestamp, and original text for audit.\nOwner: replace with team member name before running real data.\n\n\nShow the code\nimport pandas as pd\n\ncomments = pd.read_csv('../data/comments.csv')\nstart_rows = len(comments)\ncomments['text'] = comments['text'].astype(str).str.replace(r'\\s+', ' ', regex=True).str.strip()\ncomments = comments.drop_duplicates('comment_id').query(\"text != ''\").copy()\nprint({'start': start_rows, 'clean': len(comments), 'removed': start_rows - len(comments)})\n\n\n\n\nShow the code\nrequired = {'comment_id', 'period', 'published_at', 'source_video', 'text'}\nassert not required.difference(comments.columns)\nassert set(comments['period']) == {'pre', 'post'}"
+  },
+  {
+    "objectID": "notebooks/05_visualization.html",
+    "href": "notebooks/05_visualization.html",
+    "title": "05 · Analysis checks and visualization",
+    "section": "",
+    "text": "Reproduce the report’s core summary values before integrating them into Quarto.\nOwner: replace with team member name before running real data.\n\n\nShow the code\nimport sys\nsys.path.insert(0, '..')\nfrom analysis.report_helpers import load_comments, sentiment_distribution, negative_shift_points, topic_distribution\n\ncomments = load_comments('../data/comments.csv')\ndistribution = sentiment_distribution(comments)\nprint(distribution)\nprint(f\"Negative shift: {negative_shift_points(distribution):.1f} percentage points\")\n\n\n\n\nShow the code\ntopic_distribution(comments)"
+  },
+  {
+    "objectID": "DESIGN.html",
+    "href": "DESIGN.html",
+    "title": "Design system",
+    "section": "",
+    "text": "A lecturer reviews the report on a laptop the morning after the semifinal, moving between the emotional tempo of a sports newspaper and the restraint of a methods appendix.\n\n\n\nEuropean match programme meets evidence notebook. The page uses a strict editorial grid, oversized score typography, compact annotations, and generous pauses between findings.\n\n\n\nFull palette with named analytical roles:\n\nInk: oklch(23% 0.025 255) for body text and structure.\nPaper: oklch(97% 0.018 88) for the main reading surface.\nFrance blue: oklch(49% 0.16 255) for pre-match expectation.\nSpain red: oklch(52% 0.19 27) for post-match reaction.\nSignal amber: oklch(77% 0.15 76) for caveats and methodology.\n\nNo pure black or white. Data colors must remain consistent across every chart.\n\n\n\n\nDisplay: Bricolage Grotesque, with Arial fallback. Condensed-feeling, direct, and suited to scoreboard-scale headlines.\nReading: Source Serif 4, with Georgia fallback. Calm at long-form sizes and distinct from the interface layer.\nLabels: Bricolage Grotesque in compact uppercase only for short metadata.\nBody width: 68 characters maximum.\n\n\n\n\n\nWide hero and section breaks, narrow prose column.\nCharts may break beyond the prose column when comparison benefits from width.\nUse rules, bands, and whitespace instead of repeated rounded cards.\nMobile layout collapses comparisons into a single column without hiding evidence.\n\n\n\n\nVery light reveal motion for the rendered HTML, disabled for reduced-motion users. No movement in charts and no animation that delays reading.\n\n\n\n\nMinimum 4.5:1 text contrast.\nColor is reinforced with labels and direct annotation.\nKeyboard-visible links and controls.\nEvery figure includes a caption and a prose interpretation."
+  },
+  {
+    "objectID": "DESIGN.html#physical-scene",
+    "href": "DESIGN.html#physical-scene",
+    "title": "Design system",
+    "section": "",
+    "text": "A lecturer reviews the report on a laptop the morning after the semifinal, moving between the emotional tempo of a sports newspaper and the restraint of a methods appendix."
+  },
+  {
+    "objectID": "DESIGN.html#aesthetic-lane",
+    "href": "DESIGN.html#aesthetic-lane",
+    "title": "Design system",
+    "section": "",
+    "text": "European match programme meets evidence notebook. The page uses a strict editorial grid, oversized score typography, compact annotations, and generous pauses between findings."
+  },
+  {
+    "objectID": "DESIGN.html#color-strategy",
+    "href": "DESIGN.html#color-strategy",
+    "title": "Design system",
+    "section": "",
+    "text": "Full palette with named analytical roles:\n\nInk: oklch(23% 0.025 255) for body text and structure.\nPaper: oklch(97% 0.018 88) for the main reading surface.\nFrance blue: oklch(49% 0.16 255) for pre-match expectation.\nSpain red: oklch(52% 0.19 27) for post-match reaction.\nSignal amber: oklch(77% 0.15 76) for caveats and methodology.\n\nNo pure black or white. Data colors must remain consistent across every chart."
+  },
+  {
+    "objectID": "DESIGN.html#typography",
+    "href": "DESIGN.html#typography",
+    "title": "Design system",
+    "section": "",
+    "text": "Display: Bricolage Grotesque, with Arial fallback. Condensed-feeling, direct, and suited to scoreboard-scale headlines.\nReading: Source Serif 4, with Georgia fallback. Calm at long-form sizes and distinct from the interface layer.\nLabels: Bricolage Grotesque in compact uppercase only for short metadata.\nBody width: 68 characters maximum."
+  },
+  {
+    "objectID": "DESIGN.html#layout",
+    "href": "DESIGN.html#layout",
+    "title": "Design system",
+    "section": "",
+    "text": "Wide hero and section breaks, narrow prose column.\nCharts may break beyond the prose column when comparison benefits from width.\nUse rules, bands, and whitespace instead of repeated rounded cards.\nMobile layout collapses comparisons into a single column without hiding evidence."
+  },
+  {
+    "objectID": "DESIGN.html#motion",
+    "href": "DESIGN.html#motion",
+    "title": "Design system",
+    "section": "",
+    "text": "Very light reveal motion for the rendered HTML, disabled for reduced-motion users. No movement in charts and no animation that delays reading."
+  },
+  {
+    "objectID": "DESIGN.html#accessibility",
+    "href": "DESIGN.html#accessibility",
+    "title": "Design system",
+    "section": "",
+    "text": "Minimum 4.5:1 text contrast.\nColor is reinforced with labels and direct annotation.\nKeyboard-visible links and controls.\nEvery figure includes a caption and a prose interpretation."
+  },
+  {
+    "objectID": "notebooks/01_collection.html",
+    "href": "notebooks/01_collection.html",
+    "title": "01 · Source selection and collection",
+    "section": "",
+    "text": "Document selected videos before running the existing YouTube scraper. Period is assigned from this manifest, not inferred from comment text.\nOwner: replace with team member name before running real data.\nShow the code\nfrom pathlib import Path\nimport pandas as pd\n\nmanifest = pd.read_csv('../data/source_manifest.csv')\nmanifest"
+  },
+  {
+    "objectID": "notebooks/01_collection.html#real-data-checkpoint",
+    "href": "notebooks/01_collection.html#real-data-checkpoint",
+    "title": "01 · Source selection and collection",
+    "section": "Real-data checkpoint",
+    "text": "Real-data checkpoint\nReplace demonstration rows with actual URLs, channel names, upload timestamps, and a selected decision. Never store an API key in this notebook.\n\n\nShow the code\nassert set(manifest['period']) == {'pre', 'post'}\nassert manifest['source_video'].is_unique\nprint(manifest.groupby('period').size())"
+  },
+  {
+    "objectID": "notebooks/03_sentiment.html",
+    "href": "notebooks/03_sentiment.html",
+    "title": "03 · French sentiment classification",
+    "section": "",
+    "text": "Run CamemBERT on real cleaned comments. The committed demonstration file already contains synthetic labels and should not be sent through the model.\nOwner: replace with team member name before running real data.\nShow the code\nimport pandas as pd\n\ncomments = pd.read_csv('../data/comments.csv')\nif comments['is_demo'].astype(str).str.lower().eq('true').all():\n    raise RuntimeError('Demo corpus detected. Replace it before model inference.')"
+  },
+  {
+    "objectID": "notebooks/03_sentiment.html#model-cell",
+    "href": "notebooks/03_sentiment.html#model-cell",
+    "title": "03 · French sentiment classification",
+    "section": "Model cell",
+    "text": "Model cell\nUncomment only after installing transformers and recording the exact model revision used. Review a stratified sample after inference.\n\n\nShow the code\n# from transformers import pipeline\n# classifier = pipeline('text-classification', model='ac0hik/Sentiment_Analysis_French')\n# comments['sentiment'] = [item['label'].lower() for item in classifier(comments['text'].tolist(), batch_size=32, truncation=True)]"
+  },
+  {
+    "objectID": "notebooks/04_topics.html",
+    "href": "notebooks/04_topics.html",
+    "title": "04 · Separate pre/post topic models",
+    "section": "",
+    "text": "Fit topic models independently by period, inspect representative comments, then assign human-readable labels.\nOwner: replace with team member name before running real data.\nShow the code\nimport pandas as pd\n\ncomments = pd.read_csv('../data/comments.csv')\npre = comments.query(\"period == 'pre'\").copy()\npost = comments.query(\"period == 'post'\").copy()\nprint({'pre': len(pre), 'post': len(post)})"
+  },
+  {
+    "objectID": "notebooks/04_topics.html#modelling-rule",
+    "href": "notebooks/04_topics.html#modelling-rule",
+    "title": "04 · Separate pre/post topic models",
+    "section": "Modelling rule",
+    "text": "Modelling rule\nStart with five LDA topics per period. Do not fit one pooled model and compare topic frequencies, because the research question asks which themes emerge or disappear. Record any change in topic count in docs/DECISIONS.md.\n\n\nShow the code\n# from sklearn.decomposition import LatentDirichletAllocation\n# from sklearn.feature_extraction.text import TfidfVectorizer\n# Fit one vectorizer and one model for each period, then inspect top terms and representative comments."
+  },
+  {
+    "objectID": "PRODUCT.html",
+    "href": "PRODUCT.html",
+    "title": "Product context",
+    "section": "",
+    "text": "This repository produces a reproducible, narrative-first Quarto report for a university data-journalism project. It shows how Francophone football conversation can move between expectation before a match and reaction after a shock result.\n\n\n\n\nCourse instructors grading problem framing, discovery, storytelling, and visible collaboration.\nClassmates who should understand the story without reading the code first.\nTeam members who need a clear path from demonstration data to a real YouTube-comment corpus.\n\n\n\n\nbrand\n\n\n\nMatch-day press room, annotated evidence board, and calm post-match debrief. The work should feel observant, candid, and methodical. It must never pretend demonstration data are observed public opinion.\n\n\n\n\nLead with the gap between expectation and outcome, not with the model.\nMake every chart answer one sentence-level question.\nKeep code available but visually secondary.\nSeparate verified match context, demonstration output, and future real-data claims.\nTreat the Git history and decision log as part of the assessed artifact.\n\n\n\n\n\nGeneric academic templates with a title followed by uninterrupted prose.\nDashboard grids full of interchangeable cards.\nFootball graphics that default to neon green, black, and broadcast clichés.\nModel-performance language that overstates what YouTube comments can represent."
+  },
+  {
+    "objectID": "PRODUCT.html#product-purpose",
+    "href": "PRODUCT.html#product-purpose",
+    "title": "Product context",
+    "section": "",
+    "text": "This repository produces a reproducible, narrative-first Quarto report for a university data-journalism project. It shows how Francophone football conversation can move between expectation before a match and reaction after a shock result."
+  },
+  {
+    "objectID": "PRODUCT.html#users",
+    "href": "PRODUCT.html#users",
+    "title": "Product context",
+    "section": "",
+    "text": "Course instructors grading problem framing, discovery, storytelling, and visible collaboration.\nClassmates who should understand the story without reading the code first.\nTeam members who need a clear path from demonstration data to a real YouTube-comment corpus."
+  },
+  {
+    "objectID": "PRODUCT.html#register",
+    "href": "PRODUCT.html#register",
+    "title": "Product context",
+    "section": "",
+    "text": "brand"
+  },
+  {
+    "objectID": "PRODUCT.html#voice",
+    "href": "PRODUCT.html#voice",
+    "title": "Product context",
+    "section": "",
+    "text": "Match-day press room, annotated evidence board, and calm post-match debrief. The work should feel observant, candid, and methodical. It must never pretend demonstration data are observed public opinion."
+  },
+  {
+    "objectID": "PRODUCT.html#strategic-principles",
+    "href": "PRODUCT.html#strategic-principles",
+    "title": "Product context",
+    "section": "",
+    "text": "Lead with the gap between expectation and outcome, not with the model.\nMake every chart answer one sentence-level question.\nKeep code available but visually secondary.\nSeparate verified match context, demonstration output, and future real-data claims.\nTreat the Git history and decision log as part of the assessed artifact."
+  },
+  {
+    "objectID": "PRODUCT.html#anti-references",
+    "href": "PRODUCT.html#anti-references",
+    "title": "Product context",
+    "section": "",
+    "text": "Generic academic templates with a title followed by uninterrupted prose.\nDashboard grids full of interchangeable cards.\nFootball graphics that default to neon green, black, and broadcast clichés.\nModel-performance language that overstates what YouTube comments can represent."
+  },
+  {
+    "objectID": "docs/DECISIONS.html",
+    "href": "docs/DECISIONS.html",
+    "title": "Decision and meeting log",
+    "section": "",
+    "text": "This file is intentionally lightweight. Add one entry after each working session so that decisions are visible in the repository history.\n\n\nPresent: report integration role; initial repository setup.\nDecisions\n\nUse the France–Spain semifinal as the case study after verifying the 2–0 result against current reporting and the official FIFA schedule.\nPrioritize a strong, narrative HTML report because presentation quality is the main project objective.\nBuild a deterministic demonstration corpus first so the complete report can be rendered before API collection is available.\nLabel demonstration data prominently and avoid presenting synthetic percentages as research findings.\nUse one processed-data contract so the final corpus can replace the demo without redesigning the report.\nWrite the final report in English while keeping analyzed comments in French.\n\nOpen items\n\nAdd the four team member names to the report metadata.\nSelect and record the real pre-match and post-match videos.\nCollect comments, run the classifier, review topic coherence, and replace the demonstration corpus.\nAssign each real contribution to the correct team member before final submission.\n\n\n\n\nPresent: report integration role.\nDecisions\n\nUse the four videos recorded in data/source_manifest.csv: two previews and two post-match reactions.\nKeep .env and raw API responses out of version control; commit only the selected-source manifest, cleaned analytical data, and audits.\nRemove preview-source comments posted at or after the 19:00 UTC kick-off to prevent period leakage.\nBalance the cleaned French corpus at 451 comments per period.\nFit LDA separately by period and name topics after reviewing their top terms.\nKeep the checked-in sentiment result as a disclosed French lexicon baseline. Provide CamemBERT as an optional real inference step rather than claiming an unrun model.\nGenerate the required PDF from the same Quarto source with the Typst engine bundled in Quarto 1.9.\n\nEvidence produced\n\ndata/processed/cleaning_audit.json\ndata/processed/analysis_audit.json\ndata/comments.csv\nreport.pdf\n\nOpen item\n\nAdd all member names, student IDs, and confirmed contribution descriptions before submission.\n\n\n\n\n\n\nPresent: names or role labels.\nDecisions\n\nDecision and short reason.\n\nEvidence produced\n\nFile, notebook, chart, or validation output.\n\nNext owner and action\n\nPerson or role: concrete action."
+  },
+  {
+    "objectID": "docs/DECISIONS.html#july-2026-project-setup",
+    "href": "docs/DECISIONS.html#july-2026-project-setup",
+    "title": "Decision and meeting log",
+    "section": "",
+    "text": "Present: report integration role; initial repository setup.\nDecisions\n\nUse the France–Spain semifinal as the case study after verifying the 2–0 result against current reporting and the official FIFA schedule.\nPrioritize a strong, narrative HTML report because presentation quality is the main project objective.\nBuild a deterministic demonstration corpus first so the complete report can be rendered before API collection is available.\nLabel demonstration data prominently and avoid presenting synthetic percentages as research findings.\nUse one processed-data contract so the final corpus can replace the demo without redesigning the report.\nWrite the final report in English while keeping analyzed comments in French.\n\nOpen items\n\nAdd the four team member names to the report metadata.\nSelect and record the real pre-match and post-match videos.\nCollect comments, run the classifier, review topic coherence, and replace the demonstration corpus.\nAssign each real contribution to the correct team member before final submission."
+  },
+  {
+    "objectID": "docs/DECISIONS.html#july-2026-real-collection-and-final-report-pipeline",
+    "href": "docs/DECISIONS.html#july-2026-real-collection-and-final-report-pipeline",
+    "title": "Decision and meeting log",
+    "section": "",
+    "text": "Present: report integration role.\nDecisions\n\nUse the four videos recorded in data/source_manifest.csv: two previews and two post-match reactions.\nKeep .env and raw API responses out of version control; commit only the selected-source manifest, cleaned analytical data, and audits.\nRemove preview-source comments posted at or after the 19:00 UTC kick-off to prevent period leakage.\nBalance the cleaned French corpus at 451 comments per period.\nFit LDA separately by period and name topics after reviewing their top terms.\nKeep the checked-in sentiment result as a disclosed French lexicon baseline. Provide CamemBERT as an optional real inference step rather than claiming an unrun model.\nGenerate the required PDF from the same Quarto source with the Typst engine bundled in Quarto 1.9.\n\nEvidence produced\n\ndata/processed/cleaning_audit.json\ndata/processed/analysis_audit.json\ndata/comments.csv\nreport.pdf\n\nOpen item\n\nAdd all member names, student IDs, and confirmed contribution descriptions before submission."
+  },
+  {
+    "objectID": "docs/DECISIONS.html#entry-template",
+    "href": "docs/DECISIONS.html#entry-template",
+    "title": "Decision and meeting log",
+    "section": "",
+    "text": "Present: names or role labels.\nDecisions\n\nDecision and short reason.\n\nEvidence produced\n\nFile, notebook, chart, or validation output.\n\nNext owner and action\n\nPerson or role: concrete action."
   }
 ]

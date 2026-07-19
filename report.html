@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Summer Session project team">
-<meta name="dcterms.date" content="2026-07-15">
+<meta name="dcterms.date" content="2026-07-19">
 
 <title>Pre-Match vs Post-Match – The Gap</title>
 <style>
@@ -24,41 +24,6 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
-}
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -78,7 +43,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ece42c8223ec2bf36298a08f122c9a68.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7db87aff3d14028862e8d47add95a991.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -129,13 +94,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#the-problem" id="toc-the-problem" class="nav-link active" data-scroll-target="#the-problem">The problem</a></li>
   <li><a href="#data-and-method" id="toc-data-and-method" class="nav-link" data-scroll-target="#data-and-method">Data and method</a></li>
-  <li><a href="#demonstration-findings" id="toc-demonstration-findings" class="nav-link" data-scroll-target="#demonstration-findings">Demonstration findings</a>
+  <li><a href="#findings" id="toc-findings" class="nav-link" data-scroll-target="#findings">Findings</a>
   <ul class="collapse">
   <li><a href="#the-emotional-reversal" id="toc-the-emotional-reversal" class="nav-link" data-scroll-target="#the-emotional-reversal">1. The emotional reversal</a></li>
   <li><a href="#words-change-function" id="toc-words-change-function" class="nav-link" data-scroll-target="#words-change-function">2. Words change function</a></li>
   <li><a href="#lexical-fingerprints" id="toc-lexical-fingerprints" class="nav-link" data-scroll-target="#lexical-fingerprints">3. Lexical fingerprints</a></li>
   </ul></li>
-  <li><a href="#the-story-the-real-data-must-test" id="toc-the-story-the-real-data-must-test" class="nav-link" data-scroll-target="#the-story-the-real-data-must-test">The story the real data must test</a></li>
+  <li><a href="#what-the-sample-suggests" id="toc-what-the-sample-suggests" class="nav-link" data-scroll-target="#what-the-sample-suggests">What the sample suggests</a></li>
+  <li><a href="#bottlenecks-and-decisions" id="toc-bottlenecks-and-decisions" class="nav-link" data-scroll-target="#bottlenecks-and-decisions">Bottlenecks and decisions</a></li>
   <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
   <li><a href="#reproducibility" id="toc-reproducibility" class="nav-link" data-scroll-target="#reproducibility">Reproducibility</a></li>
   </ul>
@@ -164,7 +130,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">July 15, 2026</p>
+      <p class="date">July 19, 2026</p>
     </div>
   </div>
   
@@ -204,7 +170,7 @@ Spain
 </div>
 </div>
 <div class="demo-ribbon">
-Analytical prototype · results calculated from synthetic demonstration data
+Observed sample · 902 public French-language YouTube comments
 </div>
 <section id="the-problem" class="level2">
 <h2 class="anchored" data-anchor-id="the-problem">The problem</h2>
@@ -216,11 +182,11 @@ A semifinal is not played only on the pitch. It also unfolds through predictions
 <div class="question">
 <p>Does the confidence expressed before the match match the emotional reaction after the 0–2, or is there a measurable gap between expectation and reality?</p>
 </div>
-<p>The prototype below does not yet answer this question empirically. It shows the final form of the investigation with a balanced synthetic corpus. This distinction is essential: <strong>the match result is verified, while the opinion findings are demonstrations</strong>.</p>
+<p>This report answers the question with a balanced observed sample. It describes the selected YouTube conversation, not all French-speaking supporters.</p>
 </section>
 <section id="data-and-method" class="level2">
 <h2 class="anchored" data-anchor-id="data-and-method">Data and method</h2>
-<p>The intended unit of analysis is the French-language YouTube comment. Real collection will target two to three videos before the match and two to three after it, producing roughly 1,000 to 1,500 comments in total. Each source is assigned an explicit <code>pre</code> or <code>post</code> period so that period membership is not inferred from timestamps alone.</p>
+<p>The unit of analysis is the French-language YouTube comment. We collected up to 400 comments and replies from each of four selected videos through the official YouTube Data API: two preview videos and two post-match reaction videos. Source membership defines the comparison group, while a 19:00 UTC kick-off cut-off prevents late comments on preview videos from leaking into the pre-match corpus.</p>
 <div class="method-strip">
 <div>
 <strong>01</strong><span>Collect comments and document every source video.</span>
@@ -229,42 +195,30 @@ A semifinal is not played only on the pitch. It also unfolds through predictions
 <strong>02</strong><span>Clean, deduplicate, and preserve the period field.</span>
 </div>
 <div>
-<strong>03</strong><span>Classify sentiment with CamemBERT.</span>
+<strong>03</strong><span>Classify sentiment with a recorded, replaceable method.</span>
 </div>
 <div>
-<strong>04</strong><span>Compare topics separately before and after.</span>
+<strong>04</strong><span>Fit five LDA topics separately before and after.</span>
 </div>
 </div>
-<p>The pipeline adapts the team’s earlier project on Kylian Mbappé’s transfer, available in the <a href="https://github.com/Mathilda-aller/mbappe-nlp-sentiment-analysis">mbappe-nlp-sentiment-analysis</a> repository. The logic remains the same: collection, cleaning, sentiment classification, topic modelling, and visualization. The main change is the <code>period</code> field, which replaces the transfer-based time split.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="What is actually calculated here">
+<p>The pipeline adapts the team’s earlier project on Kylian Mbappé’s transfer, available in the <a href="https://github.com/Mathilda-aller/mbappe-nlp-sentiment-analysis">mbappe-nlp-sentiment-analysis</a> repository. The logic remains collection, cleaning, sentiment classification, topic modelling, and visualization. The main design change is an explicit <code>period</code> field plus a kick-off cut-off.</p>
+<div id="method-disclosure" class="cell" data-execution_count="2">
+<div class="callout callout-style-default callout-note callout-titled" title="What is calculated here">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>What is actually calculated here
+<span class="screen-reader-only">Note</span>What is calculated here
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The supplied file contains 720 synthetic comments, 360 per period. The texts, sentiments, and topics were generated to test the rendering pipeline. They verify the code, design, and narrative, but cannot support a conclusion about Francophone audiences.</p>
+<p>The report contains <strong>902 observed comments</strong>, balanced at 451 per period. Sentiment uses the <strong>transparent French lexicon baseline</strong> recorded in the dataset; topics use separate five-topic LDA models. The method field changes automatically if the optional CamemBERT script is run.</p>
 </div>
 </div>
-<div class="cell" data-tbl-cap="Audit of the corpus used for this render" data-execution_count="2">
-<details class="code-fold">
-<summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>audit <span class="op">=</span> (</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    comments.groupby(<span class="st">"period"</span>, observed<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    .agg(</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>        comments<span class="op">=</span>(<span class="st">"comment_id"</span>, <span class="st">"count"</span>),</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>        sources<span class="op">=</span>(<span class="st">"source_video"</span>, <span class="st">"nunique"</span>),</span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>        first_comment<span class="op">=</span>(<span class="st">"published_at"</span>, <span class="st">"min"</span>),</span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>        last_comment<span class="op">=</span>(<span class="st">"published_at"</span>, <span class="st">"max"</span>),</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    .reset_index()</span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>audit</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-<div id="data-audit" class="cell-output cell-output-display" data-execution_count="2">
+</div>
+<div class="cell" data-tbl-cap="Audit of the corpus used for this render" data-execution_count="3">
+<div id="data-audit" class="cell-output cell-output-display" data-execution_count="3">
 <div>
 
 
@@ -284,18 +238,18 @@ A semifinal is not played only on the pitch. It also unfolds through predictions
 <tr class="odd">
 <th data-quarto-table-cell-role="th">0</th>
 <td>pre</td>
-<td>360</td>
-<td>3</td>
-<td>2026-07-13 08:00:00+00:00</td>
-<td>2026-07-14 18:00:00+00:00</td>
+<td>451</td>
+<td>2</td>
+<td>2026-07-11 13:20:11+00:00</td>
+<td>2026-07-14 14:44:43+00:00</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">1</th>
 <td>post</td>
-<td>360</td>
-<td>3</td>
-<td>2026-07-14 21:00:00+00:00</td>
-<td>2026-07-16 00:00:00+00:00</td>
+<td>451</td>
+<td>2</td>
+<td>2026-07-15 06:46:42+00:00</td>
+<td>2026-07-18 20:07:35+00:00</td>
 </tr>
 </tbody>
 </table>
@@ -304,113 +258,50 @@ A semifinal is not played only on the pitch. It also unfolds through predictions
 </div>
 </div>
 </section>
-<section id="demonstration-findings" class="level2">
-<h2 class="anchored" data-anchor-id="demonstration-findings">Demonstration findings</h2>
+<section id="findings" class="level2">
+<h2 class="anchored" data-anchor-id="findings">Findings</h2>
 <section id="the-emotional-reversal" class="level3">
 <h3 class="anchored" data-anchor-id="the-emotional-reversal">1. The emotional reversal</h3>
-<div id="metric-band" class="cell" data-execution_count="3">
-<details class="code-fold">
-<summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>pre_neg <span class="op">=</span> <span class="bu">float</span>(sentiment.query(<span class="st">"period == 'pre' and sentiment == 'negative'"</span>)[<span class="st">"share"</span>].iloc[<span class="dv">0</span>])</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>post_neg <span class="op">=</span> <span class="bu">float</span>(sentiment.query(<span class="st">"period == 'post' and sentiment == 'negative'"</span>)[<span class="st">"share"</span>].iloc[<span class="dv">0</span>])</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f'''&lt;div class="metric-band"&gt;</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="ss">  &lt;div class="metric-main"&gt;&lt;span class="metric-label"&gt;Increase in negative share&lt;/span&gt;&lt;span class="metric-number"&gt;+</span><span class="sc">{</span>shift_pp<span class="sc">:.1f}</span><span class="ss">&lt;/span&gt;&lt;span class="metric-label"&gt;percentage points&lt;/span&gt;&lt;/div&gt;</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="ss">  &lt;div class="metric-context"&gt;&lt;span class="metric-label"&gt;In the prototype&lt;/span&gt;&lt;strong&gt;</span><span class="sc">{</span>pre_neg<span class="sc">:.0%}</span><span class="ss"> before&lt;br&gt;</span><span class="sc">{</span>post_neg<span class="sc">:.0%}</span><span class="ss"> after&lt;/strong&gt;&lt;/div&gt;</span></span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="ss">&lt;/div&gt;'''</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
+<div id="metric-band" class="cell" data-execution_count="4">
 <div class="metric-band">
 <div class="metric-main">
-<span class="metric-label">Increase in negative share</span><span class="metric-number">+47.2</span><span class="metric-label">percentage points</span>
+<span class="metric-label">Increase in negative share</span><span class="metric-number">+13.1</span><span class="metric-label">percentage points</span>
 </div>
 <div class="metric-context">
-<span class="metric-label">In the prototype</span><strong>15% before<br>62% after</strong>
+<span class="metric-label">In the selected sample</span><strong>7% before<br>20% after</strong>
 </div>
 </div>
 </div>
-<div id="cell-fig-sentiment" class="cell" data-fig-height="4.8" data-fig-width="11" data-execution_count="4">
-<details class="code-fold">
-<summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>labels <span class="op">=</span> {<span class="st">"pre"</span>: <span class="st">"Before the match"</span>, <span class="st">"post"</span>: <span class="st">"After the match"</span>}</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>colors <span class="op">=</span> {<span class="st">"positive"</span>: BLUE, <span class="st">"neutral"</span>: AMBER, <span class="st">"negative"</span>: RED}</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>display_names <span class="op">=</span> {<span class="st">"positive"</span>: <span class="st">"Positive"</span>, <span class="st">"neutral"</span>: <span class="st">"Neutral"</span>, <span class="st">"negative"</span>: <span class="st">"Negative"</span>}</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">11</span>, <span class="fl">4.8</span>))</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>left <span class="op">=</span> {<span class="st">"pre"</span>: <span class="fl">0.0</span>, <span class="st">"post"</span>: <span class="fl">0.0</span>}</span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> category <span class="kw">in</span> [<span class="st">"positive"</span>, <span class="st">"neutral"</span>, <span class="st">"negative"</span>]:</span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> y, period <span class="kw">in</span> <span class="bu">enumerate</span>([<span class="st">"pre"</span>, <span class="st">"post"</span>]):</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>        value <span class="op">=</span> <span class="bu">float</span>(sentiment.query(<span class="st">"period == @period and sentiment == @category"</span>)[<span class="st">"share"</span>].iloc[<span class="dv">0</span>])</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>        ax.barh(y, value, left<span class="op">=</span>left[period], height<span class="op">=</span><span class="fl">0.56</span>, color<span class="op">=</span>colors[category], label<span class="op">=</span>display_names[category] <span class="cf">if</span> y <span class="op">==</span> <span class="dv">0</span> <span class="cf">else</span> <span class="va">None</span>)</span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> value <span class="op">&gt;</span> <span class="fl">0.085</span>:</span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>            ax.text(left[period] <span class="op">+</span> value <span class="op">/</span> <span class="dv">2</span>, y, <span class="ss">f"</span><span class="sc">{</span>value<span class="sc">:.0%}</span><span class="ss">"</span>, ha<span class="op">=</span><span class="st">"center"</span>, va<span class="op">=</span><span class="st">"center"</span>, color<span class="op">=</span>PAPER <span class="cf">if</span> category <span class="op">!=</span> <span class="st">"neutral"</span> <span class="cf">else</span> INK, fontsize<span class="op">=</span><span class="dv">12</span>, fontweight<span class="op">=</span><span class="st">"bold"</span>)</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>        left[period] <span class="op">+=</span> value</span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>ax.set_yticks([<span class="dv">0</span>, <span class="dv">1</span>], [labels[<span class="st">"pre"</span>], labels[<span class="st">"post"</span>]])</span>
-<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>ax.invert_yaxis()</span>
-<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>ax.set_xlim(<span class="dv">0</span>, <span class="dv">1</span>)</span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>ax.xaxis.set_major_formatter(PercentFormatter(<span class="dv">1</span>))</span>
-<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">"Share of comments"</span>)</span>
-<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"The simulated conversation changes sign"</span>, loc<span class="op">=</span><span class="st">"left"</span>, fontsize<span class="op">=</span><span class="dv">20</span>, pad<span class="op">=</span><span class="dv">18</span>)</span>
-<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>ax.legend(ncol<span class="op">=</span><span class="dv">3</span>, frameon<span class="op">=</span><span class="va">False</span>, bbox_to_anchor<span class="op">=</span>(<span class="dv">0</span>, <span class="op">-</span><span class="fl">0.28</span>), loc<span class="op">=</span><span class="st">"upper left"</span>)</span>
-<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>ax.spines[[<span class="st">"top"</span>, <span class="st">"right"</span>, <span class="st">"left"</span>]].set_visible(<span class="va">False</span>)</span>
-<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>ax.tick_params(axis<span class="op">=</span><span class="st">"y"</span>, length<span class="op">=</span><span class="dv">0</span>, labelsize<span class="op">=</span><span class="dv">12</span>)</span>
-<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>ax.grid(axis<span class="op">=</span><span class="st">"x"</span>, color<span class="op">=</span><span class="st">"#d3cfc4"</span>, linewidth<span class="op">=</span><span class="fl">0.7</span>, alpha<span class="op">=</span><span class="fl">0.8</span>)</span>
-<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>ax.set_axisbelow(<span class="va">True</span>)</span>
-<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
-<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
+<div id="cell-fig-sentiment" class="cell" data-fig-height="4.8" data-fig-width="11" data-execution_count="5">
 <div class="cell-output cell-output-display">
 <div id="fig-sentiment" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-sentiment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="report_files/figure-html/fig-sentiment-output-1.png" width="1046" height="423" class="figure-img">
+<img src="report_files/figure-html/fig-sentiment-output-1.png" width="1047" height="422" class="figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sentiment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: Sentiment distribution before and after the match. Synthetic data; percentages demonstrate the intended output and do not measure public opinion.
+Figure&nbsp;1: Sentiment distribution in the balanced YouTube sample. Labels use the method recorded in the processed dataset.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>In this demonstration scenario, the negative share rises from 15% to 62%, a <strong>47.2 percentage-point increase</strong>. The narrative is immediate: positive anticipation dominates before the match, while disappointment and blame dominate afterward. With real data, the same calculation will provide the main test of the research question.</p>
+<div id="sentiment-reading" class="cell" data-execution_count="6">
+<p>In this sample, the negative share rises from <strong>7.3%</strong> to <strong>20.4%</strong>, a <strong>+13.1 percentage-point</strong> change. Positive language moves from <strong>25.7%</strong> to <strong>28.8%</strong>. The pattern is a change in emphasis rather than a unanimous emotional reversal.</p>
+</div>
 </section>
 <section id="words-change-function" class="level3">
 <h3 class="anchored" data-anchor-id="words-change-function">2. Words change function</h3>
 <p>The shift is not only about polarity. Before the match, language projects forward through predictions, line-ups, and confidence. Afterward, it tries to explain through players, tactics, Spain’s defence, and consequences.</p>
-<div id="cell-fig-topics" class="cell" data-fig-height="6.5" data-fig-width="11" data-execution_count="5">
-<details class="code-fold">
-<summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">11</span>, <span class="fl">6.5</span>), sharex<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax, period, title, color <span class="kw">in</span> <span class="bu">zip</span>(</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    axes,</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    [<span class="st">"pre"</span>, <span class="st">"post"</span>],</span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>    [<span class="st">"Before: projecting"</span>, <span class="st">"After: explaining"</span>],</span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    [BLUE, RED],</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>):</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>    subset <span class="op">=</span> topics.query(<span class="st">"period == @period"</span>).sort_values(<span class="st">"share"</span>)</span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>    ax.barh(subset[<span class="st">"topic"</span>], subset[<span class="st">"share"</span>], color<span class="op">=</span>color, height<span class="op">=</span><span class="fl">0.58</span>)</span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> index, value <span class="kw">in</span> <span class="bu">enumerate</span>(subset[<span class="st">"share"</span>]):</span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>        ax.text(value <span class="op">+</span> <span class="fl">0.008</span>, index, <span class="ss">f"</span><span class="sc">{</span>value<span class="sc">:.0%}</span><span class="ss">"</span>, va<span class="op">=</span><span class="st">"center"</span>, fontweight<span class="op">=</span><span class="st">"bold"</span>)</span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>    ax.set_title(title, loc<span class="op">=</span><span class="st">"left"</span>, fontsize<span class="op">=</span><span class="dv">17</span>, pad<span class="op">=</span><span class="dv">14</span>)</span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>    ax.xaxis.set_major_formatter(PercentFormatter(<span class="dv">1</span>))</span>
-<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(<span class="dv">0</span>, <span class="fl">0.38</span>)</span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>    ax.grid(axis<span class="op">=</span><span class="st">"x"</span>, color<span class="op">=</span><span class="st">"#d3cfc4"</span>, linewidth<span class="op">=</span><span class="fl">0.7</span>)</span>
-<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>    ax.set_axisbelow(<span class="va">True</span>)</span>
-<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>    ax.spines[[<span class="st">"top"</span>, <span class="st">"right"</span>, <span class="st">"left"</span>]].set_visible(<span class="va">False</span>)</span>
-<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>    ax.tick_params(axis<span class="op">=</span><span class="st">"y"</span>, length<span class="op">=</span><span class="dv">0</span>)</span>
-<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">0</span>].set_xlabel(<span class="st">"Share of comments"</span>)</span>
-<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>axes[<span class="dv">1</span>].set_xlabel(<span class="st">"Share of comments"</span>)</span>
-<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>fig.suptitle(<span class="st">"Two moments, two roles for conversation"</span>, x<span class="op">=</span><span class="fl">0.07</span>, ha<span class="op">=</span><span class="st">"left"</span>, fontsize<span class="op">=</span><span class="dv">21</span>, fontweight<span class="op">=</span><span class="st">"bold"</span>)</span>
-<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>plt.tight_layout(rect<span class="op">=</span>[<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">1</span>, <span class="fl">0.92</span>])</span>
-<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
+<div id="cell-fig-topics" class="cell" data-fig-height="6.5" data-fig-width="11" data-execution_count="7">
 <div class="cell-output cell-output-display">
 <div id="fig-topics" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-topics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="report_files/figure-html/fig-topics-output-1.png" width="1046" height="614" class="figure-img">
+<img src="report_files/figure-html/fig-topics-output-1.png" width="1058" height="616" class="figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-topics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Dominant topics by period in the synthetic corpus. The real models will be trained separately on the two periods.
+Figure&nbsp;2: Dominant LDA topic assignments by period. Models were fitted separately to the two balanced subsets.
 </figcaption>
 </figure>
 </div>
@@ -420,57 +311,15 @@ Figure&nbsp;2: Dominant topics by period in the synthetic corpus. The real model
 <section id="lexical-fingerprints" class="level3">
 <h3 class="anchored" data-anchor-id="lexical-fingerprints">3. Lexical fingerprints</h3>
 <p>Word clouds are retained as an exploratory view, but they do not carry the interpretation on their own. Their role is to highlight words that should be reread in the context of full comments.</p>
-<div id="cell-fig-wordclouds" class="cell" data-fig-height="5.6" data-fig-width="11" data-execution_count="6">
-<details class="code-fold">
-<summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> unicodedata</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>stopwords <span class="op">=</span> {</span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"de"</span>, <span class="st">"la"</span>, <span class="st">"le"</span>, <span class="st">"les"</span>, <span class="st">"un"</span>, <span class="st">"une"</span>, <span class="st">"des"</span>, <span class="st">"du"</span>, <span class="st">"et"</span>, <span class="st">"est"</span>, <span class="st">"ce"</span>,</span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">"cette"</span>, <span class="st">"il"</span>, <span class="st">"elle"</span>, <span class="st">"on"</span>, <span class="st">"pour"</span>, <span class="st">"dans"</span>, <span class="st">"tres"</span>, <span class="st">"plus"</span>, <span class="st">"apres"</span>,</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"tout"</span>, <span class="st">"au"</span>, <span class="st">"aux"</span>, <span class="st">"a"</span>, <span class="st">"d"</span>, <span class="st">"l"</span>, <span class="st">"en"</span>, <span class="st">"avec"</span>, <span class="st">"sur"</span>, <span class="st">"sont"</span>,</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> lexical_counts(text):</span>
-<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>    ascii_text <span class="op">=</span> unicodedata.normalize(<span class="st">"NFKD"</span>, text).encode(<span class="st">"ascii"</span>, <span class="st">"ignore"</span>).decode()</span>
-<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>    tokens <span class="op">=</span> re.findall(<span class="vs">r"</span><span class="pp">[a-zA-Z]</span><span class="op">{3,}</span><span class="vs">"</span>, ascii_text.lower())</span>
-<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> Counter(token <span class="cf">for</span> token <span class="kw">in</span> tokens <span class="cf">if</span> token <span class="kw">not</span> <span class="kw">in</span> stopwords)</span>
-<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>positions <span class="op">=</span> [</span>
-<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>    (<span class="fl">0.05</span>, <span class="fl">0.78</span>), (<span class="fl">0.48</span>, <span class="fl">0.72</span>), (<span class="fl">0.12</span>, <span class="fl">0.48</span>), (<span class="fl">0.58</span>, <span class="fl">0.44</span>),</span>
-<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>    (<span class="fl">0.34</span>, <span class="fl">0.23</span>), (<span class="fl">0.72</span>, <span class="fl">0.18</span>), (<span class="fl">0.02</span>, <span class="fl">0.12</span>), (<span class="fl">0.68</span>, <span class="fl">0.84</span>),</span>
-<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>    (<span class="fl">0.28</span>, <span class="fl">0.88</span>), (<span class="fl">0.82</span>, <span class="fl">0.58</span>), (<span class="fl">0.02</span>, <span class="fl">0.62</span>), (<span class="fl">0.46</span>, <span class="fl">0.06</span>),</span>
-<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a>]</span>
-<span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">11</span>, <span class="fl">5.6</span>))</span>
-<span id="cb5-21"><a href="#cb5-21" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax, period, title, color <span class="kw">in</span> <span class="bu">zip</span>(</span>
-<span id="cb5-22"><a href="#cb5-22" aria-hidden="true" tabindex="-1"></a>    axes,</span>
-<span id="cb5-23"><a href="#cb5-23" aria-hidden="true" tabindex="-1"></a>    [<span class="st">"pre"</span>, <span class="st">"post"</span>],</span>
-<span id="cb5-24"><a href="#cb5-24" aria-hidden="true" tabindex="-1"></a>    [<span class="st">"Before the match"</span>, <span class="st">"After the match"</span>],</span>
-<span id="cb5-25"><a href="#cb5-25" aria-hidden="true" tabindex="-1"></a>    [BLUE, RED],</span>
-<span id="cb5-26"><a href="#cb5-26" aria-hidden="true" tabindex="-1"></a>):</span>
-<span id="cb5-27"><a href="#cb5-27" aria-hidden="true" tabindex="-1"></a>    text <span class="op">=</span> <span class="st">" "</span>.join(comments.loc[comments[<span class="st">"period"</span>] <span class="op">==</span> period, <span class="st">"text"</span>])</span>
-<span id="cb5-28"><a href="#cb5-28" aria-hidden="true" tabindex="-1"></a>    common <span class="op">=</span> lexical_counts(text).most_common(<span class="bu">len</span>(positions))</span>
-<span id="cb5-29"><a href="#cb5-29" aria-hidden="true" tabindex="-1"></a>    maximum <span class="op">=</span> common[<span class="dv">0</span>][<span class="dv">1</span>]</span>
-<span id="cb5-30"><a href="#cb5-30" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (word, count), (x, y) <span class="kw">in</span> <span class="bu">zip</span>(common, positions):</span>
-<span id="cb5-31"><a href="#cb5-31" aria-hidden="true" tabindex="-1"></a>        size <span class="op">=</span> <span class="dv">12</span> <span class="op">+</span> <span class="dv">28</span> <span class="op">*</span> count <span class="op">/</span> maximum</span>
-<span id="cb5-32"><a href="#cb5-32" aria-hidden="true" tabindex="-1"></a>        ax.text(x, y, word, transform<span class="op">=</span>ax.transAxes, fontsize<span class="op">=</span>size, color<span class="op">=</span>color,</span>
-<span id="cb5-33"><a href="#cb5-33" aria-hidden="true" tabindex="-1"></a>                alpha<span class="op">=</span><span class="fl">0.55</span> <span class="op">+</span> <span class="fl">0.45</span> <span class="op">*</span> count <span class="op">/</span> maximum, fontweight<span class="op">=</span><span class="st">"bold"</span>)</span>
-<span id="cb5-34"><a href="#cb5-34" aria-hidden="true" tabindex="-1"></a>    ax.set_title(title, loc<span class="op">=</span><span class="st">"left"</span>, fontsize<span class="op">=</span><span class="dv">17</span>, color<span class="op">=</span>color, pad<span class="op">=</span><span class="dv">12</span>)</span>
-<span id="cb5-35"><a href="#cb5-35" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(<span class="dv">0</span>, <span class="dv">1</span>)</span>
-<span id="cb5-36"><a href="#cb5-36" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(<span class="dv">0</span>, <span class="dv">1</span>)</span>
-<span id="cb5-37"><a href="#cb5-37" aria-hidden="true" tabindex="-1"></a>    ax.axis(<span class="st">"off"</span>)</span>
-<span id="cb5-38"><a href="#cb5-38" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
-<span id="cb5-39"><a href="#cb5-39" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
+<div id="cell-fig-wordclouds" class="cell" data-fig-height="5.6" data-fig-width="11" data-execution_count="8">
 <div class="cell-output cell-output-display">
 <div id="fig-wordclouds" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-wordclouds-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="report_files/figure-html/fig-wordclouds-output-1.png" width="1033" height="527" class="figure-img">
+<img src="report_files/figure-html/fig-wordclouds-output-1.png" width="1038" height="528" class="figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-wordclouds-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: Lexical fingerprints of the synthetic corpus. Size indicates frequency after a short list of French stopwords is removed.
+Figure&nbsp;3: Lexical fingerprints of the observed sample. Size indicates frequency after a French stopword list is removed.
 </figcaption>
 </figure>
 </div>
@@ -478,12 +327,12 @@ Figure&nbsp;3: Lexical fingerprints of the synthetic corpus. Size indicates freq
 </div>
 </section>
 </section>
-<section id="the-story-the-real-data-must-test" class="level2">
-<h2 class="anchored" data-anchor-id="the-story-the-real-data-must-test">The story the real data must test</h2>
+<section id="what-the-sample-suggests" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-sample-suggests">What the sample suggests</h2>
 <p class="lead">
 The sporting result is instant; its collective explanation is not. The project measures the passage from projection to diagnosis without confusing reaction volume with representativeness.
 </p>
-<p>In the prototype, the gap is deliberately legible. Pre-match confidence gives way to three movements: player criticism, tactical blame, and recognition of Spain’s defence. This structure gives the report a testable story rather than a loose collection of charts.</p>
+<p>The comparison suggests movement from prediction toward explanation. Preview comments discuss winning chances, opponents, selection, and the tournament path. Reaction comments concentrate more on players, Didier Deschamps, refereeing, midfield control, and missed alternatives. The LDA labels are researcher interpretations of lexical clusters, not naturally occurring categories.</p>
 <ol class="evidence-list">
 <li>
 <span><strong>Measure the reversal.</strong> Compare positive, neutral, and negative proportions using balanced volumes.</span>
@@ -495,29 +344,26 @@ The sporting result is instant; its collective explanation is not. The project m
 <span><strong>Check the timing.</strong> If timestamps allow, observe whether negativity peaks immediately or stabilizes over the following hours.</span>
 </li>
 </ol>
-<p>The final verdict may be less dramatic than the demonstration. That is not a problem: the journalistic value comes from a clear test, transparent limitations, and the reader’s ability to follow the reasoning.</p>
+<p>The central finding is deliberately modest: elimination increased negative language in this selected sample, while positive comments did not disappear. Support, praise for Spain, and criticism can coexist in the same long comment, which is why aggregate polarity should be read alongside topics and full texts.</p>
+</section>
+<section id="bottlenecks-and-decisions" class="level2">
+<h2 class="anchored" data-anchor-id="bottlenecks-and-decisions">Bottlenecks and decisions</h2>
+<p>The core challenge was constructing a defensible “before” group. YouTube preview pages continue receiving comments after the match, so a source-only split would contaminate the comparison. We first assigned videos through a manifest, then removed preview-source comments posted at or after kick-off. This eliminated 44 temporally misplaced records.</p>
+<p>The second bottleneck was reproducible sentiment inference on a lightweight local environment. The intended CamemBERT model requires a large PyTorch runtime and model download. Rather than invent model outputs, the repository now provides two explicit paths: a dependency-free, auditable French lexicon baseline for the current render and <code>scripts/analyze_with_camembert.py</code> for genuine transformer inference. The processed file records which path produced every displayed result.</p>
+<p>Finally, raw collection contained duplicate text, very short messages, and non-French comments. The cleaning audit records each exclusion; 1,397 collected records became 902 balanced French comments. This makes the comparison readable while preserving the raw API export locally for audit.</p>
 </section>
 <section id="limitations" class="level2">
 <h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
 <p>YouTube comments do not represent “Francophone opinion.” They reflect the audiences of a few channels, the platform’s recommendation systems, and the particular tendency of some viewers to comment. A balanced comparison improves legibility, not representativeness.</p>
-<p>CamemBERT can misclassify irony, sarcasm, football references, and very short messages. The results therefore require manual checking with a stratified sample. Similarly, LDA produces lexical groupings that researchers name after reading; a topic is not a natural category discovered without human judgement.</p>
-<p>Finally, the current corpus is synthetic. It demonstrates a reproducible structure and reading experience. <strong>No numerical value in this render should be cited as a research finding.</strong></p>
+<p>The current lexicon baseline can miss irony, sarcasm, football references, and sentiment expressed without an included word. CamemBERT, if run, also remains a model rather than ground truth and requires a stratified manual check. Similarly, LDA produces lexical groupings that researchers name after reading; a topic is not a natural category discovered without human judgement.</p>
+<p>Comments were sampled from four videos and capped per source. They are not a random sample, reply structure can amplify disputes, and later-deleted comments cannot be recovered. Results should be cited only as findings about this selected YouTube sample.</p>
 </section>
 <section id="reproducibility" class="level2">
 <h2 class="anchored" data-anchor-id="reproducibility">Reproducibility</h2>
-<p>The report reads one data contract, <code>data/comments.csv</code>. To move to the real investigation, produce the same columns, set <code>is_demo</code> to <code>false</code>, then rerun validation and rendering.</p>
-<div id="reproducibility-check" class="cell" data-execution_count="7">
-<details class="code-fold">
-<summary>Show the code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>required <span class="op">=</span> {<span class="st">"comment_id"</span>, <span class="st">"period"</span>, <span class="st">"published_at"</span>, <span class="st">"source_video"</span>, <span class="st">"text"</span>, <span class="st">"sentiment"</span>, <span class="st">"topic"</span>, <span class="st">"is_demo"</span>}</span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>missing <span class="op">=</span> required.difference(comments.columns)</span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> <span class="kw">not</span> missing, <span class="ss">f"Missing columns: </span><span class="sc">{</span><span class="bu">sorted</span>(missing)<span class="sc">}</span><span class="ss">"</span></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> <span class="bu">set</span>(comments[<span class="st">"period"</span>].astype(<span class="bu">str</span>)) <span class="op">==</span> {<span class="st">"pre"</span>, <span class="st">"post"</span>}</span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> comments[<span class="st">"comment_id"</span>].is_unique</span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"✓ </span><span class="sc">{</span><span class="bu">len</span>(comments)<span class="sc">:,}</span><span class="ss"> validated rows · </span><span class="sc">{</span>comments[<span class="st">'source_video'</span>]<span class="sc">.</span>nunique()<span class="sc">}</span><span class="ss"> sources · demonstration: </span><span class="sc">{</span>is_demo<span class="sc">}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
+<p>The report reads one data contract, <code>data/comments.csv</code>. Collection credentials and raw API responses are ignored by Git; the cleaned analytical data, audits, scripts, and source manifest provide the reproducible trail.</p>
+<div id="reproducibility-check" class="cell" data-execution_count="9">
 <div class="cell-output cell-output-stdout">
-<pre><code>✓ 720 validated rows · 6 sources · demonstration: True</code></pre>
+<pre><code>✓ 902 validated rows · 4 sources · method: french_lexicon_baseline_v1 · demonstration: False</code></pre>
 </div>
 </div>
 <p>Team decisions, responsibilities, checks, and replacement steps are documented in the repository so that the history of the work is part of the deliverable, not only its final output.</p>
@@ -623,7 +469,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/Mathilda-aller\.github\.io\/summer-session\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
